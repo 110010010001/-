@@ -1,0 +1,117 @@
+{
+  "schema_version": "e5.dev48.stage1.config.v1",
+  "created_utc": "2026-12-29T15:19:00.787940+00:00",
+  "stage": "E5 dev48 extension Stage 1: Prompt-1 pure-semantic policy planning under the frozen Stage-1 contract",
+  "scope": {
+    "seed": 0,
+    "split": "dev",
+    "sample_set": "dev48",
+    "n_samples": 48,
+    "classes": [
+      "PORTSCAN",
+      "BRUTE_FORCE"
+    ],
+    "manifest": "05_NIDS/outputs/E5/manifests/dev48.json",
+    "manifest_sha256": "705efaadc8b16be36cd39ef3f9e09d8735703c05f5d653af7ec94e97889aa235",
+    "pilot12_reused": false,
+    "test_set_used": false,
+    "derived_from": "05_NIDS/outputs/E5/manifests/dev60.json (subset dev48; pilot12 excluded)"
+  },
+  "inherits_frozen_stage1": {
+    "stage1_config": {
+      "path": "05_NIDS/configs/e5/stage1_config.json",
+      "sha256": "6311e2120cdaee344458e8c0c33108f8274890aaf9d81eee059ecbc2f4365a7d"
+    },
+    "stage1_prompt": {
+      "path": "05_NIDS/configs/e5/prompt1_semantic.md",
+      "sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62"
+    },
+    "prompt1_version": "e5.prompt1.v1",
+    "prompt1_template_sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62",
+    "llm": {
+      "provider": "DeepSeek",
+      "base_url": "https://api.deepseek.com",
+      "requested_model": "deepseek-chat",
+      "temperature": 0.0,
+      "max_tokens": 2000,
+      "response_format": "json_object"
+    },
+    "note": "Prompt 1 text/placeholders, model settings, 34-feature whitelist, B_j and frozen constraints are inherited byte-for-byte. No prompt or budget changes for dev48."
+  },
+  "run": {
+    "max_workers": 5,
+    "api_timeout_sec": 30.0,
+    "max_attempts": 1,
+    "sleep_between_requests_per_worker_sec": 0.5,
+    "incremental_save": true,
+    "failure_policy": "On any API/parse/pipeline failure, write the failed call record, stop scheduling new samples for this batch, do not retry silently; inspect before retry."
+  },
+  "frozen_inputs": {
+    "stage1_config": {
+      "path": "05_NIDS/configs/e5/stage1_config.json",
+      "sha256": "6311e2120cdaee344458e8c0c33108f8274890aaf9d81eee059ecbc2f4365a7d"
+    },
+    "stage1_prompt": {
+      "path": "05_NIDS/configs/e5/prompt1_semantic.md",
+      "sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62"
+    },
+    "dev48_manifest": {
+      "path": "05_NIDS/outputs/E5/manifests/dev48.json",
+      "sha256": "705efaadc8b16be36cd39ef3f9e09d8735703c05f5d653af7ec94e97889aa235"
+    },
+    "pilot12_manifest": {
+      "path": "05_NIDS/outputs/E5/manifests/pilot12.json",
+      "sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658"
+    },
+    "dev60_manifest": {
+      "path": "05_NIDS/outputs/E5/manifests/dev60.json",
+      "sha256": "46bb6b027bebf7153fb5926931532cc715e29ef420f9da63eff03b001fff36bb"
+    },
+    "pilot12_stage1_summary": {
+      "path": "05_NIDS/outputs/E5/metrics/stage1_pilot12_summary.json",
+      "sha256": "b039bbed722c450dc158d5f46d06e9271a3fbbaddc031f905f7cd1f5447d5bff"
+    }
+  },
+  "frozen_implementation": {
+    "dev48_common": {
+      "path": "05_NIDS/src/e5/dev48_common.py",
+      "sha256": "0b952755b00754dcdb68ed435d069480c366e0cf506a191ab0f257d2426b9486"
+    },
+    "dev48_stage1_generate": {
+      "path": "05_NIDS/src/e5/dev48_stage1_generate.py",
+      "sha256": "3ebee2612af0e89ecf3443f98636029af09b17cf53302a411d18d92c0b822182"
+    },
+    "stage1_generate": {
+      "path": "05_NIDS/src/e5/stage1_generate.py",
+      "sha256": "9924e6f0eab20c03727421fdef154ce48cf6cd1e329956d9e721561af5202a70"
+    },
+    "stage1_schema": {
+      "path": "05_NIDS/src/e5/stage1_schema.py",
+      "sha256": "9c9ad7ba6565777e70b7e0ba54e74fca0e6d2c377449100ba1781ea8fb5431f4"
+    },
+    "stage1_validate": {
+      "path": "05_NIDS/src/e5/stage1_validate.py",
+      "sha256": "63501da94e3c3b35aa5004aa2c2543b5426d476c8bf603d214db4ac7910ed892"
+    }
+  },
+  "outputs": {
+    "raw_responses": "05_NIDS/outputs/E5/dev48/raw_responses/stage1_prompt1_dev48.jsonl",
+    "candidates": "05_NIDS/outputs/E5/dev48/candidates/stage1_dev48_policies.jsonl",
+    "schema": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_schema.jsonl",
+    "summary": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+  },
+  "boundary": {
+    "in_scope": [
+      "dev48 Prompt-1 generation (48 calls)",
+      "raw response archival",
+      "strict schema and provenance validation"
+    ],
+    "out_of_scope": [
+      "Prompt-2 calls",
+      "any prompt/model/budget/constraint change",
+      "pilot12 regeneration",
+      "test set",
+      "main report edits"
+    ]
+  }
+}

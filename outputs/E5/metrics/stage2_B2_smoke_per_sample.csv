@@ -1,0 +1,2 @@
+sample_id,attack_type,prompt2_calls,executed_rounds,stop_reason,decisions,initial_accepted,final_accepted,final_round,initial_p_benign,final_p_benign,p_benign_delta,initial_prediction,final_prediction,final_flipped,initial_ppr_final,final_ppr_final,prompt_tokens,completion_tokens,total_tokens,latency_sec
+E5-PS-02,PORTSCAN,2,0|1|2,max_iterations,revise|revise,True,True,2,0.01716826669871807,0.02419324219226837,0.007024975493550301,PORTSCAN,PORTSCAN,False,0.75,1.0,34375,3049,37424,13.714

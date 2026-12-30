@@ -1,0 +1,36 @@
+services:
+  victim:
+    image: linuxserver/openssh-server:latest
+    container_name: nids-elab-victim
+    hostname: victim
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Etc/UTC
+      - USER_NAME=labuser
+      - USER_PASSWORD=LabOnly2026
+      - PASSWORD_ACCESS=true
+      - SUDO_ACCESS=false
+      - PORT=2222
+    networks:
+      - labnet
+
+  attacker:
+    build:
+      context: ./attacker
+      dockerfile: Dockerfile
+    container_name: nids-elab-attacker
+    hostname: attacker
+    command: ["sleep", "infinity"]
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    volumes:
+      - ./captures:/captures
+      - ./wordlists:/wordlists:ro
+    networks:
+      - labnet
+
+networks:
+  labnet:
+    internal: true

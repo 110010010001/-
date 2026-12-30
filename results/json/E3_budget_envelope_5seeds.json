@@ -1,0 +1,292 @@
+{
+  "method": "cumulative budget-feasible envelope over eps ladder; same targeted PGD path per budget",
+  "config": {
+    "whitelist": "timing_flags",
+    "steps": 20,
+    "alpha": "eps/4"
+  },
+  "per_seed": {
+    "0": {
+      "n": 800,
+      "eps": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "env": [
+        {
+          "eps": 0.1,
+          "acceptance": 0.81875,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 0.5,
+          "acceptance": 0.94625,
+          "asr": 0.00125,
+          "asr_accepted": 0.001321003963011889
+        },
+        {
+          "eps": 1.0,
+          "acceptance": 0.97125,
+          "asr": 0.0175,
+          "asr_accepted": 0.018018018018018018
+        },
+        {
+          "eps": 1.5,
+          "acceptance": 0.9775,
+          "asr": 0.01875,
+          "asr_accepted": 0.01918158567774936
+        },
+        {
+          "eps": 2.0,
+          "acceptance": 0.9875,
+          "asr": 0.59875,
+          "asr_accepted": 0.6063291139240506
+        }
+      ]
+    },
+    "1": {
+      "n": 800,
+      "eps": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "env": [
+        {
+          "eps": 0.1,
+          "acceptance": 0.91125,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 0.5,
+          "acceptance": 0.96375,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 1.0,
+          "acceptance": 0.98125,
+          "asr": 0.01375,
+          "asr_accepted": 0.014012738853503185
+        },
+        {
+          "eps": 1.5,
+          "acceptance": 0.985,
+          "asr": 0.01875,
+          "asr_accepted": 0.01903553299492386
+        },
+        {
+          "eps": 2.0,
+          "acceptance": 0.995,
+          "asr": 0.47,
+          "asr_accepted": 0.4723618090452261
+        }
+      ]
+    },
+    "2": {
+      "n": 800,
+      "eps": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "env": [
+        {
+          "eps": 0.1,
+          "acceptance": 0.86125,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 0.5,
+          "acceptance": 0.975,
+          "asr": 0.00125,
+          "asr_accepted": 0.001282051282051282
+        },
+        {
+          "eps": 1.0,
+          "acceptance": 0.98875,
+          "asr": 0.00375,
+          "asr_accepted": 0.0037926675094816687
+        },
+        {
+          "eps": 1.5,
+          "acceptance": 0.99375,
+          "asr": 0.00375,
+          "asr_accepted": 0.0037735849056603774
+        },
+        {
+          "eps": 2.0,
+          "acceptance": 0.9975,
+          "asr": 0.60125,
+          "asr_accepted": 0.6027568922305765
+        }
+      ]
+    },
+    "3": {
+      "n": 800,
+      "eps": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "env": [
+        {
+          "eps": 0.1,
+          "acceptance": 0.7825,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 0.5,
+          "acceptance": 0.85875,
+          "asr": 0.00125,
+          "asr_accepted": 0.001455604075691412
+        },
+        {
+          "eps": 1.0,
+          "acceptance": 0.89375,
+          "asr": 0.0075,
+          "asr_accepted": 0.008391608391608392
+        },
+        {
+          "eps": 1.5,
+          "acceptance": 0.9,
+          "asr": 0.00875,
+          "asr_accepted": 0.009722222222222222
+        },
+        {
+          "eps": 2.0,
+          "acceptance": 0.93125,
+          "asr": 0.71125,
+          "asr_accepted": 0.763758389261745
+        }
+      ]
+    },
+    "4": {
+      "n": 800,
+      "eps": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "env": [
+        {
+          "eps": 0.1,
+          "acceptance": 0.87375,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 0.5,
+          "acceptance": 0.8825,
+          "asr": 0.0,
+          "asr_accepted": 0.0
+        },
+        {
+          "eps": 1.0,
+          "acceptance": 0.92875,
+          "asr": 0.01125,
+          "asr_accepted": 0.012113055181695828
+        },
+        {
+          "eps": 1.5,
+          "acceptance": 0.93875,
+          "asr": 0.01125,
+          "asr_accepted": 0.011984021304926764
+        },
+        {
+          "eps": 2.0,
+          "acceptance": 0.95,
+          "asr": 0.42875,
+          "asr_accepted": 0.4513157894736842
+        }
+      ]
+    }
+  },
+  "aggregate": [
+    {
+      "eps": 0.1,
+      "n": 5,
+      "raw_acceptance_mean": 0.8494999999999999,
+      "raw_acceptance_std": 0.04993433187697621,
+      "raw_asr_mean": 0.0,
+      "raw_asr_std": 0.0,
+      "env_acceptance_mean": 0.8494999999999999,
+      "env_acceptance_std": 0.04993433187697621,
+      "env_asr_mean": 0.0,
+      "env_asr_std": 0.0,
+      "env_asr_accepted_mean": 0.0,
+      "env_asr_accepted_std": 0.0
+    },
+    {
+      "eps": 0.5,
+      "n": 5,
+      "raw_acceptance_mean": 0.45175,
+      "raw_acceptance_std": 0.10483841733830204,
+      "raw_asr_mean": 0.00075,
+      "raw_asr_std": 0.0006846531968814577,
+      "env_acceptance_mean": 0.9252499999999999,
+      "env_acceptance_std": 0.05159487619909558,
+      "env_asr_mean": 0.00075,
+      "env_asr_std": 0.0006846531968814577,
+      "env_asr_accepted_mean": 0.0008117318641509167,
+      "env_asr_accepted_std": 0.0007437988788782711
+    },
+    {
+      "eps": 1.0,
+      "n": 5,
+      "raw_acceptance_mean": 0.86725,
+      "raw_acceptance_std": 0.07043059526938557,
+      "raw_asr_mean": 0.010499999999999999,
+      "raw_asr_std": 0.004968651728587947,
+      "env_acceptance_mean": 0.95275,
+      "env_acceptance_std": 0.04033453854948632,
+      "env_asr_mean": 0.01075,
+      "env_asr_std": 0.005347312409051859,
+      "env_asr_accepted_mean": 0.011265617590861417,
+      "env_asr_accepted_std": 0.005430576604442363
+    },
+    {
+      "eps": 1.5,
+      "n": 5,
+      "raw_acceptance_mean": 0.35775,
+      "raw_acceptance_std": 0.04189272013130683,
+      "raw_asr_mean": 0.0025,
+      "raw_asr_std": 0.0019764235376052374,
+      "env_acceptance_mean": 0.959,
+      "env_acceptance_std": 0.039105226632766076,
+      "env_asr_mean": 0.01225,
+      "env_asr_std": 0.006519202405202648,
+      "env_asr_accepted_mean": 0.012739389421096517,
+      "env_asr_accepted_std": 0.006542225271598785
+    },
+    {
+      "eps": 2.0,
+      "n": 5,
+      "raw_acceptance_mean": 0.91425,
+      "raw_acceptance_std": 0.018969547965093956,
+      "raw_asr_mean": 0.56175,
+      "raw_asr_std": 0.1132426874018804,
+      "env_acceptance_mean": 0.9722500000000001,
+      "env_acceptance_std": 0.02984857618044785,
+      "env_asr_mean": 0.562,
+      "env_asr_std": 0.11334267731088765,
+      "env_asr_accepted_mean": 0.5793043987870565,
+      "env_asr_accepted_std": 0.12561989382025743
+    }
+  ]
+}

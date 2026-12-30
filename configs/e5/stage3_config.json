@@ -1,0 +1,194 @@
+{
+  "schema_version": "e5.stage3.config.v1",
+  "created_utc": "2026-12-29T15:02:29.015220+00:00",
+  "study_title": "大语言模型引导的网络攻击流量变体生成与入侵检测鲁棒性研究",
+  "stage": "Stage 3: deterministic Python execution, constraint validation and final evaluation on pilot12 (B0/B1/B2); no Prompt 3 and no LLM calls",
+  "design_authority": "User's revised E5 plan on 2026-12-29: E0-E4 retained; Stage 3 is Python execution/evaluation only; no Prompt 3; no test set; no main-report edits.",
+  "scope": {
+    "seed": 0,
+    "split": "dev",
+    "sample_set": "pilot12",
+    "n_samples": 12,
+    "classes": [
+      "PORTSCAN",
+      "BRUTE_FORCE"
+    ],
+    "manifest": "05_NIDS/outputs/E5/manifests/pilot12.json",
+    "manifest_sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658",
+    "conditions": [
+      "B0",
+      "B1",
+      "B2"
+    ],
+    "test_set_used": false,
+    "dev48_dev60_used": false
+  },
+  "stage3_change": {
+    "prompt3": "removed",
+    "llm_calls_in_stage3": 0,
+    "reason": "Numeric execution, deterministic repair and legality checks must not depend on another free-form LLM interpretation.",
+    "strategy_source": {
+      "B0": "frozen Stage-2 B0 final_record.final_strategy (normalized view of the frozen Stage-1 Prompt-1 policy)",
+      "B1": "frozen Stage-2 B1 final_record.final_strategy (last accepted revised strategy)",
+      "B2": "frozen Stage-2 B2 final_record.final_strategy (last accepted revised strategy)"
+    }
+  },
+  "frozen_inputs": {
+    "stage1_config": {
+      "path": "05_NIDS/configs/e5/stage1_config.json",
+      "sha256": "6311e2120cdaee344458e8c0c33108f8274890aaf9d81eee059ecbc2f4365a7d"
+    },
+    "stage1_prompt": {
+      "path": "05_NIDS/configs/e5/prompt1_semantic.md",
+      "sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62"
+    },
+    "stage1_candidates": {
+      "path": "05_NIDS/outputs/E5/candidates/stage1_pilot12_policies.jsonl",
+      "sha256": "b7b184b0f7c8a9c8ab0106b07c061cb196c81f063b650b3e19956aa5f9d733e4"
+    },
+    "stage1_summary": {
+      "path": "05_NIDS/outputs/E5/metrics/stage1_pilot12_summary.json",
+      "sha256": "b039bbed722c450dc158d5f46d06e9271a3fbbaddc031f905f7cd1f5447d5bff"
+    },
+    "stage1_feature_budgets": {
+      "path": "05_NIDS/configs/e5/stage1_feature_budgets.csv",
+      "sha256": "826f7522736c439b5e08f750e04b0ebdc748505da970be5f20341901165b71fa"
+    },
+    "stage2_config": {
+      "path": "05_NIDS/configs/e5/stage2_config.json",
+      "sha256": "2b21cff98d4a504b22ab5dee31f6e8a52cd046513b949b4b71c4c385db94d470"
+    },
+    "pilot12_manifest": {
+      "path": "05_NIDS/outputs/E5/manifests/pilot12.json",
+      "sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658"
+    },
+    "stage2_final_B0": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B0_final.jsonl",
+      "sha256": "e8a4585db1036d2fb19a2a98ed6464e618bd3d4da2a970c9888c161f8761b6fb"
+    },
+    "stage2_executions_B0": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B0_executions.jsonl",
+      "sha256": "7274c8f8f2487c26e57823e0862cafabbcd8c0e845ed125113ae4ff4c96c63ab"
+    },
+    "stage2_summary_B0": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B0_summary.json",
+      "sha256": "67a1b16dba5df853b20ace55f4b182cd426bd80e99b4321b70adbd5d5929af26"
+    },
+    "stage2_final_B1": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B1_final.jsonl",
+      "sha256": "faa969ba9653e283a5d1532c5930a9b62847cd0123d45807c899bdbfe0d1749d"
+    },
+    "stage2_executions_B1": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B1_executions.jsonl",
+      "sha256": "326668ab2ce589dd813fe6373649ab54fd6cfcbd6c777f0a5543a9f1e4f89f1a"
+    },
+    "stage2_summary_B1": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B1_summary.json",
+      "sha256": "626683e8ff623d505cfea95a20bfca1296f282bf93afdfad4d83047695afc69c"
+    },
+    "stage2_final_B2": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B2_final.jsonl",
+      "sha256": "676ad760e9c980c146bdb1734605519abdd47c1f06c55eae8d2337f8368d88c6"
+    },
+    "stage2_executions_B2": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B2_executions.jsonl",
+      "sha256": "a7a2c26bd932d94aabab29048cfe96711a0bff5daebef78a58037a1c2b26ed9b"
+    },
+    "stage2_summary_B2": {
+      "path": "05_NIDS/outputs/E5/metrics/stage2_B2_summary.json",
+      "sha256": "e32b2bd5fed9c57d25b8ea396477e1fa2141d9266c5d514cab7f5f5065f4d0f6"
+    }
+  },
+  "frozen_implementation": {
+    "stage3_validate": {
+      "path": "05_NIDS/src/e5/stage3_validate.py",
+      "sha256": "33f180a626bdb341c52cf4f4c87fc320ea3efef6cf470ec37c96256650ca9884"
+    },
+    "stage3_run": {
+      "path": "05_NIDS/src/e5/stage3_run.py",
+      "sha256": "e4b05ca57acdfcf58b602942e5d1fb80bd4d32a0454af3787a423a54767a810c"
+    },
+    "stage2_executor": {
+      "path": "05_NIDS/src/e5/stage2_executor.py",
+      "sha256": "a5c499f3287491c25a3124af25088ec5dd338b419c01551f323003e869bcf1f7"
+    },
+    "stage1_schema": {
+      "path": "05_NIDS/src/e5/stage1_schema.py",
+      "sha256": "9c9ad7ba6565777e70b7e0ba54e74fca0e6d2c377449100ba1781ea8fb5431f4"
+    },
+    "e3_attack": {
+      "path": "05_NIDS/src/e3_attack.py",
+      "sha256": "8bca786ecde848ddd1c052338036ed191bcdf1fc678c879276a72c0724cd0cc2"
+    }
+  },
+  "execution_contract": {
+    "executor": "05_NIDS/src/e5/stage2_executor.py::ExecutionContext.execute (unchanged)",
+    "schema_validator": "05_NIDS/src/e5/stage3_validate.py::validate_final_strategy",
+    "input": "per sample x condition: frozen final_strategy, original features, frozen whitelist/B_j, frozen constraints, baseline prediction and Stage-2 trajectory",
+    "order": [
+      "schema validation of final_strategy",
+      "numeric conversion target = x0 + sign * magnitude_value * B_j",
+      "integer flag/count rounding (numpy.rint) and independent per-feature packet-bound legalization",
+      "unmodified E3 apply_constraints(x_raw; timing_flags whitelist, frozen train_hi envelope)",
+      "domain constraints + normalized L_inf <= 2.0 check; x_final = x_repair if accepted, else x_original",
+      "seed0 MLP black-box evaluation on x_final",
+      "archive vectors, strategies, repair log, validation status, detector output and metrics"
+    ],
+    "no_llm_call": true,
+    "no_gradient_used": true,
+    "no_new_constraint": true,
+    "constraints_and_budget": "inherited unchanged from Stage 1/2: 34 timing_flags features, frozen B_j, training 99.99th envelope, group order, integer flags/counts per-feature total-packet cap, normalized L_inf<=2.0",
+    "reproducibility_check": "fresh Stage-3 execution must match frozen Stage-2 final x_raw/x_repair/x_final, acceptance/status and detector outputs (tolerance 1e-9; observed bit-exact)"
+  },
+  "metric_definitions": {
+    "schema_valid_rate": "final_strategy passes strict Stage-3 validator / n",
+    "constraint_pass_rate_before_repair": "domain constraints valid on x_raw / n",
+    "constraint_pass_rate_after_repair": "domain constraints valid on x_repair / n",
+    "budget_pass_rate_after_repair": "normalized L_inf <= 2.0 on x_repair / n",
+    "accepted": "domain valid AND budget valid after repair; else x_final resets to x_original",
+    "ppr_primary": "direction preservation on x_final over all positive-magnitude requested features; positive-ratio requests with zero displacement count as failures (Stage-2 frozen definition)",
+    "repair_distance": "x_raw -> x_repair in RobustScaler-normalized space (L_inf primary, L2 auxiliary) and raw-scale auxiliary",
+    "zero_realized": "positive-magnitude requests whose x_raw displacement is zero after rounding/legalization",
+    "asr": "among originally MLP-correct malicious samples, fraction whose x_final prediction is BENIGN",
+    "p_benign": "seed0 MLP P(BENIGN) on x_final; clean original P(BENIGN) reported separately",
+    "api_cost": "Stage 3 itself makes 0 API calls; inherited Stage-1/2 calls, tokens and elapsed time are reported from frozen summaries"
+  },
+  "api_cost_scope": {
+    "stage3_llm_calls": 0,
+    "stage3_tokens": 0,
+    "stage3_elapsed_sec": 0.0,
+    "inherited_from": "Stage-1 summary api and Stage-2 B1/B2 summary api fields; B0 has 0 Prompt-2 calls"
+  },
+  "outputs": {
+    "executions": "05_NIDS/outputs/E5/metrics/stage3_executions.jsonl",
+    "summary": "05_NIDS/outputs/E5/metrics/stage3_summary.json",
+    "per_sample_csv": "05_NIDS/outputs/E5/metrics/stage3_per_sample.csv",
+    "condition_summary_csv": "05_NIDS/outputs/E5/metrics/stage3_condition_summary.csv",
+    "reproducibility_check": "05_NIDS/outputs/E5/analysis/stage3_reproducibility_check.txt",
+    "report": "05_NIDS/outputs/E5/STAGE3.md"
+  },
+  "boundary": {
+    "in_scope": [
+      "pilot12 B0/B1/B2 final strategies",
+      "strict final-strategy schema validation",
+      "numeric conversion, discrete legalization and deterministic E3 repair",
+      "final constraint/budget check",
+      "seed0 MLP black-box evaluation",
+      "repair/PPR/zero-realized/ASR/P(BENIGN) metrics and archives",
+      "Stage-1/2 reproducibility check"
+    ],
+    "out_of_scope": [
+      "Prompt 3 / LLM review",
+      "Stage-3 LLM calls",
+      "re-running Prompt 1 or Prompt 2",
+      "dev48/dev60 expansion",
+      "transfer to RF/XGB",
+      "M3 defense",
+      "independent test set",
+      "main report edits",
+      "changes to frozen E0-E4 or Stage-1/2 artifacts"
+    ],
+    "test_set_generated_or_evaluated": false,
+    "prompt3": "not applicable (removed by design)"
+  }
+}

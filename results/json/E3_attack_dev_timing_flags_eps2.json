@@ -1,0 +1,71 @@
+{
+  "seed": 0,
+  "split": "dev",
+  "final": false,
+  "whitelist": "timing_flags",
+  "whitelist_features": [
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "eps": 2.0,
+  "steps": 20,
+  "alpha": 0.5,
+  "train_n": 1411088,
+  "malicious_total": 65979,
+  "originally_correct_attack": 64662,
+  "selected": 800,
+  "asr": 0.65875,
+  "asr_by_class": {
+    "BRUTE_FORCE": {
+      "n": 200,
+      "asr": 1.0
+    },
+    "DOS": {
+      "n": 200,
+      "asr": 0.945
+    },
+    "DDOS": {
+      "n": 200,
+      "asr": 0.235
+    },
+    "PORTSCAN": {
+      "n": 200,
+      "asr": 0.455
+    }
+  },
+  "attack_time_sec": 0.1,
+  "device": "cuda",
+  "constraint_note": "All perturbed samples were projected back to nonnegativity, training upper bounds, integer flag counts, and basic IAT/length min<=mean<=max constraints; this is a feature-space simulation, not a packet-level attack."
+}

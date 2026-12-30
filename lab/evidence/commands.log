@@ -1,0 +1,22 @@
+docker version --format {{.Server.Version}}
+docker compose version
+docker compose -f F:\project\安全通论\end\05_NIDS\lab\docker-compose.yml -p nids-elab config --quiet
+docker compose -f F:\project\安全通论\end\05_NIDS\lab\docker-compose.yml -p nids-elab up -d
+docker exec -i nids-elab-victim sh -c pgrep -f sshd.pam >/dev/null 2>&1
+docker exec -i nids-elab-attacker getent ahostsv4 victim
+docker exec -i nids-elab-attacker ip route
+docker ps -a --filter name=nids-elab --format {{.Names}} | {{.Status}} | {{.Ports}}
+docker exec -d nids-elab-attacker sh -c nohup tcpdump -i eth0 -nn -s 0 -w /captures/scan.pcap host 172.25.0.2 >/captures/scan_tcpdump.log 2>&1 & echo $! > /tmp/scan.pid
+docker exec -i nids-elab-attacker nmap -sT -Pn -n -p 1-1024,2222 --max-retries 1 --host-timeout 45s 172.25.0.2
+docker exec -i nids-elab-attacker sh -c p=$(cat /tmp/scan.pid); kill -INT "$p" 2>/dev/null || true; sleep 2; pgrep -a tcpdump || true
+docker exec -d nids-elab-attacker sh -c nohup tcpdump -i eth0 -nn -s 0 -w /captures/ssh.pcap host 172.25.0.2 >/captures/ssh_tcpdump.log 2>&1 & echo $! > /tmp/ssh.pid
+docker exec -i nids-elab-attacker hydra -l labuser -P /wordlists/lab-small.txt -t 1 -W 2 -f -s 2222 ssh://172.25.0.2
+docker exec -i nids-elab-attacker sh -c p=$(cat /tmp/ssh.pid); kill -INT "$p" 2>/dev/null || true; sleep 2; pgrep -a tcpdump || true
+docker logs --timestamps nids-elab-victim
+docker logs --timestamps nids-elab-attacker
+docker exec nids-elab-victim sh -c cat /config/logs/openssh/current 2>/dev/null || true
+docker exec -i nids-elab-attacker sh -c tcpdump -nn -r /captures/scan.pcap 2>/dev/null | head -n 300
+docker exec -i nids-elab-attacker sh -c tcpdump -nn -r /captures/scan.pcap 2>/dev/null | wc -l
+docker exec -i nids-elab-attacker sh -c tcpdump -nn -r /captures/ssh.pcap 2>/dev/null | head -n 300
+docker exec -i nids-elab-attacker sh -c tcpdump -nn -r /captures/ssh.pcap 2>/dev/null | wc -l
+docker ps -a --filter name=nids-elab --format {{.Names}} | {{.Status}} | {{.Ports}}

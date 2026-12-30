@@ -1,0 +1,90 @@
+{
+  "seed": 0,
+  "split": "dev",
+  "final": false,
+  "whitelist": "duration",
+  "whitelist_features": [
+    "Flow Duration"
+  ],
+  "dependent_features": [
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Fwd Packets/s",
+    "Bwd Packets/s"
+  ],
+  "eps": 0.1,
+  "steps": 20,
+  "alpha": 0.025,
+  "train_n": 1411088,
+  "malicious_total": 65979,
+  "originally_correct_attack": 64662,
+  "selected": 800,
+  "asr": 0.25125,
+  "asr_by_class": {
+    "BRUTE_FORCE": {
+      "n": 200,
+      "asr": 0.0
+    },
+    "DOS": {
+      "n": 200,
+      "asr": 0.91
+    },
+    "DDOS": {
+      "n": 200,
+      "asr": 0.09
+    },
+    "PORTSCAN": {
+      "n": 200,
+      "asr": 0.005
+    }
+  },
+  "clean_metrics": {
+    "accuracy": 0.9935086064374904,
+    "macro_f1": 0.9661511755375456,
+    "weighted_f1": 0.9935273679850735,
+    "benign_fpr": 0.0027615730054140262,
+    "per_class_recall": {
+      "BENIGN": 0.997238426994586,
+      "BRUTE_FORCE": 0.9923076923076923,
+      "DOS": 0.9508642454845601,
+      "DDOS": 0.9992993273542601,
+      "PORTSCAN": 0.9986357435197817
+    },
+    "per_class_f1": {
+      "BENIGN": 0.9958988308419656,
+      "BRUTE_FORCE": 0.8686868686868687,
+      "DOS": 0.9694857527573711,
+      "DDOS": 0.9988094404370054,
+      "PORTSCAN": 0.9978749849645162
+    }
+  },
+  "adversarial_metrics": {
+    "accuracy": 0.9928479633458122,
+    "macro_f1": 0.9651915462634735,
+    "weighted_f1": 0.9928523186225755,
+    "benign_fpr": 0.0027615730054140262,
+    "per_class_recall": {
+      "BENIGN": 0.997238426994586,
+      "BRUTE_FORCE": 0.9923076923076923,
+      "DOS": 0.9437949116333268,
+      "DDOS": 0.9980381165919282,
+      "PORTSCAN": 0.9985956183291871
+    },
+    "per_class_f1": {
+      "BENIGN": 0.9954795111671575,
+      "BRUTE_FORCE": 0.8686868686868687,
+      "DOS": 0.9657584610187007,
+      "DDOS": 0.9981779957953749,
+      "PORTSCAN": 0.9978548946492652
+    }
+  },
+  "displacement": {
+    "mean_linf": 0.05481598898768425,
+    "max_linf": 0.10000014305114746,
+    "p95_linf": 0.10000002384185791,
+    "budget_eps": 0.1
+  },
+  "attack_time_sec": 0.3,
+  "device": "cuda",
+  "constraint_note": "All perturbed samples were projected back to nonnegativity, training upper bounds, integer flag counts, and basic IAT/length min<=mean<=max constraints; this is a feature-space simulation, not a packet-level attack."
+}

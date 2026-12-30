@@ -1,0 +1,145 @@
+{
+  "n_rows": 2021253,
+  "n_valid_rows": 2018599,
+  "n_dropped_conflict_rows": 2654,
+  "n_conflict_groups": 14,
+  "classes": [
+    "BENIGN",
+    "BRUTE_FORCE",
+    "DOS",
+    "DDOS",
+    "PORTSCAN"
+  ],
+  "seeds": {
+    "0": {
+      "n_train": 1411088,
+      "n_dev": 304249,
+      "n_test": 303262,
+      "counts_train": {
+        "BENIGN": 1111922,
+        "BRUTE_FORCE": 4853,
+        "DOS": 120144,
+        "DDOS": 66600,
+        "PORTSCAN": 107569
+      },
+      "counts_dev": {
+        "BENIGN": 238270,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 24922
+      },
+      "counts_test": {
+        "BENIGN": 238269,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23936
+      }
+    },
+    "1": {
+      "n_train": 1412390,
+      "n_dev": 303377,
+      "n_test": 302832,
+      "counts_train": {
+        "BENIGN": 1111922,
+        "BRUTE_FORCE": 4853,
+        "DOS": 120144,
+        "DDOS": 66600,
+        "PORTSCAN": 108871
+      },
+      "counts_dev": {
+        "BENIGN": 238270,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 24050
+      },
+      "counts_test": {
+        "BENIGN": 238269,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23506
+      }
+    },
+    "2": {
+      "n_train": 1413252,
+      "n_dev": 302520,
+      "n_test": 302827,
+      "counts_train": {
+        "BENIGN": 1111917,
+        "BRUTE_FORCE": 4853,
+        "DOS": 120144,
+        "DDOS": 66600,
+        "PORTSCAN": 109738
+      },
+      "counts_dev": {
+        "BENIGN": 238276,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23187
+      },
+      "counts_test": {
+        "BENIGN": 238268,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23502
+      }
+    },
+    "3": {
+      "n_train": 1412677,
+      "n_dev": 302917,
+      "n_test": 303005,
+      "counts_train": {
+        "BENIGN": 1111922,
+        "BRUTE_FORCE": 4853,
+        "DOS": 120144,
+        "DDOS": 66600,
+        "PORTSCAN": 109158
+      },
+      "counts_dev": {
+        "BENIGN": 238270,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23590
+      },
+      "counts_test": {
+        "BENIGN": 238269,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 23679
+      }
+    },
+    "4": {
+      "n_train": 1408944,
+      "n_dev": 304203,
+      "n_test": 305452,
+      "counts_train": {
+        "BENIGN": 1111918,
+        "BRUTE_FORCE": 4853,
+        "DOS": 120144,
+        "DDOS": 66600,
+        "PORTSCAN": 105429
+      },
+      "counts_dev": {
+        "BENIGN": 238268,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 24878
+      },
+      "counts_test": {
+        "BENIGN": 238275,
+        "BRUTE_FORCE": 1040,
+        "DOS": 25745,
+        "DDOS": 14272,
+        "PORTSCAN": 26120
+      }
+    }
+  }
+}

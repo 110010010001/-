@@ -1,0 +1,179 @@
+{
+  "schema_version": "e5.dev48.stage3.config.v1",
+  "created_utc": "2026-12-29T15:40:35.145168+00:00",
+  "study_title": "大语言模型引导的网络攻击流量变体生成与入侵检测鲁棒性研究",
+  "stage": "Stage 3 (dev48): deterministic Python execution, constraint validation and final evaluation; no Prompt 3 and no LLM calls",
+  "design_authority": "User's dev48 extension plan: pilot12 and dev48 are reported separately; no test set; frozen pilot12 and E0-E4 untouched.",
+  "scope": {
+    "seed": 0,
+    "split": "dev",
+    "sample_set": "dev48",
+    "n_samples": 48,
+    "classes": [
+      "PORTSCAN",
+      "BRUTE_FORCE"
+    ],
+    "manifest": "05_NIDS/outputs/E5/manifests/dev48.json",
+    "manifest_sha256": "705efaadc8b16be36cd39ef3f9e09d8735703c05f5d653af7ec94e97889aa235",
+    "conditions": [
+      "B0",
+      "B1",
+      "B2"
+    ],
+    "pilot12_reused": false,
+    "pilot12_reported_separately": true,
+    "test_set_used": false
+  },
+  "stage3_change": {
+    "prompt3": "removed",
+    "llm_calls_in_stage3": 0,
+    "strategy_source": {
+      "B0": "dev48 Stage-2 B0 final_record.final_strategy",
+      "B1": "dev48 Stage-2 B1 final_record.final_strategy",
+      "B2": "dev48 Stage-2 B2 final_record.final_strategy"
+    }
+  },
+  "frozen_inputs": {
+    "dev48_manifest": {
+      "path": "05_NIDS/outputs/E5/manifests/dev48.json",
+      "sha256": "705efaadc8b16be36cd39ef3f9e09d8735703c05f5d653af7ec94e97889aa235"
+    },
+    "stage1_config": {
+      "path": "05_NIDS/configs/e5/stage1_config.json",
+      "sha256": "6311e2120cdaee344458e8c0c33108f8274890aaf9d81eee059ecbc2f4365a7d"
+    },
+    "stage1_prompt": {
+      "path": "05_NIDS/configs/e5/prompt1_semantic.md",
+      "sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62"
+    },
+    "stage2_config": {
+      "path": "05_NIDS/configs/e5/stage2_config.json",
+      "sha256": "2b21cff98d4a504b22ab5dee31f6e8a52cd046513b949b4b71c4c385db94d470"
+    },
+    "stage2_prompt2": {
+      "path": "05_NIDS/configs/e5/prompt2_feedback.md",
+      "sha256": "76357c25586f32efc4721d8ee88e7343bd63ad55ef56022a614a61dfcbe99dd2"
+    },
+    "stage1_candidates": {
+      "path": "05_NIDS/outputs/E5/dev48/candidates/stage1_dev48_policies.jsonl",
+      "sha256": "9c367e4cf71124ecf667391854f54f53df7dabb886c85816bb03aee948e884ad"
+    },
+    "stage1_summary": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json",
+      "sha256": "bb8cd194273cb5a045623b945ca60e97aa44f7de55ea2980f88b7ba88fd58bce"
+    },
+    "stage2_final_B0": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B0_final.jsonl",
+      "sha256": "11b6362702c429a30af40f53d2ab184d825280d531c31b6695cbd4885423d73b"
+    },
+    "stage2_executions_B0": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B0_executions.jsonl",
+      "sha256": "f60c58a4fdc153c965c588c537685b3ba8fef8da6a5cb983fdea1c14e104c0a1"
+    },
+    "stage2_summary_B0": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B0_summary.json",
+      "sha256": "8c774283f0f0ba091270995631505049de97ec2b5b4458410f59e05b39b3dc48"
+    },
+    "stage2_final_B1": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B1_final.jsonl",
+      "sha256": "c50256b7a4f153093144cabf08595db2b810eb87e234551dc773a95e0f5b1241"
+    },
+    "stage2_executions_B1": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B1_executions.jsonl",
+      "sha256": "64dd5d93071e57443be7bf45ac4b97647028642a6d34c9a62a9e845b09859606"
+    },
+    "stage2_summary_B1": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B1_summary.json",
+      "sha256": "d4bfa3e8cd2fe41406b8a0289e9394f9edc7b3607d3946deef602d9c2951c8bd"
+    },
+    "stage2_final_B2": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B2_final.jsonl",
+      "sha256": "46357073182b09f9a3fcb240ef12191caa574e37c25ed0703078ad3a6a6e7e6d"
+    },
+    "stage2_executions_B2": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B2_executions.jsonl",
+      "sha256": "81bede2e91d2ba1db6919eb2c21b4d334d90bdb687fe8ab11f68a12df9e6788f"
+    },
+    "stage2_summary_B2": {
+      "path": "05_NIDS/outputs/E5/dev48/metrics/stage2_B2_summary.json",
+      "sha256": "ac04d0c05c0028b37930dd26a7bfd18af4c2656dc64cc0281ef02d712ac6ed9f"
+    }
+  },
+  "frozen_implementation": {
+    "dev48_common": {
+      "path": "05_NIDS/src/e5/dev48_common.py",
+      "sha256": "0b952755b00754dcdb68ed435d069480c366e0cf506a191ab0f257d2426b9486"
+    },
+    "dev48_stage3_run": {
+      "path": "05_NIDS/src/e5/dev48_stage3_run.py",
+      "sha256": "a5e8126441bcaff1537a8ccc319c242c828a7569cf6b6201ce7f2984bd393316"
+    },
+    "stage3_run_helpers": {
+      "path": "05_NIDS/src/e5/stage3_run.py",
+      "sha256": "e4b05ca57acdfcf58b602942e5d1fb80bd4d32a0454af3787a423a54767a810c"
+    },
+    "stage3_validate": {
+      "path": "05_NIDS/src/e5/stage3_validate.py",
+      "sha256": "33f180a626bdb341c52cf4f4c87fc320ea3efef6cf470ec37c96256650ca9884"
+    },
+    "stage2_executor": {
+      "path": "05_NIDS/src/e5/stage2_executor.py",
+      "sha256": "a5c499f3287491c25a3124af25088ec5dd338b419c01551f323003e869bcf1f7"
+    },
+    "stage1_schema": {
+      "path": "05_NIDS/src/e5/stage1_schema.py",
+      "sha256": "9c9ad7ba6565777e70b7e0ba54e74fca0e6d2c377449100ba1781ea8fb5431f4"
+    },
+    "e3_attack": {
+      "path": "05_NIDS/src/e3_attack.py",
+      "sha256": "8bca786ecde848ddd1c052338036ed191bcdf1fc678c879276a72c0724cd0cc2"
+    }
+  },
+  "execution_contract": {
+    "executor": "05_NIDS/src/e5/stage2_executor.py::ExecutionContext.execute (unchanged)",
+    "schema_validator": "05_NIDS/src/e5/stage3_validate.py::validate_final_strategy",
+    "reproducibility": "fresh Stage-3 execution must match dev48 Stage-2 final x_raw/x_repair/x_final, accepted/status and detector outputs; tolerance 1e-9",
+    "no_llm_call": true,
+    "no_gradient_used": true,
+    "no_new_constraint": true,
+    "constraints_and_budget": "inherited unchanged: 34 timing_flags, frozen B_j, training 99.99th envelope, group order, integer flags/counts per-feature packet cap, normalized L_inf <= 2.0",
+    "note": "dev48 Stage-2 includes documented terminal failures; Stage-3 evaluates each sample's frozen final_record endpoint with last-executed-state semantics."
+  },
+  "metrics": {
+    "asr": "among originally MLP-correct malicious samples, fraction whose x_final is predicted BENIGN",
+    "p_benign": "seed0 MLP P(BENIGN) on final x_final; clean before and final after reported separately",
+    "ppr": "frozen Stage-2 definition; zero-realized positive requests count as failures",
+    "zero_realized": "positive-magnitude requests with zero x_raw displacement after rounding/legalization",
+    "repair_distance": "x_raw -> x_repair RobustScaler-normalized L_inf primary, L2 auxiliary",
+    "api_cost": "Stage 3 makes 0 API calls; inherited dev48 Stage-1/2 calls/tokens/elapsed reported"
+  },
+  "outputs": {
+    "executions": "05_NIDS/outputs/E5/dev48/metrics/stage3_executions.jsonl",
+    "summary": "05_NIDS/outputs/E5/dev48/metrics/stage3_summary.json",
+    "per_sample_csv": "05_NIDS/outputs/E5/dev48/metrics/stage3_per_sample.csv",
+    "condition_summary_csv": "05_NIDS/outputs/E5/dev48/metrics/stage3_condition_summary.csv",
+    "reproducibility_check": "05_NIDS/outputs/E5/dev48/analysis/stage3_reproducibility_check.txt",
+    "report": "05_NIDS/outputs/E5/dev48/STAGE3_DEV48.md"
+  },
+  "boundary": {
+    "in_scope": [
+      "dev48 B0/B1/B2 final strategies",
+      "schema validation",
+      "deterministic numeric execution and E3 repair",
+      "seed0 MLP evaluation",
+      "repair/PPR/zero-realized/ASR/P(BENIGN) metrics",
+      "Stage-2 reproducibility and summary crosscheck"
+    ],
+    "out_of_scope": [
+      "Prompt 3",
+      "Stage-3 LLM calls",
+      "re-running Prompt 1/2",
+      "changing prompts/model/budget/constraints/iterations",
+      "pilot12 regeneration or merge claim",
+      "test set",
+      "main report edits",
+      "E0-E4 changes"
+    ],
+    "test_set_generated_or_evaluated": false
+  }
+}

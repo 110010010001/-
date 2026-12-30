@@ -1,0 +1,9 @@
+[
+  {
+    "condition": "B1",
+    "sample_id": "E5-BF-08",
+    "round": 2,
+    "reason": "json_invalid",
+    "detail": "JSONDecodeError: Unterminated string starting at: line 124 column 5 (char 7020)"
+  }
+]

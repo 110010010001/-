@@ -1,0 +1,35 @@
+index,feature,group,data_type,unit,budget_B_j,train_envelope_max
+15,Flow IAT Mean,flow_iat,continuous,microsecond,2227193.125,64096464.0
+16,Flow IAT Std,flow_iat,continuous,microsecond,6304735.25,68857904.0
+17,Flow IAT Max,flow_iat,continuous,microsecond,20019537.0,119660032.0
+18,Flow IAT Min,flow_iat,continuous,microsecond,1068.0,64096464.0
+20,Fwd IAT Mean,fwd_iat,continuous,microsecond,3937028.75,119370528.0
+21,Fwd IAT Std,fwd_iat,continuous,microsecond,7506778.75,74181040.0
+22,Fwd IAT Max,fwd_iat,continuous,microsecond,20095988.0,119689528.0
+23,Fwd IAT Min,fwd_iat,continuous,microsecond,350.0,119370528.0
+25,Bwd IAT Mean,bwd_iat,continuous,microsecond,4725578.25,119259984.0
+26,Bwd IAT Std,bwd_iat,continuous,microsecond,4859121.75,77680752.0
+27,Bwd IAT Max,bwd_iat,continuous,microsecond,13906312.0,119626176.0
+28,Bwd IAT Min,bwd_iat,continuous,microsecond,374.0,119259984.0
+29,Fwd PSH Flags,directional_tcp_flags,integer_count,count,6.0,144.0
+30,Bwd PSH Flags,directional_tcp_flags,integer_count,count,6.0,402.875
+31,Fwd URG Flags,directional_tcp_flags,integer_count,count,2.0,0.0
+32,Bwd URG Flags,directional_tcp_flags,integer_count,count,2.0,0.0
+33,Fwd RST Flags,directional_tcp_flags,integer_count,count,4.0,27.0
+34,Bwd RST Flags,directional_tcp_flags,integer_count,count,2.0,4.0
+44,FIN Flag Count,tcp_flag_counts,integer_count,count,4.0,8.0
+45,SYN Flag Count,tcp_flag_counts,integer_count,count,4.0,7.0
+46,RST Flag Count,tcp_flag_counts,integer_count,count,4.0,27.0
+47,PSH Flag Count,tcp_flag_counts,integer_count,count,14.0,564.25
+48,ACK Flag Count,tcp_flag_counts,integer_count,count,40.0,7290.625
+49,URG Flag Count,tcp_flag_counts,integer_count,count,2.0,0.0
+50,CWR Flag Count,tcp_flag_counts,integer_count,count,2.0,1.0
+51,ECE Flag Count,tcp_flag_counts,integer_count,count,2.0,2.0
+70,Active Mean,active_idle,continuous,microsecond,347315.0,19335684.0
+71,Active Std,active_idle,continuous,microsecond,2.0,14339726.0
+72,Active Max,active_idle,continuous,microsecond,605644.0,37661680.0
+73,Active Min,active_idle,continuous,microsecond,173536.0,16386996.0
+74,Idle Mean,active_idle,continuous,microsecond,19924259.0,119660032.0
+75,Idle Std,active_idle,continuous,microsecond,2.0,70166752.0
+76,Idle Max,active_idle,continuous,microsecond,20019625.0,119660032.0
+77,Idle Min,active_idle,continuous,microsecond,19066939.0,119660032.0

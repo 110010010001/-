@@ -1,0 +1,370 @@
+{
+  "split": "dev",
+  "seed": 20261229,
+  "per_class": 30,
+  "selection": "MLP-correct malicious flows; one row per unique group hash; random groups",
+  "whitelist": "timing_flags",
+  "samples": [
+    {
+      "row": 1563186,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "9120584573617192070"
+    },
+    {
+      "row": 1565234,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "16717898242609080864"
+    },
+    {
+      "row": 1567408,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "16340301096638632960"
+    },
+    {
+      "row": 1647580,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "10229535856889185836"
+    },
+    {
+      "row": 1651731,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "7821737541921175721"
+    },
+    {
+      "row": 1685956,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "2179488063604133277"
+    },
+    {
+      "row": 1697503,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "12855301567622047832"
+    },
+    {
+      "row": 1707446,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "14155211582269594267"
+    },
+    {
+      "row": 1718552,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "9674598871387660676"
+    },
+    {
+      "row": 1735624,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "6374805640718534998"
+    },
+    {
+      "row": 1789813,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "9903509915101297843"
+    },
+    {
+      "row": 1818322,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "4578838440818748162"
+    },
+    {
+      "row": 1824177,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "11100155667666198043"
+    },
+    {
+      "row": 1829379,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "7714109120862550979"
+    },
+    {
+      "row": 1833993,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "14292436096810304970"
+    },
+    {
+      "row": 1852841,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "17189245379911610241"
+    },
+    {
+      "row": 1864037,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "5745360495559196174"
+    },
+    {
+      "row": 1892287,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "6887700812797285894"
+    },
+    {
+      "row": 1896141,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "4932510943477444283"
+    },
+    {
+      "row": 1915381,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "13294856753849167260"
+    },
+    {
+      "row": 1933358,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "12739488828584321344"
+    },
+    {
+      "row": 1943110,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "12942654809243804797"
+    },
+    {
+      "row": 1948498,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "12782087246770276675"
+    },
+    {
+      "row": 1951047,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "6812771325582068993"
+    },
+    {
+      "row": 1971928,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "5399713718555346547"
+    },
+    {
+      "row": 1975549,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "2761146731655968837"
+    },
+    {
+      "row": 1994950,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "2133500491031040572"
+    },
+    {
+      "row": 1995317,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "13546123832400910847"
+    },
+    {
+      "row": 2001686,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "4264860663397813348"
+    },
+    {
+      "row": 2018297,
+      "label": 4,
+      "attack_type": "PORTSCAN",
+      "group_hash": "4791570352472187664"
+    },
+    {
+      "row": 500889,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "4060332996279693797"
+    },
+    {
+      "row": 503285,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "2004105178843409006"
+    },
+    {
+      "row": 514667,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "6588633594238985794"
+    },
+    {
+      "row": 517985,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "13889939195853208137"
+    },
+    {
+      "row": 529779,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "3917099663637300265"
+    },
+    {
+      "row": 531586,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "10812767656406225218"
+    },
+    {
+      "row": 532246,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "4948342160974682252"
+    },
+    {
+      "row": 538782,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "16889828322508337181"
+    },
+    {
+      "row": 548143,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "1705333545739979257"
+    },
+    {
+      "row": 554466,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "14154675699317491620"
+    },
+    {
+      "row": 561498,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "16850638649225567958"
+    },
+    {
+      "row": 562488,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "9893900411930318458"
+    },
+    {
+      "row": 563851,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "4626300075455436277"
+    },
+    {
+      "row": 572077,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "13551956342136008295"
+    },
+    {
+      "row": 574514,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "9297353210948881387"
+    },
+    {
+      "row": 576919,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "3619354809090097215"
+    },
+    {
+      "row": 581634,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "14048551335054664493"
+    },
+    {
+      "row": 590972,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "5332102144270796729"
+    },
+    {
+      "row": 600869,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "15598992996498404524"
+    },
+    {
+      "row": 620850,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "9416263001990178602"
+    },
+    {
+      "row": 625990,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "3219947145062880977"
+    },
+    {
+      "row": 626948,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "326758138365425724"
+    },
+    {
+      "row": 629531,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "88566724321790786"
+    },
+    {
+      "row": 634907,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "7698080527211841013"
+    },
+    {
+      "row": 644481,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "11932745256672818686"
+    },
+    {
+      "row": 645143,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "6191869778802035947"
+    },
+    {
+      "row": 651105,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "16050321626013471211"
+    },
+    {
+      "row": 656446,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "7652026064139216715"
+    },
+    {
+      "row": 662848,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "15751843085455531551"
+    },
+    {
+      "row": 684774,
+      "label": 1,
+      "attack_type": "BRUTE_FORCE",
+      "group_hash": "15466616574722383777"
+    }
+  ],
+  "n": 60
+}

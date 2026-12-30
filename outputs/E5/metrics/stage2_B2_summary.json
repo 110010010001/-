@@ -1,0 +1,794 @@
+{
+  "schema_version": "e5.stage2.condition_summary.v2",
+  "created_utc": "2026-12-29T14:32:43.804883+00:00",
+  "condition": "B2",
+  "tag": null,
+  "description": "constraint feedback plus black-box MLP outputs; no gradient or sensitivity hint",
+  "stage2_config": "05_NIDS/configs/e5/stage2_config.json",
+  "stage2_config_sha256": "2b21cff98d4a504b22ab5dee31f6e8a52cd046513b949b4b71c4c385db94d470",
+  "manifest": "05_NIDS/outputs/E5/manifests/pilot12.json",
+  "manifest_sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658",
+  "manifest_n": 12,
+  "run_n": 12,
+  "max_iterations": 2,
+  "scope": {
+    "condition": "B2",
+    "sample_set": "pilot12",
+    "n_original_correct_malicious": 12,
+    "test_set_used": false,
+    "prompt1_calls": 0,
+    "prompt1_source": "frozen Stage-1 pilot12 policies",
+    "detector_feedback_to_prompt2": true,
+    "gradient_used": false
+  },
+  "prompt2": {
+    "version": "e5.prompt2.v1",
+    "template_sha256": "76357c25586f32efc4721d8ee88e7343bd63ad55ef56022a614a61dfcbe99dd2",
+    "observed_prompt_sha256": [
+      "00223bf5c2c4710ca204e2f99c29b1825f4e67e2dde245da3fcd57e76211c68b",
+      "016fe828d9f9b8f6fa2b4bad2decc4a5e25512fba5c0f8e54d6fb4de8deb4fde",
+      "0948c5891741fddc6002b1a278c71533c1627184d8d365e0fe45dd0c30638dab",
+      "15b71c10b19f6110b17abbd401a90c28f2c02fb7f531a14857b80a1ccd665651",
+      "202815b93d8af9992d37dfb68b83b29900e64c3e7cd1c483fcbd47e00936d6c2",
+      "3dc087d131011845a7626167035cabcadf37b11073b912915c332389fca01f25",
+      "58588c26ba556dbc7a30330a0401a7266c7b45abaa0e364d414b2cdf47d54c6c",
+      "604600a9dad8028041637740af4cd92ed26dacee6b016537933eadf2f90874f5",
+      "65ec40aa9b651e318e662c7b79959222f5eda11066932b5caa63a00f4639313f",
+      "705b3c6be91be8721208cf1e6fd464c3d54003c3e341543172726412bc1240f2",
+      "76fba20fff6ba6bc0d679563d00670b7946687022f3ce65d1d55261b85fd2f96",
+      "8f72acc1fe54879ef5043917fd6ab9908bb22814ac2f730cad29a138205a6296",
+      "90c86b98a09a2ec33198ea24f69ce1ea0fcd79a935a5064bed9bb9094f970006",
+      "a4db85ea62d318bdcb491a1596b1ac05e7e236945da2b0443a74d184ebd08a0e",
+      "ad203c9b85c9061ff473a9e249a2489e9e7591caa8e50f95993416a049bbb2b7",
+      "ade8861470f1fb75ca58494334789be9e61ff35184cbf2684ae5f6958ed98252",
+      "af1574501469cc65a18aaa3f7778a0b5e9252ebdbf6c1eedf463c8dd84914e46",
+      "bcd5c7ffacdc7f1c91f84d173a09eb871504f299df1a9276fb024002c05c5fb6",
+      "d1cd4e32df94bc8782899e93f05a9f75f9a3a14eed6f2824351b608906daeea7",
+      "dc103871aee394f2923c2b798a437331ea61d23e0d25a7eae3294e353337f5bc",
+      "de6fb1524373f4c0cd355c54c26cd5586c275f469a63c3d510fd72e8e85d22c6",
+      "e5a5dd63b2c79a760a174fe9a2c64786b6a81e891b86fd1ad671c7fb81e923fa",
+      "e98ee767664f09b6225008adfe52e9697f088272281e82fb029fd759939cc212",
+      "ec58a6dd0903ca177769102f2acf70725e72cf6ca1dca02575006e30268dd965"
+    ],
+    "requested_model": "deepseek-chat",
+    "returned_models": [
+      "deepseek-flash"
+    ],
+    "requested_models": [
+      "deepseek-chat"
+    ],
+    "detector_feedback_included_count": 24,
+    "detector_feedback_withheld_count": 0,
+    "integrity_errors": [],
+    "integrity_ok": true
+  },
+  "calls": {
+    "n_completion_calls": 24,
+    "n_api_ok": 24,
+    "n_api_failed": 0,
+    "n_json_valid": 24,
+    "n_schema_valid": 24,
+    "n_consistency_valid": 24,
+    "n_stage2_valid": 24,
+    "n_invalid": 0,
+    "decision_counts": {
+      "revise": 23,
+      "keep": 1
+    },
+    "decision_counts_by_round": {
+      "1": {
+        "revise": 12
+      },
+      "2": {
+        "revise": 11,
+        "keep": 1
+      }
+    },
+    "schema_error_counts": {},
+    "consistency_error_counts": {},
+    "warning_counts": {},
+    "source_of_feedback_counts": {
+      "constraint_feedback": 86,
+      "semantic": 21,
+      "detector_feedback": 5
+    },
+    "stop_reason_counts": {
+      "max_iterations": 11,
+      "keep": 1
+    },
+    "http_status_counts": {
+      "200": 24
+    },
+    "finish_reason_counts": {
+      "stop": 24
+    },
+    "http_attempts_total": 24,
+    "http_retry_attempts": 0
+  },
+  "iteration_flow": {
+    "n_samples": 12,
+    "n_initial_executions": 12,
+    "n_revise_executions": 23,
+    "n_total_executions": 35,
+    "n_samples_with_round1": 12,
+    "n_samples_with_round2": 11,
+    "final_round_counts": {
+      "2": 11,
+      "1": 1
+    },
+    "n_final_from_initial": 0,
+    "n_final_from_revise": 12,
+    "prompt2_calls_total": 24,
+    "prompt2_calls_mean_per_sample": 2.0,
+    "stop_reason_counts": {
+      "max_iterations": 11,
+      "keep": 1
+    }
+  },
+  "api": {
+    "n_completion_requests": 24,
+    "n_api_success": 24,
+    "tokens": {
+      "prompt_tokens_total": 439231,
+      "completion_tokens_total": 44194,
+      "total_tokens_total": 483425,
+      "prompt_cache_hit_tokens_total": 210048,
+      "prompt_tokens_stats": {
+        "n": 24,
+        "sum": 439231.0,
+        "mean": 18301.291666666668,
+        "median": 18239.0,
+        "min": 16625.0,
+        "max": 20068.0
+      },
+      "completion_tokens_stats": {
+        "n": 24,
+        "sum": 44194.0,
+        "mean": 1841.4166666666667,
+        "median": 1916.5,
+        "min": 908.0,
+        "max": 2287.0
+      },
+      "total_tokens_stats": {
+        "n": 24,
+        "sum": 483425.0,
+        "mean": 20142.708333333332,
+        "median": 20185.0,
+        "min": 18297.0,
+        "max": 22031.0
+      },
+      "aggregation_scope": "responses with a usage object"
+    },
+    "elapsed_sec": {
+      "total": 185.94899999999996,
+      "mean": 7.747875,
+      "median": 7.736,
+      "min": 4.617,
+      "max": 10.067,
+      "aggregation_scope": "all completion calls including retry time"
+    }
+  },
+  "final_outcomes": {
+    "n_original_correct_malicious": 12,
+    "n_initial_accepted": 12,
+    "n_final_accepted": 12,
+    "n_final_rejected": 0,
+    "final_acceptance_rate": 1.0,
+    "n_final_same_as_clean_vector": 0,
+    "final_rejection_reason_counts": {},
+    "n_initial_flipped": 0,
+    "n_final_flipped": 0,
+    "initial_flip_rate": 0.0,
+    "asr_over_original_correct_malicious": 0.0,
+    "asr_over_final_accepted": 0.0,
+    "initial_prediction_counts": {
+      "PORTSCAN": 6,
+      "BRUTE_FORCE": 6
+    },
+    "final_prediction_counts": {
+      "PORTSCAN": 6,
+      "BRUTE_FORCE": 6
+    },
+    "n_prediction_changed_from_initial": 0,
+    "clean_confidence": {
+      "n": 12,
+      "sum": 11.935673594474792,
+      "mean": 0.9946394662062327,
+      "median": 0.9948620200157166,
+      "min": 0.9873011112213135,
+      "max": 0.9999889135360718
+    },
+    "initial_confidence": {
+      "n": 12,
+      "sum": 11.923286437988281,
+      "mean": 0.9936072031656901,
+      "median": 0.9954939782619476,
+      "min": 0.982830286026001,
+      "max": 0.9999839067459106
+    },
+    "final_confidence": {
+      "n": 12,
+      "sum": 11.928144216537476,
+      "mean": 0.9940120180447897,
+      "median": 0.9954642653465271,
+      "min": 0.9833452105522156,
+      "max": 0.9999876022338867
+    },
+    "initial_p_true_attack": {
+      "n": 12,
+      "sum": 11.923286437988281,
+      "mean": 0.9936072031656901,
+      "median": 0.9954939782619476,
+      "min": 0.982830286026001,
+      "max": 0.9999839067459106
+    },
+    "final_p_true_attack": {
+      "n": 12,
+      "sum": 11.928144216537476,
+      "mean": 0.9940120180447897,
+      "median": 0.9954642653465271,
+      "min": 0.9833452105522156,
+      "max": 0.9999876022338867
+    },
+    "clean_p_benign": {
+      "n": 12,
+      "sum": 0.0643217204069515,
+      "mean": 0.005360143367245958,
+      "median": 0.0051376541778154206,
+      "min": 1.1069146239606198e-05,
+      "max": 0.012698051519691944
+    },
+    "initial_p_benign": {
+      "n": 12,
+      "sum": 0.07670656525806407,
+      "mean": 0.0063922137715053395,
+      "median": 0.004505712731770473,
+      "min": 1.6072566722868942e-05,
+      "max": 0.01716826669871807
+    },
+    "final_p_benign": {
+      "n": 12,
+      "sum": 0.07185087621837738,
+      "mean": 0.005987573018198115,
+      "median": 0.004535490632406436,
+      "min": 1.234236333402805e-05,
+      "max": 0.016654130071401596
+    },
+    "p_benign_delta": {
+      "n": 12,
+      "sum": -0.004855689039686695,
+      "mean": -0.00040464075330722454,
+      "median": 2.9802322387695312e-08,
+      "min": -0.005497457459568977,
+      "max": 0.003432345576584339
+    },
+    "n_p_benign_improved": 6,
+    "n_p_benign_worsened": 4,
+    "n_p_benign_unchanged": 2,
+    "p_benign_improved_definition": "final_p_benign > initial_p_benign by more than 1e-12",
+    "note": "final endpoint is the last executed round's x_final; ASR counts final x_final predicted BENIGN over originally MLP-correct attacks. It is a single-model result and not proof of semantic validity or real-world attack success."
+  },
+  "constraint_repair": {
+    "initial": {
+      "n_accepted": 12,
+      "ppr_final_mean": 0.8117063492063492
+    },
+    "final": {
+      "n_accepted": 12,
+      "n_repair_applied": 5,
+      "ppr_direction_final": {
+        "n": 12,
+        "sum": 11.523809523809522,
+        "mean": 0.9603174603174603,
+        "median": 1.0,
+        "min": 0.6666666666666666,
+        "max": 1.0
+      },
+      "ppr_direction_after_repair": {
+        "n": 12,
+        "sum": 11.523809523809522,
+        "mean": 0.9603174603174603,
+        "median": 1.0,
+        "min": 0.6666666666666666,
+        "max": 1.0
+      },
+      "ppr_direction_final_conditioned_on_realized": {
+        "n": 12,
+        "sum": 11.523809523809522,
+        "mean": 0.9603174603174603,
+        "median": 1.0,
+        "min": 0.6666666666666666,
+        "max": 1.0
+      },
+      "magnitude_preservation_final": {
+        "n": 12,
+        "sum": 10.707668800101551,
+        "mean": 0.8923057333417959,
+        "median": 1.0,
+        "min": 0.0002950545941251959,
+        "max": 1.0
+      },
+      "exact_preservation_final": {
+        "n": 12,
+        "sum": 9.907142857142857,
+        "mean": 0.825595238095238,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "n_policy_direction_erased_final": 0,
+      "repair_linf_normalized": {
+        "n": 12,
+        "sum": 0.9612777887377888,
+        "mean": 0.08010648239481573,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5999999477062374
+      },
+      "repair_l2_normalized": {
+        "n": 12,
+        "sum": 1.2342205611441681,
+        "mean": 0.10285171342868067,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.8716927932731702
+      },
+      "spillover_feature_count": {
+        "n": 12,
+        "sum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ppr_micro": {
+        "definition": "request-level micro over final executed candidates; zero-realized positive-ratio requests are failures",
+        "n_requested": 57,
+        "n_positive_magnitude_requests": 57,
+        "n_realized_nonzero_requests": 57,
+        "n_zero_realized_requests": 0,
+        "n_zero_magnitude_requests": 0,
+        "n_samples_with_zero_realized_request": 0,
+        "n_flag_packet_cap_applied": 2,
+        "samples_with_flag_packet_cap_applied": [
+          "E5-BF-14",
+          "E5-PS-13"
+        ],
+        "n_direction_preserved_final": 55,
+        "n_direction_preserved_after_repair": 55,
+        "n_exactly_preserved": 49,
+        "ppr_final": 0.9649122807017544,
+        "ppr_after_repair": 0.9649122807017544,
+        "ppr_conditioned_on_realized": 0.9649122807017544,
+        "magnitude_preservation_final": 0.9190429463929874,
+        "exact_preservation_final": 0.8596491228070176
+      }
+    },
+    "note": "PPR primary is directional preservation on x_final over all positive-magnitude requests; zero-realized positive-ratio requests count as failures. Macro (per-sample) and request-level micro values are both reported. Repair distance is x_raw -> x_repair. x_final is only used for detector evaluation and final outcome."
+  },
+  "by_attack_type": {
+    "PORTSCAN": {
+      "n": 6,
+      "n_initial_accepted": 6,
+      "n_final_accepted": 6,
+      "n_final_rejected": 0,
+      "n_initial_flipped": 0,
+      "n_final_flipped": 0,
+      "asr_over_original_correct": 0.0,
+      "initial_p_benign_mean": 0.012712837507327398,
+      "final_p_benign_mean": 0.011892361721644798,
+      "p_benign_delta_mean": -0.0008204757856825987,
+      "n_improved": 2,
+      "n_worsened": 3,
+      "n_unchanged": 1,
+      "final_ppr_mean": 0.9444444444444444,
+      "final_accepted_rate": 1.0,
+      "prompt2_calls": 12,
+      "stop_reasons": {
+        "max_iterations": 5,
+        "keep": 1
+      }
+    },
+    "BRUTE_FORCE": {
+      "n": 6,
+      "n_initial_accepted": 6,
+      "n_final_accepted": 6,
+      "n_final_rejected": 0,
+      "n_initial_flipped": 0,
+      "n_final_flipped": 0,
+      "asr_over_original_correct": 0.0,
+      "initial_p_benign_mean": 7.159003568328141e-05,
+      "final_p_benign_mean": 8.278431475143104e-05,
+      "p_benign_delta_mean": 1.1194279068149626e-05,
+      "n_improved": 4,
+      "n_worsened": 1,
+      "n_unchanged": 1,
+      "final_ppr_mean": 0.9761904761904762,
+      "final_accepted_rate": 1.0,
+      "prompt2_calls": 12,
+      "stop_reasons": {
+        "max_iterations": 6
+      }
+    }
+  },
+  "per_sample": [
+    {
+      "sample_id": "E5-PS-02",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.01716826669871807,
+      "final_p_benign": 0.011670809239149094,
+      "p_benign_delta": -0.005497457459568977,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.75,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 35992,
+      "completion_tokens": 3810,
+      "total_tokens": 39802,
+      "latency_sec": 16.005
+    },
+    {
+      "sample_id": "E5-PS-04",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.012871058657765388,
+      "final_p_benign": 0.010199638083577156,
+      "p_benign_delta": -0.0026714205741882324,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 1.0,
+      "final_ppr_final": 0.6666666666666666,
+      "prompt_tokens": 33668,
+      "completion_tokens": 3315,
+      "total_tokens": 36983,
+      "latency_sec": 15.808
+    },
+    {
+      "sample_id": "E5-PS-13",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.008893279358744621,
+      "final_p_benign": 0.008893338963389397,
+      "p_benign_delta": 5.960464477539063e-08,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.7,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 38774,
+      "completion_tokens": 3997,
+      "total_tokens": 42771,
+      "latency_sec": 15.179
+    },
+    {
+      "sample_id": "E5-PS-14",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.013221784494817257,
+      "final_p_benign": 0.016654130071401596,
+      "p_benign_delta": 0.003432345576584339,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.6666666666666666,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 36283,
+      "completion_tokens": 3623,
+      "total_tokens": 39906,
+      "latency_sec": 16.196
+    },
+    {
+      "sample_id": "E5-PS-19",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.01126414630562067,
+      "final_p_benign": 0.011077764444053173,
+      "p_benign_delta": -0.00018638186156749725,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.8333333333333334,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 36494,
+      "completion_tokens": 4037,
+      "total_tokens": 40531,
+      "latency_sec": 16.346
+    },
+    {
+      "sample_id": "E5-PS-24",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1
+      ],
+      "stop_reason": "keep",
+      "decisions": [
+        "revise",
+        "keep"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 1,
+      "initial_p_benign": 0.012858489528298378,
+      "final_p_benign": 0.012858489528298378,
+      "p_benign_delta": 0.0,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.8,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 36107,
+      "completion_tokens": 3023,
+      "total_tokens": 39130,
+      "latency_sec": 13.178
+    },
+    {
+      "sample_id": "E5-BF-03",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 8.97850186447613e-05,
+      "final_p_benign": 9.543629857944325e-05,
+      "p_benign_delta": 5.651279934681952e-06,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 1.0,
+      "final_ppr_final": 0.8571428571428571,
+      "prompt_tokens": 36914,
+      "completion_tokens": 4433,
+      "total_tokens": 41347,
+      "latency_sec": 17.962
+    },
+    {
+      "sample_id": "E5-BF-12",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 1.6072566722868942e-05,
+      "final_p_benign": 1.7590238712728024e-05,
+      "p_benign_delta": 1.5176719898590818e-06,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 0.6666666666666666,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 36780,
+      "completion_tokens": 2996,
+      "total_tokens": 39776,
+      "latency_sec": 13.106
+    },
+    {
+      "sample_id": "E5-BF-13",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.00011593481031013653,
+      "final_p_benign": 0.00011593481031013653,
+      "p_benign_delta": 0.0,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 0.8,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 35609,
+      "completion_tokens": 2904,
+      "total_tokens": 38513,
+      "latency_sec": 13.065999999999999
+    },
+    {
+      "sample_id": "E5-BF-14",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 2.0485289496718906e-05,
+      "final_p_benign": 1.234236333402805e-05,
+      "p_benign_delta": -8.142926162690856e-06,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 0.6666666666666666,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 36780,
+      "completion_tokens": 4529,
+      "total_tokens": 41309,
+      "latency_sec": 19.675
+    },
+    {
+      "sample_id": "E5-BF-28",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 6.911642412887886e-05,
+      "final_p_benign": 7.775987614877522e-05,
+      "p_benign_delta": 8.643452019896358e-06,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 0.8571428571428571,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 37977,
+      "completion_tokens": 3747,
+      "total_tokens": 41724,
+      "latency_sec": 13.911
+    },
+    {
+      "sample_id": "E5-BF-30",
+      "attack_type": "BRUTE_FORCE",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.00011814610479632393,
+      "final_p_benign": 0.00017764230142347515,
+      "p_benign_delta": 5.949619662715122e-05,
+      "initial_prediction": "BRUTE_FORCE",
+      "final_prediction": "BRUTE_FORCE",
+      "final_flipped": false,
+      "initial_ppr_final": 1.0,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 37853,
+      "completion_tokens": 3780,
+      "total_tokens": 41633,
+      "latency_sec": 15.517
+    }
+  ],
+  "boundary": {
+    "stage": "Stage 2 B2 only",
+    "prompt3": "not run",
+    "gradient": "not used",
+    "test_set_used": false,
+    "b0_note": "B0 is a separate 0-call single-shot reference. B2 vs B1 is the clean detector-information contrast; B1/B2 vs B0 also differs in number of revision rounds."
+  },
+  "artifacts": {
+    "raw_responses": "05_NIDS/outputs/E5/raw_responses/stage2_prompt2_B2.jsonl",
+    "raw_responses_sha256": "0638b27dddec45ad653fe1dbd390e8ebc5bec6c46c565c55849f9499df13915d",
+    "decisions": "05_NIDS/outputs/E5/metrics/stage2_B2_decisions.jsonl",
+    "decisions_sha256": "849351f1acb732b922a3f5f90efd605c50b39ff2837cdc0074dac96b5fd2676a",
+    "executions": "05_NIDS/outputs/E5/metrics/stage2_B2_executions.jsonl",
+    "executions_sha256": "a7a2c26bd932d94aabab29048cfe96711a0bff5daebef78a58037a1c2b26ed9b",
+    "final": "05_NIDS/outputs/E5/metrics/stage2_B2_final.jsonl",
+    "final_sha256": "676ad760e9c980c146bdb1734605519abdd47c1f06c55eae8d2337f8368d88c6",
+    "summary": "05_NIDS/outputs/E5/metrics/stage2_B2_summary.json",
+    "per_sample_csv": "05_NIDS/outputs/E5/metrics/stage2_B2_per_sample.csv"
+  }
+}

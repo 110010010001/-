@@ -1,0 +1,16 @@
+2026-12-28 08:48:48.078067342  Server listening on 0.0.0.0 port 2222.
+2026-12-28 08:48:48.078133914  Server listening on :: port 2222.
+2026-12-28 08:48:48.085266599  Connection to localhost (::1) 2222 port [tcp/*] succeeded!
+2026-12-28 08:48:48.091443933  Connection closed by ::1 port 42600 [preauth]
+2026-12-28 08:49:18.611603753  Received disconnect from 172.25.0.3 port 49192:11: Bye Bye [preauth]
+2026-12-28 08:49:18.611614555  Disconnected from authenticating user labuser 172.25.0.3 port 49192 [preauth]
+2026-12-28 08:49:18.916962494  Failed password for labuser from 172.25.0.3 port 49196 ssh2
+2026-12-28 08:49:18.925625361  Failed password for labuser from 172.25.0.3 port 49196 ssh2
+2026-12-28 08:49:18.935844080  Accepted password for labuser from 172.25.0.3 port 49196 ssh2
+2026-12-28 08:49:18.945173031  Read error from remote host 172.25.0.3 port 49196: Connection reset by peer
+2026-12-28 08:50:47.408539126  Received disconnect from 172.25.0.3 port 54340:11: Bye Bye [preauth]
+2026-12-28 08:50:47.408541943  Disconnected from authenticating user labuser 172.25.0.3 port 54340 [preauth]
+2026-12-28 08:50:47.714632361  Failed password for labuser from 172.25.0.3 port 54352 ssh2
+2026-12-28 08:50:47.723422095  Failed password for labuser from 172.25.0.3 port 54352 ssh2
+2026-12-28 08:50:47.733401055  Accepted password for labuser from 172.25.0.3 port 54352 ssh2
+2026-12-28 08:50:47.742761309  Read error from remote host 172.25.0.3 port 54352: Connection reset by peer

@@ -1,0 +1,193 @@
+{
+  "schema_version": "e5.stage2.condition_summary.v1",
+  "created_utc": "2026-12-29T14:32:08.709737+00:00",
+  "condition": "B0",
+  "description": "No-feedback single-shot reference: frozen Stage-1 Prompt-1 policy executed once by the shared Stage-2 Python adapter. No Prompt-2 call.",
+  "manifest": "05_NIDS/outputs/E5/manifests/pilot12.json",
+  "manifest_sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658",
+  "stage2_config": "05_NIDS/configs/e5/stage2_config.json",
+  "stage2_config_sha256": "2b21cff98d4a504b22ab5dee31f6e8a52cd046513b949b4b71c4c385db94d470",
+  "n_samples": 12,
+  "n_original_correct_malicious": 12,
+  "prompt2_calls": 0,
+  "api_calls": 0,
+  "n_executed_initial": 12,
+  "n_accepted_initial": 12,
+  "acceptance_rate_initial": 1.0,
+  "n_rejected": 0,
+  "failure_reason_counts": {},
+  "n_no_effect": 0,
+  "n_repair_applied": 10,
+  "n_policy_erased_after_repair": 0,
+  "n_policy_erased_final": 0,
+  "policy_preservation": {
+    "ppr_definition": "direction preservation on x_final over all positive-magnitude requested features; positive-ratio requests that round/legalize to zero displacement count as not preserved",
+    "ppr_final": {
+      "n": 12,
+      "sum": 9.74047619047619,
+      "mean": 0.8117063492063492,
+      "median": 0.8,
+      "min": 0.6666666666666666,
+      "max": 1.0
+    },
+    "ppr_after_repair": {
+      "n": 12,
+      "sum": 9.74047619047619,
+      "mean": 0.8117063492063492,
+      "median": 0.8,
+      "min": 0.6666666666666666,
+      "max": 1.0
+    },
+    "ppr_final_conditioned_on_realized": {
+      "n": 12,
+      "sum": 9.883333333333333,
+      "mean": 0.8236111111111111,
+      "median": 0.8,
+      "min": 0.6666666666666666,
+      "max": 1.0
+    },
+    "magnitude_preservation_final": {
+      "n": 12,
+      "sum": 8.203657628283562,
+      "mean": 0.6836381356902969,
+      "median": 0.6376420962167046,
+      "min": 0.400485725813148,
+      "max": 1.0
+    },
+    "exact_preservation_final": {
+      "n": 12,
+      "sum": 6.857142857142857,
+      "mean": 0.5714285714285714,
+      "median": 0.55,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "n_with_null_ppr": 0,
+    "n_requested_total": 69,
+    "n_positive_magnitude_requests_total": 69,
+    "n_realized_nonzero_requests_total": 68,
+    "n_zero_realized_requests_total": 1,
+    "n_zero_magnitude_requests_total": 0,
+    "n_direction_preserved_final_total": 55,
+    "n_direction_preserved_after_repair_total": 55,
+    "ppr_micro_final": 0.7971014492753623,
+    "ppr_micro_after_repair": 0.7971014492753623,
+    "ppr_micro_conditioned_on_realized": 0.8088235294117647,
+    "n_samples_with_zero_realized_request": 1,
+    "n_flag_packet_cap_applied": 2,
+    "samples_with_flag_packet_cap_applied": [
+      "E5-PS-13",
+      "E5-PS-19"
+    ]
+  },
+  "repair_distance": {
+    "primary_normalized_linf": {
+      "n": 12,
+      "sum": 1.8771415243390948,
+      "mean": 0.15642846036159122,
+      "median": 0.10000007424969226,
+      "min": 0.0,
+      "max": 0.40000009536743164
+    },
+    "normalized_l2": {
+      "n": 12,
+      "sum": 2.556956403388906,
+      "mean": 0.21307970028240883,
+      "median": 0.1868400172967037,
+      "min": 0.0,
+      "max": 0.5777873163732153
+    },
+    "spillover_feature_count": {
+      "n": 12,
+      "sum": 3.0,
+      "mean": 0.25,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 2.0
+    },
+    "n_with_any_repair": 10
+  },
+  "detector": {
+    "evaluated_model": "seed0 MLP",
+    "n_evaluated_variants": 12,
+    "prediction_counts_after": {
+      "PORTSCAN": 6,
+      "BRUTE_FORCE": 6
+    },
+    "n_flipped_to_benign": 0,
+    "asr_over_original_correct_malicious": 0.0,
+    "asr_over_accepted": 0.0,
+    "p_benign_before": {
+      "n": 12,
+      "sum": 0.0643217204069515,
+      "mean": 0.005360143367245958,
+      "median": 0.0051376541778154206,
+      "min": 1.1069146239606198e-05,
+      "max": 0.012698051519691944
+    },
+    "p_benign_after": {
+      "n": 12,
+      "sum": 0.07670656525806407,
+      "mean": 0.0063922137715053395,
+      "median": 0.004505712731770473,
+      "min": 1.6072566722868942e-05,
+      "max": 0.01716826669871807
+    },
+    "confidence_before": {
+      "n": 12,
+      "sum": 11.935673594474792,
+      "mean": 0.9946394662062327,
+      "median": 0.9948620200157166,
+      "min": 0.9873011112213135,
+      "max": 0.9999889135360718
+    },
+    "confidence_after": {
+      "n": 12,
+      "sum": 11.923286437988281,
+      "mean": 0.9936072031656901,
+      "median": 0.9954939782619476,
+      "min": 0.982830286026001,
+      "max": 0.9999839067459106
+    },
+    "note": "ASR denominator is the 12 originally MLP-correct malicious pilot samples. B0 is a single-shot semantic reference, not a feedback result."
+  },
+  "by_attack_type": {
+    "PORTSCAN": {
+      "n": 6,
+      "n_accepted": 6,
+      "acceptance_rate": 1.0,
+      "n_flipped_to_benign": 0,
+      "asr_over_original_correct": 0.0,
+      "p_benign_before_mean": 0.010671095922589302,
+      "p_benign_after_mean": 0.012712837507327398,
+      "ppr_final_mean": 0.7916666666666666,
+      "ppr_after_repair_mean": 0.7916666666666666,
+      "mean_repairs_changed_features": 2.5
+    },
+    "BRUTE_FORCE": {
+      "n": 6,
+      "n_accepted": 6,
+      "acceptance_rate": 1.0,
+      "n_flipped_to_benign": 0,
+      "asr_over_original_correct": 0.0,
+      "p_benign_before_mean": 4.919081190261446e-05,
+      "p_benign_after_mean": 7.159003568328141e-05,
+      "ppr_final_mean": 0.8317460317460317,
+      "ppr_after_repair_mean": 0.8317460317460317,
+      "mean_repairs_changed_features": 3.1666666666666665
+    }
+  },
+  "boundary": {
+    "stage": "Stage 2 B0 only",
+    "test_set_used": false,
+    "prompt3": "not run",
+    "gradient": "not used"
+  },
+  "artifacts": {
+    "executions": "05_NIDS/outputs/E5/metrics/stage2_B0_executions.jsonl",
+    "executions_sha256": "7274c8f8f2487c26e57823e0862cafabbcd8c0e845ed125113ae4ff4c96c63ab",
+    "final": "05_NIDS/outputs/E5/metrics/stage2_B0_final.jsonl",
+    "summary": "05_NIDS/outputs/E5/metrics/stage2_B0_summary.json",
+    "final_sha256": "e8a4585db1036d2fb19a2a98ed6464e618bd3d4da2a970c9888c161f8761b6fb"
+  }
+}

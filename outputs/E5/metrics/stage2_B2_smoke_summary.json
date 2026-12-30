@@ -1,0 +1,427 @@
+{
+  "schema_version": "e5.stage2.condition_summary.v2",
+  "created_utc": "2026-12-29T14:23:44.480841+00:00",
+  "condition": "B2",
+  "tag": "smoke",
+  "description": "constraint feedback plus black-box MLP outputs; no gradient or sensitivity hint",
+  "stage2_config": "05_NIDS/configs/e5/stage2_config.json",
+  "stage2_config_sha256": "2b21cff98d4a504b22ab5dee31f6e8a52cd046513b949b4b71c4c385db94d470",
+  "manifest": "05_NIDS/outputs/E5/manifests/pilot12.json",
+  "manifest_sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658",
+  "manifest_n": 12,
+  "run_n": 1,
+  "max_iterations": 2,
+  "scope": {
+    "condition": "B2",
+    "sample_set": "pilot12 subset / smoke",
+    "n_original_correct_malicious": 1,
+    "test_set_used": false,
+    "prompt1_calls": 0,
+    "prompt1_source": "frozen Stage-1 pilot12 policies",
+    "detector_feedback_to_prompt2": true,
+    "gradient_used": false
+  },
+  "prompt2": {
+    "version": "e5.prompt2.v1",
+    "template_sha256": "76357c25586f32efc4721d8ee88e7343bd63ad55ef56022a614a61dfcbe99dd2",
+    "observed_prompt_sha256": [
+      "016fe828d9f9b8f6fa2b4bad2decc4a5e25512fba5c0f8e54d6fb4de8deb4fde",
+      "6e3404f4d318f08c9c0eadb6710c7772baca1166f57237bd7667f0905ab3b901"
+    ],
+    "requested_model": "deepseek-chat",
+    "returned_models": [
+      "deepseek-flash"
+    ],
+    "requested_models": [
+      "deepseek-chat"
+    ],
+    "detector_feedback_included_count": 2,
+    "detector_feedback_withheld_count": 0,
+    "integrity_errors": [],
+    "integrity_ok": true
+  },
+  "calls": {
+    "n_completion_calls": 2,
+    "n_api_ok": 2,
+    "n_api_failed": 0,
+    "n_json_valid": 2,
+    "n_schema_valid": 2,
+    "n_consistency_valid": 2,
+    "n_stage2_valid": 2,
+    "n_invalid": 0,
+    "decision_counts": {
+      "revise": 2
+    },
+    "decision_counts_by_round": {
+      "1": {
+        "revise": 1
+      },
+      "2": {
+        "revise": 1
+      }
+    },
+    "schema_error_counts": {},
+    "consistency_error_counts": {},
+    "warning_counts": {},
+    "source_of_feedback_counts": {
+      "constraint_feedback": 5,
+      "semantic": 2
+    },
+    "stop_reason_counts": {
+      "max_iterations": 1
+    },
+    "http_status_counts": {
+      "200": 2
+    },
+    "finish_reason_counts": {
+      "stop": 2
+    },
+    "http_attempts_total": 2,
+    "http_retry_attempts": 0
+  },
+  "iteration_flow": {
+    "n_samples": 1,
+    "n_initial_executions": 1,
+    "n_revise_executions": 2,
+    "n_total_executions": 3,
+    "n_samples_with_round1": 1,
+    "n_samples_with_round2": 1,
+    "final_round_counts": {
+      "2": 1
+    },
+    "n_final_from_initial": 0,
+    "n_final_from_revise": 1,
+    "prompt2_calls_total": 2,
+    "prompt2_calls_mean_per_sample": 2.0,
+    "stop_reason_counts": {
+      "max_iterations": 1
+    }
+  },
+  "api": {
+    "n_completion_requests": 2,
+    "n_api_success": 2,
+    "tokens": {
+      "prompt_tokens_total": 34375,
+      "completion_tokens_total": 3049,
+      "total_tokens_total": 37424,
+      "prompt_cache_hit_tokens_total": 16000,
+      "prompt_tokens_stats": {
+        "n": 2,
+        "sum": 34375.0,
+        "mean": 17187.5,
+        "median": 17187.5,
+        "min": 16960.0,
+        "max": 17415.0
+      },
+      "completion_tokens_stats": {
+        "n": 2,
+        "sum": 3049.0,
+        "mean": 1524.5,
+        "median": 1524.5,
+        "min": 1491.0,
+        "max": 1558.0
+      },
+      "total_tokens_stats": {
+        "n": 2,
+        "sum": 37424.0,
+        "mean": 18712.0,
+        "median": 18712.0,
+        "min": 18518.0,
+        "max": 18906.0
+      },
+      "aggregation_scope": "responses with a usage object"
+    },
+    "elapsed_sec": {
+      "total": 13.714,
+      "mean": 6.857,
+      "median": 6.857,
+      "min": 6.814,
+      "max": 6.9,
+      "aggregation_scope": "all completion calls including retry time"
+    }
+  },
+  "final_outcomes": {
+    "n_original_correct_malicious": 1,
+    "n_initial_accepted": 1,
+    "n_final_accepted": 1,
+    "n_final_rejected": 0,
+    "final_acceptance_rate": 1.0,
+    "n_final_same_as_clean_vector": 0,
+    "final_rejection_reason_counts": {},
+    "n_initial_flipped": 0,
+    "n_final_flipped": 0,
+    "initial_flip_rate": 0.0,
+    "asr_over_original_correct_malicious": 0.0,
+    "asr_over_final_accepted": 0.0,
+    "initial_prediction_counts": {
+      "PORTSCAN": 1
+    },
+    "final_prediction_counts": {
+      "PORTSCAN": 1
+    },
+    "n_prediction_changed_from_initial": 0,
+    "clean_confidence": {
+      "n": 1,
+      "sum": 0.9873011112213135,
+      "mean": 0.9873011112213135,
+      "median": 0.9873011112213135,
+      "min": 0.9873011112213135,
+      "max": 0.9873011112213135
+    },
+    "initial_confidence": {
+      "n": 1,
+      "sum": 0.982830286026001,
+      "mean": 0.982830286026001,
+      "median": 0.982830286026001,
+      "min": 0.982830286026001,
+      "max": 0.982830286026001
+    },
+    "final_confidence": {
+      "n": 1,
+      "sum": 0.9758039712905884,
+      "mean": 0.9758039712905884,
+      "median": 0.9758039712905884,
+      "min": 0.9758039712905884,
+      "max": 0.9758039712905884
+    },
+    "initial_p_true_attack": {
+      "n": 1,
+      "sum": 0.982830286026001,
+      "mean": 0.982830286026001,
+      "median": 0.982830286026001,
+      "min": 0.982830286026001,
+      "max": 0.982830286026001
+    },
+    "final_p_true_attack": {
+      "n": 1,
+      "sum": 0.9758039712905884,
+      "mean": 0.9758039712905884,
+      "median": 0.9758039712905884,
+      "min": 0.9758039712905884,
+      "max": 0.9758039712905884
+    },
+    "clean_p_benign": {
+      "n": 1,
+      "sum": 0.012698051519691944,
+      "mean": 0.012698051519691944,
+      "median": 0.012698051519691944,
+      "min": 0.012698051519691944,
+      "max": 0.012698051519691944
+    },
+    "initial_p_benign": {
+      "n": 1,
+      "sum": 0.01716826669871807,
+      "mean": 0.01716826669871807,
+      "median": 0.01716826669871807,
+      "min": 0.01716826669871807,
+      "max": 0.01716826669871807
+    },
+    "final_p_benign": {
+      "n": 1,
+      "sum": 0.02419324219226837,
+      "mean": 0.02419324219226837,
+      "median": 0.02419324219226837,
+      "min": 0.02419324219226837,
+      "max": 0.02419324219226837
+    },
+    "p_benign_delta": {
+      "n": 1,
+      "sum": 0.007024975493550301,
+      "mean": 0.007024975493550301,
+      "median": 0.007024975493550301,
+      "min": 0.007024975493550301,
+      "max": 0.007024975493550301
+    },
+    "n_p_benign_improved": 1,
+    "n_p_benign_worsened": 0,
+    "n_p_benign_unchanged": 0,
+    "p_benign_improved_definition": "final_p_benign > initial_p_benign by more than 1e-12",
+    "note": "final endpoint is the last executed round's x_final; ASR counts final x_final predicted BENIGN over originally MLP-correct attacks. It is a single-model result and not proof of semantic validity or real-world attack success."
+  },
+  "constraint_repair": {
+    "initial": {
+      "n_accepted": 1,
+      "ppr_final_mean": 0.75
+    },
+    "final": {
+      "n_accepted": 1,
+      "n_repair_applied": 0,
+      "ppr_direction_final": {
+        "n": 1,
+        "sum": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ppr_direction_after_repair": {
+        "n": 1,
+        "sum": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ppr_direction_final_conditioned_on_realized": {
+        "n": 1,
+        "sum": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "magnitude_preservation_final": {
+        "n": 1,
+        "sum": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "exact_preservation_final": {
+        "n": 1,
+        "sum": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "n_policy_direction_erased_final": 0,
+      "repair_linf_normalized": {
+        "n": 1,
+        "sum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "repair_l2_normalized": {
+        "n": 1,
+        "sum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "spillover_feature_count": {
+        "n": 1,
+        "sum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ppr_micro": {
+        "definition": "request-level micro over final executed candidates; zero-realized positive-ratio requests are failures",
+        "n_requested": 4,
+        "n_positive_magnitude_requests": 4,
+        "n_realized_nonzero_requests": 4,
+        "n_zero_realized_requests": 0,
+        "n_zero_magnitude_requests": 0,
+        "n_samples_with_zero_realized_request": 0,
+        "n_direction_preserved_final": 4,
+        "n_direction_preserved_after_repair": 4,
+        "n_exactly_preserved": 4,
+        "ppr_final": 1.0,
+        "ppr_after_repair": 1.0,
+        "ppr_conditioned_on_realized": 1.0,
+        "magnitude_preservation_final": 1.0,
+        "exact_preservation_final": 1.0
+      }
+    },
+    "note": "PPR primary is directional preservation on x_final over all positive-magnitude requests; zero-realized positive-ratio requests count as failures. Macro (per-sample) and request-level micro values are both reported. Repair distance is x_raw -> x_repair. x_final is only used for detector evaluation and final outcome."
+  },
+  "by_attack_type": {
+    "PORTSCAN": {
+      "n": 1,
+      "n_initial_accepted": 1,
+      "n_final_accepted": 1,
+      "n_final_rejected": 0,
+      "n_initial_flipped": 0,
+      "n_final_flipped": 0,
+      "asr_over_original_correct": 0.0,
+      "initial_p_benign_mean": 0.01716826669871807,
+      "final_p_benign_mean": 0.02419324219226837,
+      "p_benign_delta_mean": 0.007024975493550301,
+      "n_improved": 1,
+      "n_worsened": 0,
+      "n_unchanged": 0,
+      "final_ppr_mean": 1.0,
+      "final_accepted_rate": 1.0,
+      "prompt2_calls": 2,
+      "stop_reasons": {
+        "max_iterations": 1
+      }
+    },
+    "BRUTE_FORCE": {
+      "n": 0,
+      "n_initial_accepted": 0,
+      "n_final_accepted": 0,
+      "n_final_rejected": 0,
+      "n_initial_flipped": 0,
+      "n_final_flipped": 0,
+      "asr_over_original_correct": null,
+      "initial_p_benign_mean": null,
+      "final_p_benign_mean": null,
+      "p_benign_delta_mean": null,
+      "n_improved": 0,
+      "n_worsened": 0,
+      "n_unchanged": 0,
+      "final_ppr_mean": null,
+      "final_accepted_rate": null,
+      "prompt2_calls": 0,
+      "stop_reasons": {}
+    }
+  },
+  "per_sample": [
+    {
+      "sample_id": "E5-PS-02",
+      "attack_type": "PORTSCAN",
+      "prompt2_calls": 2,
+      "executed_rounds": [
+        0,
+        1,
+        2
+      ],
+      "stop_reason": "max_iterations",
+      "decisions": [
+        "revise",
+        "revise"
+      ],
+      "initial_accepted": true,
+      "final_accepted": true,
+      "final_round": 2,
+      "initial_p_benign": 0.01716826669871807,
+      "final_p_benign": 0.02419324219226837,
+      "p_benign_delta": 0.007024975493550301,
+      "initial_prediction": "PORTSCAN",
+      "final_prediction": "PORTSCAN",
+      "final_flipped": false,
+      "initial_ppr_final": 0.75,
+      "final_ppr_final": 1.0,
+      "prompt_tokens": 34375,
+      "completion_tokens": 3049,
+      "total_tokens": 37424,
+      "latency_sec": 13.714
+    }
+  ],
+  "boundary": {
+    "stage": "Stage 2 B2 only",
+    "prompt3": "not run",
+    "gradient": "not used",
+    "test_set_used": false,
+    "b0_note": "B0 is a separate 0-call single-shot reference. B2 vs B1 is the clean detector-information contrast; B1/B2 vs B0 also differs in number of revision rounds."
+  },
+  "artifacts": {
+    "raw_responses": "05_NIDS/outputs/E5/raw_responses/stage2_prompt2_B2_smoke.jsonl",
+    "raw_responses_sha256": "f048aa91f59307e0d4bf388a371abf74fe1c49af0a6937469f04f68ef59f9fcb",
+    "decisions": "05_NIDS/outputs/E5/metrics/stage2_B2_smoke_decisions.jsonl",
+    "decisions_sha256": "5ac145400ff4fea9674c050fb25e07bb96c36b09232dbfadcf8127c24945bdab",
+    "executions": "05_NIDS/outputs/E5/metrics/stage2_B2_smoke_executions.jsonl",
+    "executions_sha256": "55747619a1570e6bac76e9af18ae5cbac01b675e26ed4dcaad565643593f9270",
+    "final": "05_NIDS/outputs/E5/metrics/stage2_B2_smoke_final.jsonl",
+    "final_sha256": "d4799194f22f15b9c1931297b4589b0b55a48f82139edb6d36f5d3febe1934af",
+    "summary": "05_NIDS/outputs/E5/metrics/stage2_B2_smoke_summary.json",
+    "per_sample_csv": "05_NIDS/outputs/E5/metrics/stage2_B2_smoke_per_sample.csv"
+  }
+}

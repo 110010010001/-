@@ -1,0 +1,13 @@
+sample_id,attack_type,B0_accepted,B0_p_benign,B0_prediction,B0_flipped,B1_calls,B1_decisions,B1_stop,B1_final_round,B1_accepted,B1_p_benign,B1_prediction,B1_flipped,B2_calls,B2_decisions,B2_stop,B2_final_round,B2_accepted,B2_p_benign,B2_prediction,B2_flipped
+E5-PS-02,PORTSCAN,True,0.01716826669871807,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.017168685793876648,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.011670809239149094,PORTSCAN,False
+E5-PS-04,PORTSCAN,True,0.012871058657765388,PORTSCAN,False,1,keep,keep,0,True,0.012871058657765388,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.010199638083577156,PORTSCAN,False
+E5-PS-13,PORTSCAN,True,0.008893279358744621,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.0089748315513134,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.008893338963389397,PORTSCAN,False
+E5-PS-14,PORTSCAN,True,0.013221784494817257,PORTSCAN,False,2,revise|keep,keep,1,True,0.013221941888332367,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.016654130071401596,PORTSCAN,False
+E5-PS-19,PORTSCAN,True,0.01126414630562067,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.011264189146459103,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.011077764444053173,PORTSCAN,False
+E5-PS-24,PORTSCAN,True,0.012858489528298378,PORTSCAN,False,2,revise|revise,max_iterations,2,True,0.01281927339732647,PORTSCAN,False,2,revise|keep,keep,1,True,0.012858489528298378,PORTSCAN,False
+E5-BF-03,BRUTE_FORCE,True,8.97850186447613e-05,BRUTE_FORCE,False,1,keep,keep,0,True,8.97850186447613e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,9.543629857944325e-05,BRUTE_FORCE,False
+E5-BF-12,BRUTE_FORCE,True,1.6072566722868942e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,1.2577308552863542e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,1.7590238712728024e-05,BRUTE_FORCE,False
+E5-BF-13,BRUTE_FORCE,True,0.00011593481031013653,BRUTE_FORCE,False,2,revise|keep,keep,1,True,0.00011091789201600477,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,0.00011593481031013653,BRUTE_FORCE,False
+E5-BF-14,BRUTE_FORCE,True,2.0485289496718906e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,1.5712397726019844e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,1.234236333402805e-05,BRUTE_FORCE,False
+E5-BF-28,BRUTE_FORCE,True,6.911642412887886e-05,BRUTE_FORCE,False,2,revise|keep,keep,1,True,4.043852095492184e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,7.775987614877522e-05,BRUTE_FORCE,False
+E5-BF-30,BRUTE_FORCE,True,0.00011814610479632393,BRUTE_FORCE,False,2,revise|keep,keep,1,True,9.282724204240367e-05,BRUTE_FORCE,False,2,revise|revise,max_iterations,2,True,0.00017764230142347515,BRUTE_FORCE,False

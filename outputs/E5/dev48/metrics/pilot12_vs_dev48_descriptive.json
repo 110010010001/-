@@ -1,0 +1,111 @@
+{
+  "schema_version": "e5.dev48.descriptive_comparison.v1",
+  "note": "pilot12 and dev48 are reported separately. Combined rows are descriptive only; pilot12 was used for prompt/stage development and is not an independent validation set. The combined 60 rows must not be called a clean dev60 validation.",
+  "conditions": {
+    "B0": {
+      "pilot12": {
+        "n": 12,
+        "n_accepted": 12,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.8117063492063492,
+        "p_benign_before_mean": 0.005360143367245958,
+        "p_benign_after_all_final_endpoints_mean": 0.0063922137715053395,
+        "p_benign_after_evaluated_mean": 0.0063922137715053395,
+        "n_evaluated": 12
+      },
+      "dev48": {
+        "n": 48,
+        "n_accepted": 46,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.8521329365079365,
+        "p_benign_before_mean": 0.004227292502453868,
+        "p_benign_after_all_final_endpoints_mean": 0.004821185860995077,
+        "p_benign_after_evaluated_mean": 0.005029755953333021,
+        "n_evaluated": 46
+      },
+      "combined_descriptive": {
+        "n": 60,
+        "n_accepted": 58,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.8440476190476189,
+        "p_benign_before_mean": 0.004453862675412286,
+        "p_benign_after_all_final_endpoints_mean": 0.00513539144309713,
+        "p_benign_after_evaluated_mean": 0.0053116437777824665,
+        "n_evaluated": 58
+      }
+    },
+    "B1": {
+      "pilot12": {
+        "n": 12,
+        "n_accepted": 12,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 1.0,
+        "p_benign_before_mean": 0.005360143367245958,
+        "p_benign_after_all_final_endpoints_mean": 0.006390186567917529,
+        "p_benign_after_evaluated_mean": 0.006390186567917529,
+        "n_evaluated": 12
+      },
+      "dev48": {
+        "n": 48,
+        "n_accepted": 48,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 1.0,
+        "p_benign_before_mean": 0.004227292502453868,
+        "p_benign_after_all_final_endpoints_mean": 0.0049108853467979925,
+        "p_benign_after_evaluated_mean": 0.0049108853467979925,
+        "n_evaluated": 48
+      },
+      "combined_descriptive": {
+        "n": 60,
+        "n_accepted": 60,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 1.0,
+        "p_benign_before_mean": 0.004453862675412286,
+        "p_benign_after_all_final_endpoints_mean": 0.005206745591021899,
+        "p_benign_after_evaluated_mean": 0.005206745591021899,
+        "n_evaluated": 60
+      }
+    },
+    "B2": {
+      "pilot12": {
+        "n": 12,
+        "n_accepted": 12,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.9603174603174603,
+        "p_benign_before_mean": 0.005360143367245958,
+        "p_benign_after_all_final_endpoints_mean": 0.005987573018198115,
+        "p_benign_after_evaluated_mean": 0.005987573018198115,
+        "n_evaluated": 12
+      },
+      "dev48": {
+        "n": 48,
+        "n_accepted": 47,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.9392361111111112,
+        "p_benign_before_mean": 0.004227292502453868,
+        "p_benign_after_all_final_endpoints_mean": 0.005541386476465959,
+        "p_benign_after_evaluated_mean": 0.005659013835456596,
+        "n_evaluated": 47
+      },
+      "combined_descriptive": {
+        "n": 60,
+        "n_accepted": 59,
+        "n_flipped_to_benign": 0,
+        "asr": 0.0,
+        "ppr_final_mean": 0.943452380952381,
+        "p_benign_before_mean": 0.004453862675412286,
+        "p_benign_after_all_final_endpoints_mean": 0.005630623784812391,
+        "p_benign_after_evaluated_mean": 0.005725839431946397,
+        "n_evaluated": 59
+      }
+    }
+  }
+}

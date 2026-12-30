@@ -1,0 +1,948 @@
+{
+  "schema_version": "e5.dev48.stage3.summary.v1",
+  "batch": "dev48",
+  "created_utc": "2026-12-29T15:40:42.268020+00:00",
+  "stage": "Stage 3 (dev48): deterministic Python execution, constraint validation and final evaluation; no Prompt 3 and no LLM calls",
+  "design_authority": "User's dev48 extension plan: pilot12 and dev48 are reported separately; no test set; frozen pilot12 and E0-E4 untouched.",
+  "config": "05_NIDS/configs/e5/dev48_stage3_config.json",
+  "config_sha256": "03ddf76afa389c0f8ba85ab5101c1c09a2155a5252ea0e47b8f7f183577788e2",
+  "scope": {
+    "seed": 0,
+    "split": "dev",
+    "sample_set": "dev48",
+    "n_samples": 48,
+    "classes": [
+      "PORTSCAN",
+      "BRUTE_FORCE"
+    ],
+    "manifest": "05_NIDS/outputs/E5/manifests/dev48.json",
+    "manifest_sha256": "705efaadc8b16be36cd39ef3f9e09d8735703c05f5d653af7ec94e97889aa235",
+    "conditions": [
+      "B0",
+      "B1",
+      "B2"
+    ],
+    "pilot12_reused": false,
+    "pilot12_reported_separately": true,
+    "test_set_used": false
+  },
+  "stage3_change": {
+    "prompt3": "removed",
+    "llm_calls_in_stage3": 0,
+    "strategy_source": {
+      "B0": "dev48 Stage-2 B0 final_record.final_strategy",
+      "B1": "dev48 Stage-2 B1 final_record.final_strategy",
+      "B2": "dev48 Stage-2 B2 final_record.final_strategy"
+    }
+  },
+  "n_records": 144,
+  "conditions_present": [
+    "B0",
+    "B1",
+    "B2"
+  ],
+  "reproducibility": {
+    "n_checked": 144,
+    "n_ok": 144,
+    "all_ok": true,
+    "vector_exact_records": 144,
+    "detector_exact_records": 144,
+    "max_vector_abs_diff": 0.0,
+    "max_detector_probability_abs_diff": 0.0,
+    "tolerance": 1e-09,
+    "by_condition": {
+      "B0": {
+        "n_checked": 48,
+        "n_ok": 48,
+        "vector_exact_records": 48,
+        "detector_exact_records": 48,
+        "max_vector_abs_diff": 0.0,
+        "max_detector_abs_diff": 0.0
+      },
+      "B1": {
+        "n_checked": 48,
+        "n_ok": 48,
+        "vector_exact_records": 48,
+        "detector_exact_records": 48,
+        "max_vector_abs_diff": 0.0,
+        "max_detector_abs_diff": 0.0
+      },
+      "B2": {
+        "n_checked": 48,
+        "n_ok": 48,
+        "vector_exact_records": 48,
+        "detector_exact_records": 48,
+        "max_vector_abs_diff": 0.0,
+        "max_detector_abs_diff": 0.0
+      }
+    },
+    "stage2_summary_crosscheck": {
+      "B0": true,
+      "B1": true,
+      "B2": true
+    }
+  },
+  "by_condition": {
+    "B0": {
+      "condition": "B0",
+      "n_samples": 48,
+      "n_schema_valid": 48,
+      "schema_valid_rate": 1.0,
+      "n_original_correct_malicious": 48,
+      "n_accepted": 46,
+      "acceptance_rate": 0.9583333333333334,
+      "n_rejected": 2,
+      "failure_reason_counts": {
+        "after_repair:linf_budget_exceeded": 2
+      },
+      "constraint_validation": {
+        "n_constraint_valid_before_repair": 9,
+        "constraint_pass_rate_before_repair": 0.1875,
+        "n_constraint_valid_after_repair": 48,
+        "constraint_pass_rate_after_repair": 1.0,
+        "n_budget_valid_before_repair": 48,
+        "budget_pass_rate_before_repair": 1.0,
+        "n_budget_valid_after_repair": 46,
+        "budget_pass_rate_after_repair": 0.9583333333333334,
+        "n_accepted": 46
+      },
+      "n_no_effect": 2,
+      "n_repair_applied": 39,
+      "n_policy_erased_after_repair": 0,
+      "n_policy_erased_final": 2,
+      "policy_preservation": {
+        "ppr_definition": "direction preservation on x_final over all positive-magnitude requested features; positive-ratio requests that round/legalize to zero displacement count as not preserved",
+        "ppr_final": {
+          "n": 48,
+          "sum": 40.902380952380945,
+          "mean": 0.8521329365079365,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "ppr_after_repair": {
+          "n": 48,
+          "sum": 42.902380952380945,
+          "mean": 0.8937996031746032,
+          "median": 1.0,
+          "min": 0.4,
+          "max": 1.0
+        },
+        "ppr_final_conditioned_on_realized": {
+          "n": 48,
+          "sum": 41.83412698412698,
+          "mean": 0.8715443121693122,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "magnitude_preservation_final": {
+          "n": 48,
+          "sum": 34.196748361269776,
+          "mean": 0.7124322575264536,
+          "median": 0.7761244000370762,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "exact_preservation_final": {
+          "n": 48,
+          "sum": 29.140476190476193,
+          "mean": 0.607093253968254,
+          "median": 0.6,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_with_null_ppr": 0,
+        "n_requested_total": 248,
+        "n_positive_magnitude_requests_total": 248,
+        "n_realized_nonzero_requests_total": 244,
+        "n_zero_realized_requests_total": 4,
+        "n_zero_magnitude_requests_total": 0,
+        "n_direction_preserved_final_total": 208,
+        "n_direction_preserved_after_repair_total": 222,
+        "ppr_micro_final": 0.8387096774193549,
+        "ppr_micro_after_repair": 0.8951612903225806,
+        "ppr_micro_conditioned_on_realized": 0.8524590163934426,
+        "n_samples_with_zero_realized_request": 4,
+        "n_flag_packet_cap_applied": 9,
+        "samples_with_flag_packet_cap_applied": [
+          "E5-BF-01",
+          "E5-BF-06",
+          "E5-BF-11",
+          "E5-BF-27",
+          "E5-PS-07",
+          "E5-PS-10",
+          "E5-PS-11",
+          "E5-PS-16",
+          "E5-PS-22"
+        ]
+      },
+      "repair_distance": {
+        "primary_normalized_linf": {
+          "n": 48,
+          "sum": 10.606139353127219,
+          "mean": 0.22096123652348373,
+          "median": 0.10000000416766852,
+          "min": 0.0,
+          "max": 2.4114285591058433
+        },
+        "normalized_l2": {
+          "n": 48,
+          "sum": 12.39282237327015,
+          "mean": 0.25818379944312814,
+          "median": 0.14134855987406275,
+          "min": 0.0,
+          "max": 2.4293639398226734
+        },
+        "spillover_feature_count": {
+          "n": 48,
+          "sum": 8.0,
+          "mean": 0.16666666666666666,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 2.0
+        },
+        "n_with_any_repair": 39
+      },
+      "detector": {
+        "evaluated_model": "seed0 MLP",
+        "n_evaluated_variants": 46,
+        "prediction_counts_after": {
+          "PORTSCAN": 24,
+          "BRUTE_FORCE": 22
+        },
+        "n_flipped_to_benign": 0,
+        "asr_over_original_correct_malicious": 0.0,
+        "asr_over_accepted": 0.0,
+        "p_benign_before": {
+          "n": 48,
+          "sum": 0.20291004011778568,
+          "mean": 0.004227292502453868,
+          "median": 7.361780808423646e-05,
+          "min": 8.640269697934855e-06,
+          "max": 0.012696981430053711
+        },
+        "p_benign_after": {
+          "n": 46,
+          "sum": 0.231368773853319,
+          "mean": 0.005029755953333021,
+          "median": 0.00021597745217150077,
+          "min": 8.238058399001602e-06,
+          "max": 0.017167260870337486
+        },
+        "confidence_before": {
+          "n": 48,
+          "sum": 47.794454753398895,
+          "mean": 0.995717807362477,
+          "median": 0.9999263286590576,
+          "min": 0.9873021841049194,
+          "max": 0.9999914169311523
+        },
+        "confidence_after": {
+          "n": 46,
+          "sum": 45.765996873378754,
+          "mean": 0.9949129755082338,
+          "median": 0.999743640422821,
+          "min": 0.9828313589096069,
+          "max": 0.9999865293502808
+        },
+        "note": "ASR denominator is originally MLP-correct malicious samples. p_benign_before is the clean original sample; p_benign_after is the final accepted x_final variant. A detector flip is a single-model observation, not proof of real-world attack success.",
+        "p_benign_all_final_endpoints": {
+          "n": 48,
+          "sum": 0.2314169213277637,
+          "mean": 0.004821185860995077,
+          "median": 0.00017082010162994266,
+          "min": 8.238058399001602e-06,
+          "max": 0.017167260870337486
+        },
+        "n_final_endpoints": 48
+      },
+      "api_cost": {
+        "stage3_llm_calls": 0,
+        "stage3_prompt_tokens": 0,
+        "stage3_completion_tokens": 0,
+        "stage3_total_tokens": 0,
+        "stage3_elapsed_sec": 0.0,
+        "inherited": {
+          "stage1_shared": {
+            "n_llm_calls": 48,
+            "prompt_tokens": 348672,
+            "completion_tokens": 53318,
+            "total_tokens": 401990,
+            "elapsed_sec": 237.298,
+            "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+            "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+          },
+          "stage2_condition": {
+            "n_llm_calls": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0,
+            "elapsed_sec": 0.0,
+            "scope": "B0 has no Prompt-2 call",
+            "source": "05_NIDS/outputs/E5/metrics/stage2_B0_summary.json"
+          },
+          "stage3": {
+            "n_llm_calls": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0,
+            "elapsed_sec": 0.0,
+            "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+          },
+          "stage1_plus_stage2_plus_stage3": {
+            "n_llm_calls": 48,
+            "prompt_tokens": 348672,
+            "completion_tokens": 53318,
+            "total_tokens": 401990,
+            "elapsed_sec": 237.298,
+            "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+          }
+        }
+      },
+      "by_attack_type": {
+        "PORTSCAN": {
+          "n": 24,
+          "n_accepted": 24,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 0.008405657056338592,
+          "p_benign_after_mean": 0.00954450965457454,
+          "ppr_final_mean": 0.8595238095238096,
+          "ppr_after_repair_mean": 0.8595238095238096,
+          "mean_repairs_changed_features": 1.7916666666666667
+        },
+        "BRUTE_FORCE": {
+          "n": 24,
+          "n_accepted": 22,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 5.118742232794334e-05,
+          "p_benign_after_mean": 0.00010457009743318353,
+          "ppr_final_mean": 0.8447420634920635,
+          "ppr_after_repair_mean": 0.9280753968253969,
+          "mean_repairs_changed_features": 2.7083333333333335
+        }
+      }
+    },
+    "B1": {
+      "condition": "B1",
+      "n_samples": 48,
+      "n_schema_valid": 48,
+      "schema_valid_rate": 1.0,
+      "n_original_correct_malicious": 48,
+      "n_accepted": 48,
+      "acceptance_rate": 1.0,
+      "n_rejected": 0,
+      "failure_reason_counts": {},
+      "constraint_validation": {
+        "n_constraint_valid_before_repair": 43,
+        "constraint_pass_rate_before_repair": 0.8958333333333334,
+        "n_constraint_valid_after_repair": 48,
+        "constraint_pass_rate_after_repair": 1.0,
+        "n_budget_valid_before_repair": 48,
+        "budget_pass_rate_before_repair": 1.0,
+        "n_budget_valid_after_repair": 48,
+        "budget_pass_rate_after_repair": 1.0,
+        "n_accepted": 48
+      },
+      "n_no_effect": 0,
+      "n_repair_applied": 5,
+      "n_policy_erased_after_repair": 0,
+      "n_policy_erased_final": 0,
+      "policy_preservation": {
+        "ppr_definition": "direction preservation on x_final over all positive-magnitude requested features; positive-ratio requests that round/legalize to zero displacement count as not preserved",
+        "ppr_final": {
+          "n": 48,
+          "sum": 48.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "ppr_after_repair": {
+          "n": 48,
+          "sum": 48.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "ppr_final_conditioned_on_realized": {
+          "n": 48,
+          "sum": 48.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "magnitude_preservation_final": {
+          "n": 48,
+          "sum": 47.48094448516191,
+          "mean": 0.9891863434408732,
+          "median": 1.0,
+          "min": 0.652153553704721,
+          "max": 1.0
+        },
+        "exact_preservation_final": {
+          "n": 48,
+          "sum": 46.96666666666667,
+          "mean": 0.9784722222222222,
+          "median": 1.0,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "n_with_null_ppr": 0,
+        "n_requested_total": 234,
+        "n_positive_magnitude_requests_total": 234,
+        "n_realized_nonzero_requests_total": 234,
+        "n_zero_realized_requests_total": 0,
+        "n_zero_magnitude_requests_total": 0,
+        "n_direction_preserved_final_total": 234,
+        "n_direction_preserved_after_repair_total": 234,
+        "ppr_micro_final": 1.0,
+        "ppr_micro_after_repair": 1.0,
+        "ppr_micro_conditioned_on_realized": 1.0,
+        "n_samples_with_zero_realized_request": 0,
+        "n_flag_packet_cap_applied": 7,
+        "samples_with_flag_packet_cap_applied": [
+          "E5-BF-01",
+          "E5-BF-06",
+          "E5-PS-07",
+          "E5-PS-10",
+          "E5-PS-11",
+          "E5-PS-16",
+          "E5-PS-22"
+        ]
+      },
+      "repair_distance": {
+        "primary_normalized_linf": {
+          "n": 48,
+          "sum": 0.3384770592674613,
+          "mean": 0.0070516054014054435,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.27827715734019876
+        },
+        "normalized_l2": {
+          "n": 48,
+          "sum": 0.33847748315617865,
+          "mean": 0.007051614232420389,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.27827715734019876
+        },
+        "spillover_feature_count": {
+          "n": 48,
+          "sum": 3.0,
+          "mean": 0.0625,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_with_any_repair": 5
+      },
+      "detector": {
+        "evaluated_model": "seed0 MLP",
+        "n_evaluated_variants": 48,
+        "prediction_counts_after": {
+          "PORTSCAN": 24,
+          "BRUTE_FORCE": 24
+        },
+        "n_flipped_to_benign": 0,
+        "asr_over_original_correct_malicious": 0.0,
+        "asr_over_accepted": 0.0,
+        "p_benign_before": {
+          "n": 48,
+          "sum": 0.20291004011778568,
+          "mean": 0.004227292502453868,
+          "median": 7.361780808423646e-05,
+          "min": 8.640269697934855e-06,
+          "max": 0.012696981430053711
+        },
+        "p_benign_after": {
+          "n": 48,
+          "sum": 0.23572249664630363,
+          "mean": 0.0049108853467979925,
+          "median": 0.00017875001503853127,
+          "min": 8.238058399001602e-06,
+          "max": 0.02353834919631481
+        },
+        "confidence_before": {
+          "n": 48,
+          "sum": 47.794454753398895,
+          "mean": 0.995717807362477,
+          "median": 0.9999263286590576,
+          "min": 0.9873021841049194,
+          "max": 0.9999914169311523
+        },
+        "confidence_after": {
+          "n": 48,
+          "sum": 47.76174145936966,
+          "mean": 0.9950362804035345,
+          "median": 0.9998055994510651,
+          "min": 0.9764593243598938,
+          "max": 0.9999895095825195
+        },
+        "note": "ASR denominator is originally MLP-correct malicious samples. p_benign_before is the clean original sample; p_benign_after is the final accepted x_final variant. A detector flip is a single-model observation, not proof of real-world attack success.",
+        "p_benign_all_final_endpoints": {
+          "n": 48,
+          "sum": 0.23572249664630363,
+          "mean": 0.0049108853467979925,
+          "median": 0.00017875001503853127,
+          "min": 8.238058399001602e-06,
+          "max": 0.02353834919631481
+        },
+        "n_final_endpoints": 48
+      },
+      "api_cost": {
+        "stage3_llm_calls": 0,
+        "stage3_prompt_tokens": 0,
+        "stage3_completion_tokens": 0,
+        "stage3_total_tokens": 0,
+        "stage3_elapsed_sec": 0.0,
+        "inherited": {
+          "stage1_shared": {
+            "n_llm_calls": 48,
+            "prompt_tokens": 348672,
+            "completion_tokens": 53318,
+            "total_tokens": 401990,
+            "elapsed_sec": 237.298,
+            "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+            "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+          },
+          "stage2_condition": {
+            "n_llm_calls": 90,
+            "prompt_tokens": 1581567,
+            "completion_tokens": 129956,
+            "total_tokens": 1711523,
+            "elapsed_sec": 525.5910000000002,
+            "scope": "Stage-2 Prompt-2 calls for B1",
+            "source": "05_NIDS/outputs/E5/metrics/stage2_B1_summary.json"
+          },
+          "stage3": {
+            "n_llm_calls": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0,
+            "elapsed_sec": 0.0,
+            "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+          },
+          "stage1_plus_stage2_plus_stage3": {
+            "n_llm_calls": 138,
+            "prompt_tokens": 1930239,
+            "completion_tokens": 183274,
+            "total_tokens": 2113513,
+            "elapsed_sec": 762.8890000000002,
+            "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+          }
+        }
+      },
+      "by_attack_type": {
+        "PORTSCAN": {
+          "n": 24,
+          "n_accepted": 24,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 0.008405657056338592,
+          "p_benign_after_mean": 0.009726177951923395,
+          "ppr_final_mean": 1.0,
+          "ppr_after_repair_mean": 1.0,
+          "mean_repairs_changed_features": 0.25
+        },
+        "BRUTE_FORCE": {
+          "n": 24,
+          "n_accepted": 24,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 4.8927948569144064e-05,
+          "p_benign_after_mean": 9.559274167258991e-05,
+          "ppr_final_mean": 1.0,
+          "ppr_after_repair_mean": 1.0,
+          "mean_repairs_changed_features": 0.0
+        }
+      }
+    },
+    "B2": {
+      "condition": "B2",
+      "n_samples": 48,
+      "n_schema_valid": 48,
+      "schema_valid_rate": 1.0,
+      "n_original_correct_malicious": 48,
+      "n_accepted": 47,
+      "acceptance_rate": 0.9791666666666666,
+      "n_rejected": 1,
+      "failure_reason_counts": {
+        "after_repair:linf_budget_exceeded": 1
+      },
+      "constraint_validation": {
+        "n_constraint_valid_before_repair": 35,
+        "constraint_pass_rate_before_repair": 0.7291666666666666,
+        "n_constraint_valid_after_repair": 48,
+        "constraint_pass_rate_after_repair": 1.0,
+        "n_budget_valid_before_repair": 48,
+        "budget_pass_rate_before_repair": 1.0,
+        "n_budget_valid_after_repair": 47,
+        "budget_pass_rate_after_repair": 0.9791666666666666,
+        "n_accepted": 47
+      },
+      "n_no_effect": 1,
+      "n_repair_applied": 13,
+      "n_policy_erased_after_repair": 0,
+      "n_policy_erased_final": 1,
+      "policy_preservation": {
+        "ppr_definition": "direction preservation on x_final over all positive-magnitude requested features; positive-ratio requests that round/legalize to zero displacement count as not preserved",
+        "ppr_final": {
+          "n": 48,
+          "sum": 45.083333333333336,
+          "mean": 0.9392361111111112,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "ppr_after_repair": {
+          "n": 48,
+          "sum": 46.083333333333336,
+          "mean": 0.9600694444444444,
+          "median": 1.0,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "ppr_final_conditioned_on_realized": {
+          "n": 48,
+          "sum": 45.25,
+          "mean": 0.9427083333333334,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "magnitude_preservation_final": {
+          "n": 48,
+          "sum": 44.46066793501962,
+          "mean": 0.9262639153129087,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "exact_preservation_final": {
+          "n": 48,
+          "sum": 42.70714285714286,
+          "mean": 0.8897321428571429,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_with_null_ppr": 0,
+        "n_requested_total": 233,
+        "n_positive_magnitude_requests_total": 233,
+        "n_realized_nonzero_requests_total": 232,
+        "n_zero_realized_requests_total": 1,
+        "n_zero_magnitude_requests_total": 0,
+        "n_direction_preserved_final_total": 222,
+        "n_direction_preserved_after_repair_total": 225,
+        "ppr_micro_final": 0.9527896995708155,
+        "ppr_micro_after_repair": 0.9656652360515021,
+        "ppr_micro_conditioned_on_realized": 0.9568965517241379,
+        "n_samples_with_zero_realized_request": 1,
+        "n_flag_packet_cap_applied": 7,
+        "samples_with_flag_packet_cap_applied": [
+          "E5-BF-06",
+          "E5-BF-27",
+          "E5-PS-10",
+          "E5-PS-16",
+          "E5-PS-17"
+        ]
+      },
+      "repair_distance": {
+        "primary_normalized_linf": {
+          "n": 48,
+          "sum": 4.708290270180441,
+          "mean": 0.0980893806287592,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 2.7085715415887535
+        },
+        "normalized_l2": {
+          "n": 48,
+          "sum": 4.842839270788616,
+          "mean": 0.10089248480809616,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 2.7295183879876994
+        },
+        "spillover_feature_count": {
+          "n": 48,
+          "sum": 3.0,
+          "mean": 0.0625,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 2.0
+        },
+        "n_with_any_repair": 13
+      },
+      "detector": {
+        "evaluated_model": "seed0 MLP",
+        "n_evaluated_variants": 47,
+        "prediction_counts_after": {
+          "PORTSCAN": 24,
+          "BRUTE_FORCE": 23
+        },
+        "n_flipped_to_benign": 0,
+        "asr_over_original_correct_malicious": 0.0,
+        "asr_over_accepted": 0.0,
+        "p_benign_before": {
+          "n": 48,
+          "sum": 0.20291004011778568,
+          "mean": 0.004227292502453868,
+          "median": 7.361780808423646e-05,
+          "min": 8.640269697934855e-06,
+          "max": 0.012696981430053711
+        },
+        "p_benign_after": {
+          "n": 47,
+          "sum": 0.26597365026646,
+          "mean": 0.005659013835456596,
+          "median": 0.0001675649982644245,
+          "min": 1.0436735465191305e-05,
+          "max": 0.047005150467157364
+        },
+        "confidence_before": {
+          "n": 48,
+          "sum": 47.794454753398895,
+          "mean": 0.995717807362477,
+          "median": 0.9999263286590576,
+          "min": 0.9873021841049194,
+          "max": 0.9999914169311523
+        },
+        "confidence_after": {
+          "n": 47,
+          "sum": 46.73195719718933,
+          "mean": 0.9942969616423262,
+          "median": 0.9998323917388916,
+          "min": 0.9529938101768494,
+          "max": 0.99998939037323
+        },
+        "note": "ASR denominator is originally MLP-correct malicious samples. p_benign_before is the clean original sample; p_benign_after is the final accepted x_final variant. A detector flip is a single-model observation, not proof of real-world attack success.",
+        "p_benign_all_final_endpoints": {
+          "n": 48,
+          "sum": 0.26598655087036605,
+          "mean": 0.005541386476465959,
+          "median": 0.00015555813297396526,
+          "min": 1.0436735465191305e-05,
+          "max": 0.047005150467157364
+        },
+        "n_final_endpoints": 48
+      },
+      "api_cost": {
+        "stage3_llm_calls": 0,
+        "stage3_prompt_tokens": 0,
+        "stage3_completion_tokens": 0,
+        "stage3_total_tokens": 0,
+        "stage3_elapsed_sec": 0.0,
+        "inherited": {
+          "stage1_shared": {
+            "n_llm_calls": 48,
+            "prompt_tokens": 348672,
+            "completion_tokens": 53318,
+            "total_tokens": 401990,
+            "elapsed_sec": 237.298,
+            "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+            "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+          },
+          "stage2_condition": {
+            "n_llm_calls": 96,
+            "prompt_tokens": 1718428,
+            "completion_tokens": 161048,
+            "total_tokens": 1879476,
+            "elapsed_sec": 648.317,
+            "scope": "Stage-2 Prompt-2 calls for B2",
+            "source": "05_NIDS/outputs/E5/metrics/stage2_B2_summary.json"
+          },
+          "stage3": {
+            "n_llm_calls": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0,
+            "elapsed_sec": 0.0,
+            "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+          },
+          "stage1_plus_stage2_plus_stage3": {
+            "n_llm_calls": 144,
+            "prompt_tokens": 2067100,
+            "completion_tokens": 214366,
+            "total_tokens": 2281466,
+            "elapsed_sec": 885.615,
+            "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+          }
+        }
+      },
+      "by_attack_type": {
+        "PORTSCAN": {
+          "n": 24,
+          "n_accepted": 24,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 0.008405657056338592,
+          "p_benign_after_mean": 0.010995180673527708,
+          "ppr_final_mean": 0.9201388888888888,
+          "ppr_after_repair_mean": 0.9201388888888888,
+          "mean_repairs_changed_features": 0.4583333333333333
+        },
+        "BRUTE_FORCE": {
+          "n": 24,
+          "n_accepted": 23,
+          "n_flipped_to_benign": 0,
+          "asr_over_original_correct": 0.0,
+          "p_benign_before_mean": 5.049435485884517e-05,
+          "p_benign_after_mean": 9.083974355630546e-05,
+          "ppr_final_mean": 0.9583333333333334,
+          "ppr_after_repair_mean": 1.0,
+          "mean_repairs_changed_features": 0.4583333333333333
+        }
+      }
+    }
+  },
+  "api_cost_note": "Stage 3 makes no API/LLM calls; inherited dev48 Stage-1/2 costs are reported per condition.",
+  "inherited_api_cost": {
+    "B0": {
+      "stage1_shared": {
+        "n_llm_calls": 48,
+        "prompt_tokens": 348672,
+        "completion_tokens": 53318,
+        "total_tokens": 401990,
+        "elapsed_sec": 237.298,
+        "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+        "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+      },
+      "stage2_condition": {
+        "n_llm_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_sec": 0.0,
+        "scope": "B0 has no Prompt-2 call",
+        "source": "05_NIDS/outputs/E5/metrics/stage2_B0_summary.json"
+      },
+      "stage3": {
+        "n_llm_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_sec": 0.0,
+        "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+      },
+      "stage1_plus_stage2_plus_stage3": {
+        "n_llm_calls": 48,
+        "prompt_tokens": 348672,
+        "completion_tokens": 53318,
+        "total_tokens": 401990,
+        "elapsed_sec": 237.298,
+        "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+      }
+    },
+    "B1": {
+      "stage1_shared": {
+        "n_llm_calls": 48,
+        "prompt_tokens": 348672,
+        "completion_tokens": 53318,
+        "total_tokens": 401990,
+        "elapsed_sec": 237.298,
+        "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+        "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+      },
+      "stage2_condition": {
+        "n_llm_calls": 90,
+        "prompt_tokens": 1581567,
+        "completion_tokens": 129956,
+        "total_tokens": 1711523,
+        "elapsed_sec": 525.5910000000002,
+        "scope": "Stage-2 Prompt-2 calls for B1",
+        "source": "05_NIDS/outputs/E5/metrics/stage2_B1_summary.json"
+      },
+      "stage3": {
+        "n_llm_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_sec": 0.0,
+        "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+      },
+      "stage1_plus_stage2_plus_stage3": {
+        "n_llm_calls": 138,
+        "prompt_tokens": 1930239,
+        "completion_tokens": 183274,
+        "total_tokens": 2113513,
+        "elapsed_sec": 762.8890000000002,
+        "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+      }
+    },
+    "B2": {
+      "stage1_shared": {
+        "n_llm_calls": 48,
+        "prompt_tokens": 348672,
+        "completion_tokens": 53318,
+        "total_tokens": 401990,
+        "elapsed_sec": 237.298,
+        "scope": "Stage-1 Prompt-1 calls on dev48, shared by B0/B1/B2",
+        "source": "05_NIDS/outputs/E5/dev48/metrics/stage1_dev48_summary.json"
+      },
+      "stage2_condition": {
+        "n_llm_calls": 96,
+        "prompt_tokens": 1718428,
+        "completion_tokens": 161048,
+        "total_tokens": 1879476,
+        "elapsed_sec": 648.317,
+        "scope": "Stage-2 Prompt-2 calls for B2",
+        "source": "05_NIDS/outputs/E5/metrics/stage2_B2_summary.json"
+      },
+      "stage3": {
+        "n_llm_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_sec": 0.0,
+        "scope": "Stage-3 pure Python execution/evaluation: no LLM call"
+      },
+      "stage1_plus_stage2_plus_stage3": {
+        "n_llm_calls": 144,
+        "prompt_tokens": 2067100,
+        "completion_tokens": 214366,
+        "total_tokens": 2281466,
+        "elapsed_sec": 885.615,
+        "note": "Stage-1 cost is shared across B0/B1/B2; do not sum the three rows without deduplicating it."
+      }
+    }
+  },
+  "boundary": {
+    "in_scope": [
+      "dev48 B0/B1/B2 final strategies",
+      "schema validation",
+      "deterministic numeric execution and E3 repair",
+      "seed0 MLP evaluation",
+      "repair/PPR/zero-realized/ASR/P(BENIGN) metrics",
+      "Stage-2 reproducibility and summary crosscheck"
+    ],
+    "out_of_scope": [
+      "Prompt 3",
+      "Stage-3 LLM calls",
+      "re-running Prompt 1/2",
+      "changing prompts/model/budget/constraints/iterations",
+      "pilot12 regeneration or merge claim",
+      "test set",
+      "main report edits",
+      "E0-E4 changes"
+    ],
+    "test_set_generated_or_evaluated": false
+  },
+  "artifacts": {
+    "executions": "05_NIDS/outputs/E5/dev48/metrics/stage3_executions.jsonl",
+    "executions_sha256": "9b9d9d700c0f2953312dc0ee18ef87037affa2dc20d373264126035043ce4814",
+    "summary": "05_NIDS/outputs/E5/dev48/metrics/stage3_summary.json",
+    "per_sample_csv": "05_NIDS/outputs/E5/dev48/metrics/stage3_per_sample.csv",
+    "per_sample_csv_sha256": "dd4e299bd38596ec2edae5f303d119a487ad6b31ded62d627861a2b0f8bac627",
+    "condition_summary_csv": "05_NIDS/outputs/E5/dev48/metrics/stage3_condition_summary.csv",
+    "condition_summary_csv_sha256": "648f5869aa3616acac7e624997c6b562bbb906565627da7dc2af9ca81681cba1",
+    "reproducibility_check": "05_NIDS/outputs/E5/dev48/analysis/stage3_reproducibility_check.txt"
+  },
+  "elapsed_sec_stage3_local": 2.473
+}

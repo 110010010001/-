@@ -1,0 +1,482 @@
+{
+  "0": {
+    "gain_top10": [
+      [
+        "RST Flag Count",
+        0.2684793472290039
+      ],
+      [
+        "Flow Duration",
+        0.10348112881183624
+      ],
+      [
+        "Bwd Packet Length Max",
+        0.09545192122459412
+      ],
+      [
+        "Bwd Init Win Bytes",
+        0.07723548263311386
+      ],
+      [
+        "Flow IAT Max",
+        0.06933169811964035
+      ],
+      [
+        "SYN Flag Count",
+        0.05710334703326225
+      ],
+      [
+        "ACK Flag Count",
+        0.04144790396094322
+      ],
+      [
+        "Packet Length Max",
+        0.03287123516201973
+      ],
+      [
+        "Fwd Packet Length Std",
+        0.03140728920698166
+      ],
+      [
+        "Bwd PSH Flags",
+        0.03022870421409607
+      ]
+    ],
+    "permutation_top10": [
+      {
+        "feature": "Fwd PSH Flags",
+        "mean": 0.07441091360066143,
+        "std": 0.0
+      },
+      {
+        "feature": "Bwd Init Win Bytes",
+        "mean": 0.01000625390869292,
+        "std": 0.0
+      },
+      {
+        "feature": "Packet Length Mean",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Fwd Packet",
+        "mean": 0.0010000250006250155,
+        "std": 0.0010000250006250155
+      },
+      {
+        "feature": "Flow Duration",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Bwd packets",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Bwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "mean": 0.0,
+        "std": 0.0
+      }
+    ]
+  },
+  "1": {
+    "gain_top10": [
+      [
+        "RST Flag Count",
+        0.30682826042175293
+      ],
+      [
+        "Flow IAT Max",
+        0.12224793434143066
+      ],
+      [
+        "Flow Duration",
+        0.0910617783665657
+      ],
+      [
+        "Bwd Packet Length Max",
+        0.08266061544418335
+      ],
+      [
+        "Average Packet Size",
+        0.06420642882585526
+      ],
+      [
+        "Fwd Packet Length Std",
+        0.05536603182554245
+      ],
+      [
+        "Bwd Init Win Bytes",
+        0.04427684098482132
+      ],
+      [
+        "Packet Length Max",
+        0.039722740650177
+      ],
+      [
+        "Bwd PSH Flags",
+        0.023468079045414925
+      ],
+      [
+        "Total Length of Fwd Packet",
+        0.022233551368117332
+      ]
+    ],
+    "permutation_top10": [
+      {
+        "feature": "Bwd Init Win Bytes",
+        "mean": 0.0030002250206269676,
+        "std": 0.0010001750193769365
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Seg Size Min",
+        "mean": 0.0010000250006250155,
+        "std": 0.0010000250006250155
+      },
+      {
+        "feature": "Flow Duration",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Bwd packets",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Bwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Min",
+        "mean": 0.0,
+        "std": 0.0
+      }
+    ]
+  },
+  "2": {
+    "gain_top10": [
+      [
+        "RST Flag Count",
+        0.3640559911727905
+      ],
+      [
+        "Flow Duration",
+        0.10684232413768768
+      ],
+      [
+        "Bwd Init Win Bytes",
+        0.08287099748849869
+      ],
+      [
+        "Flow IAT Max",
+        0.07885877788066864
+      ],
+      [
+        "Bwd Packet Length Max",
+        0.07851521670818329
+      ],
+      [
+        "Packet Length Max",
+        0.06457529217004776
+      ],
+      [
+        "Total Length of Fwd Packet",
+        0.029180288314819336
+      ],
+      [
+        "Bwd PSH Flags",
+        0.027329249307513237
+      ],
+      [
+        "Fwd Packet Length Std",
+        0.018470024690032005
+      ],
+      [
+        "Packet Length Mean",
+        0.01729515939950943
+      ]
+    ],
+    "permutation_top10": [
+      {
+        "feature": "Bwd Init Win Bytes",
+        "mean": 0.024086712163789548,
+        "std": 0.0
+      },
+      {
+        "feature": "FWD Init Win Bytes",
+        "mean": 0.0010000250006250155,
+        "std": 0.0010000250006250155
+      },
+      {
+        "feature": "Flow Duration",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Bwd packets",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Bwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Min",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Mean",
+        "mean": 0.0,
+        "std": 0.0
+      }
+    ]
+  },
+  "3": {
+    "gain_top10": [
+      [
+        "RST Flag Count",
+        0.2955063283443451
+      ],
+      [
+        "Flow Duration",
+        0.13299864530563354
+      ],
+      [
+        "Bwd Packet Length Max",
+        0.09350987523794174
+      ],
+      [
+        "Bwd Init Win Bytes",
+        0.07884735614061356
+      ],
+      [
+        "Packet Length Max",
+        0.06047650799155235
+      ],
+      [
+        "PSH Flag Count",
+        0.0496344268321991
+      ],
+      [
+        "SYN Flag Count",
+        0.04014879837632179
+      ],
+      [
+        "Flow IAT Max",
+        0.036592114716768265
+      ],
+      [
+        "Packet Length Std",
+        0.027958620339632034
+      ],
+      [
+        "Fwd Packet Length Std",
+        0.027343619614839554
+      ]
+    ],
+    "permutation_top10": [
+      {
+        "feature": "Bwd Init Win Bytes",
+        "mean": 0.02206675192457186,
+        "std": 0.0
+      },
+      {
+        "feature": "FWD Init Win Bytes",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Fwd Packet",
+        "mean": 0.0010000250006250155,
+        "std": 0.0010000250006250155
+      },
+      {
+        "feature": "Bwd Packet Length Std",
+        "mean": 0.0010000250006250155,
+        "std": 0.0010000250006250155
+      },
+      {
+        "feature": "Flow Duration",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Bwd packets",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Bwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Min",
+        "mean": 0.0,
+        "std": 0.0
+      }
+    ]
+  },
+  "4": {
+    "gain_top10": [
+      [
+        "RST Flag Count",
+        0.2791423499584198
+      ],
+      [
+        "Packet Length Max",
+        0.1290862113237381
+      ],
+      [
+        "Flow Duration",
+        0.112454853951931
+      ],
+      [
+        "Bwd Packet Length Max",
+        0.09050259739160538
+      ],
+      [
+        "Bwd Init Win Bytes",
+        0.06597118824720383
+      ],
+      [
+        "Bwd RST Flags",
+        0.036120232194662094
+      ],
+      [
+        "Fwd Packet Length Std",
+        0.03222839534282684
+      ],
+      [
+        "Bwd PSH Flags",
+        0.0292387455701828
+      ],
+      [
+        "Total Length of Fwd Packet",
+        0.025357285514473915
+      ],
+      [
+        "SYN Flag Count",
+        0.023672834038734436
+      ]
+    ],
+    "permutation_top10": [
+      {
+        "feature": "Fwd PSH Flags",
+        "mean": 0.06032288020801346,
+        "std": 0.0032033371643577224
+      },
+      {
+        "feature": "Bwd Init Win Bytes",
+        "mean": 0.016030467521019498,
+        "std": 0.004019657792263598
+      },
+      {
+        "feature": "Bwd Packet Length Std",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Packet Length Std",
+        "mean": 0.002000050001250031,
+        "std": 0.0
+      },
+      {
+        "feature": "Flow Duration",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Bwd packets",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Fwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Total Length of Bwd Packet",
+        "mean": 0.0,
+        "std": 0.0
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "mean": 0.0,
+        "std": 0.0
+      }
+    ]
+  }
+}

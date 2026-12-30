@@ -1,0 +1,14 @@
+E5 Stage 3 dev48 reproducibility check (pure Python re-execution vs frozen dev48 Stage 2 final records)
+generated_utc: 2026-12-29T15:40:42.268020+00:00
+config_sha256: 03ddf76afa389c0f8ba85ab5101c1c09a2155a5252ea0e47b8f7f183577788e2
+n_records_checked: 144
+n_ok: 144
+vector_exact_records: 144/144
+detector_exact_records: 144/144
+max_vector_abs_diff: 0.0
+max_detector_probability_abs_diff: 0.0
+stage2_summary_crosscheck: {'B0': True, 'B1': True, 'B2': True}
+per-condition:
+  B0: checked=48 ok=48 vector_exact=48/48 detector_exact=48/48 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0
+  B1: checked=48 ok=48 vector_exact=48/48 detector_exact=48/48 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0
+  B2: checked=48 ok=48 vector_exact=48/48 detector_exact=48/48 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0

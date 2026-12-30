@@ -1,0 +1,304 @@
+{
+  "started_utc": "2026-12-28T08:50:36.514324+00:00",
+  "project": "nids-elab",
+  "network": "internal-only labnet; no published ports; no host network",
+  "safety": "isolated Docker network; target is the lab victim service only; no DoS/DDoS; no external targets",
+  "docker_version": "29.1.2",
+  "compose_version": "Docker Compose version v2.40.3-desktop.1",
+  "compose_config_check": 0,
+  "victim_sshd_ready": true,
+  "victim_ip_internal": "172.25.0.2",
+  "victim_ssh_auth_log": "F:\\project\\安全通论\\end\\05_NIDS\\lab\\evidence\\victim_ssh_auth_log.txt",
+  "scan_pcap_packet_records": "2052",
+  "ssh_pcap_packet_records": "10310",
+  "pcaps": [
+    {
+      "file": "F:\\project\\安全通论\\end\\05_NIDS\\lab\\captures\\scan.pcap",
+      "size_bytes": 164208,
+      "sha256": "ed61502a3350a88696427454646797c73527bf3ce0176933304ca383af0db984"
+    },
+    {
+      "file": "F:\\project\\安全通论\\end\\05_NIDS\\lab\\captures\\ssh.pcap",
+      "size_bytes": 186880,
+      "sha256": "e3d2b28d48d7b845502db1f668ca835355dd3ac4909e7ae43e11e482069e9c62"
+    }
+  ],
+  "nmap_command": "-sT -Pn -n -p 1-1024,2222 --max-retries 1 --host-timeout 45s 172.25.0.2",
+  "hydra_command": "-l labuser -P /wordlists/lab-small.txt -t 1 -W 2 -f -s 2222 ssh://172.25.0.2",
+  "victim_image": "linuxserver/openssh-server:latest",
+  "attacker_image_build": "debian:bookworm-slim + nmap + hydra + tcpdump",
+  "nmap_returncode": 0,
+  "hydra_returncode": 0,
+  "ended_utc": "2026-12-28T08:50:53.193565+00:00",
+  "commands": [
+    {
+      "time": "2026-12-28T08:50:36.514339+00:00",
+      "args": [
+        "docker",
+        "version",
+        "--format",
+        "{{.Server.Version}}"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:36.584477+00:00",
+      "args": [
+        "docker",
+        "compose",
+        "version"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:36.743175+00:00",
+      "args": [
+        "docker",
+        "compose",
+        "-f",
+        "F:\\project\\安全通论\\end\\05_NIDS\\lab\\docker-compose.yml",
+        "-p",
+        "nids-elab",
+        "config",
+        "--quiet"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:36.980102+00:00",
+      "args": [
+        "docker",
+        "compose",
+        "-f",
+        "F:\\project\\安全通论\\end\\05_NIDS\\lab\\docker-compose.yml",
+        "-p",
+        "nids-elab",
+        "up",
+        "-d"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:37.288286+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-victim",
+        "sh",
+        "-c",
+        "pgrep -f sshd.pam >/dev/null 2>&1"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:37.457754+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "getent",
+        "ahostsv4",
+        "victim"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:37.629691+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "ip",
+        "route"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:37.796396+00:00",
+      "args": [
+        "docker",
+        "ps",
+        "-a",
+        "--filter",
+        "name=nids-elab",
+        "--format",
+        "{{.Names}} | {{.Status}} | {{.Ports}}"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:37.891110+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-d",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "nohup tcpdump -i eth0 -nn -s 0 -w /captures/scan.pcap host 172.25.0.2 >/captures/scan_tcpdump.log 2>&1 & echo $! > /tmp/scan.pid"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:40.069516+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "nmap",
+        "-sT",
+        "-Pn",
+        "-n",
+        "-p",
+        "1-1024,2222",
+        "--max-retries",
+        "1",
+        "--host-timeout",
+        "45s",
+        "172.25.0.2"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:42.301244+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "p=$(cat /tmp/scan.pid); kill -INT \"$p\" 2>/dev/null || true; sleep 2; pgrep -a tcpdump || true"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:44.546480+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-d",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "nohup tcpdump -i eth0 -nn -s 0 -w /captures/ssh.pcap host 172.25.0.2 >/captures/ssh_tcpdump.log 2>&1 & echo $! > /tmp/ssh.pid"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:46.728876+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "hydra",
+        "-l",
+        "labuser",
+        "-P",
+        "/wordlists/lab-small.txt",
+        "-t",
+        "1",
+        "-W",
+        "2",
+        "-f",
+        "-s",
+        "2222",
+        "ssh://172.25.0.2"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:49.391814+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "p=$(cat /tmp/ssh.pid); kill -INT \"$p\" 2>/dev/null || true; sleep 2; pgrep -a tcpdump || true"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:51.645966+00:00",
+      "args": [
+        "docker",
+        "logs",
+        "--timestamps",
+        "nids-elab-victim"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:51.807830+00:00",
+      "args": [
+        "docker",
+        "logs",
+        "--timestamps",
+        "nids-elab-attacker"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:51.963053+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "nids-elab-victim",
+        "sh",
+        "-c",
+        "cat /config/logs/openssh/current 2>/dev/null || true"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:52.197800+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "tcpdump -nn -r /captures/scan.pcap 2>/dev/null | head -n 300"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:52.366113+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "tcpdump -nn -r /captures/scan.pcap 2>/dev/null | wc -l"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:52.625195+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "tcpdump -nn -r /captures/ssh.pcap 2>/dev/null | head -n 300"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:52.841937+00:00",
+      "args": [
+        "docker",
+        "exec",
+        "-i",
+        "nids-elab-attacker",
+        "sh",
+        "-c",
+        "tcpdump -nn -r /captures/ssh.pcap 2>/dev/null | wc -l"
+      ]
+    },
+    {
+      "time": "2026-12-28T08:50:53.052176+00:00",
+      "args": [
+        "docker",
+        "ps",
+        "-a",
+        "--filter",
+        "name=nids-elab",
+        "--format",
+        "{{.Names}} | {{.Status}} | {{.Ports}}"
+      ]
+    }
+  ]
+}

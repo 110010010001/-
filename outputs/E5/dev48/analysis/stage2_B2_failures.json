@@ -1,0 +1,18 @@
+[
+  {
+    "condition": "B2",
+    "sample_id": "E5-BF-05",
+    "round": 2,
+    "reason": "api_failure",
+    "detail": "SSLError: HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)')))"
+  },
+  {
+    "condition": "B2",
+    "sample_id": "E5-BF-24",
+    "round": 2,
+    "reason": "consistency_invalid",
+    "detail": [
+      "revise_identical_to_previous"
+    ]
+  }
+]

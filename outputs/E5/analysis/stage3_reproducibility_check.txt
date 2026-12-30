@@ -1,0 +1,14 @@
+E5 Stage 3 reproducibility check (pure Python re-execution vs frozen Stage 2 final records)
+generated_utc: 2026-12-29T15:02:43.305841+00:00
+config_sha256: 3b765a7a8402efc52dae03de4016a7fe895ab06f095eaea42bf4bf9f2121087e
+n_records_checked: 36
+n_ok: 36
+vector_exact_records: 36/36
+detector_exact_records: 36/36
+max_vector_abs_diff: 0.0
+max_detector_probability_abs_diff: 0.0
+stage2_summary_crosscheck: {'B0': True, 'B1': True, 'B2': True}
+per-condition:
+  B0: checked=12 ok=12 vector_exact=12/12 detector_exact=12/12 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0
+  B1: checked=12 ok=12 vector_exact=12/12 detector_exact=12/12 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0
+  B2: checked=12 ok=12 vector_exact=12/12 detector_exact=12/12 max_vector_abs_diff=0.0 max_detector_abs_diff=0.0

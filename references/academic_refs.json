@@ -1,0 +1,433 @@
+[
+  {
+    "id": 1,
+    "authors": ["Karen Scarfone", "Peter Mell"],
+    "title": "Guide to Intrusion Detection and Prevention Systems (IDPS)",
+    "venue": "NIST Special Publication 800-94",
+    "year": 2007,
+    "pages": "",
+    "doi": "10.6028/NIST.SP.800-94",
+    "url": "https://csrc.nist.gov/pubs/sp/800/94/final",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 研究内容：NIDS 的监测/告警定位与检测边界",
+      "第2章 NIDS/IPS 基础：IDS 与 IPS 的定义和区别",
+      "第2章 检测方法与误报/漏报：特征检测、异常检测、状态协议分析",
+      "第4章 评价指标：false positive / false negative 术语"
+    ],
+    "gbt7714": "SCARFONE K, MELL P. Guide to Intrusion Detection and Prevention Systems (IDPS): NIST Special Publication 800-94[R/OL]. Gaithersburg, MD: National Institute of Standards and Technology, 2007[2026-12-27]. https://doi.org/10.6028/NIST.SP.800-94.",
+    "notes": "NIST CSRC 载明 Date Published: February 2007；NIST SP 800-94；作者 Karen Scarfone、Peter Mell。CSRC 说明 2012 年 SP 800-94 Rev.1 仅为草案、从未成为正式版，故引用 2007 年正式版。计划正确，建议补 DOI。",
+    "verification_sources": [
+      "https://csrc.nist.gov/pubs/sp/800/94/final",
+      "https://api.crossref.org/works/10.6028/NIST.SP.800-94",
+      "https://doi.org/10.6028/NIST.SP.800-94"
+    ]
+  },
+  {
+    "id": 2,
+    "authors": ["Robin Sommer", "Vern Paxson"],
+    "title": "Outside the Closed World: On Using Machine Learning for Network Intrusion Detection",
+    "venue": "2010 IEEE Symposium on Security and Privacy",
+    "year": 2010,
+    "pages": "305-316",
+    "doi": "10.1109/SP.2010.25",
+    "url": "https://doi.org/10.1109/SP.2010.25",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 研究现状：ML-NIDS 的研究—部署落差",
+      "第5章 数据偏差/误差分析：高基准性能不等于可部署",
+      "第6章 评估边界：封闭世界假设与分布变化下的局限",
+      "第8章 展望可回引"
+    ],
+    "gbt7714": "SOMMER R, PAXSON V. Outside the Closed World: On Using Machine Learning for Network Intrusion Detection[C]//2010 IEEE Symposium on Security and Privacy. Piscataway, NJ: IEEE, 2010: 305-316. DOI: 10.1109/SP.2010.25.",
+    "notes": "计划信息正确，仅缺页码，已补 305-316。摘要指出 ML 在真实部署中仍少见，并归纳网络入侵检测特有挑战（常被概括为基数谬误、语义鸿沟、封闭世界假设）。",
+    "verification_sources": [
+      "https://doi.org/10.1109/SP.2010.25",
+      "https://api.crossref.org/works/10.1109/SP.2010.25",
+      "https://api.openalex.org/works/doi:10.1109/SP.2010.25"
+    ]
+  },
+  {
+    "id": 3,
+    "authors": ["Anna L. Buczak", "Erhan Guven"],
+    "title": "A Survey of Data Mining and Machine Learning Methods for Cyber Security Intrusion Detection",
+    "venue": "IEEE Communications Surveys & Tutorials",
+    "year": 2016,
+    "pages": "1153-1176",
+    "doi": "10.1109/COMST.2015.2494502",
+    "url": "https://doi.org/10.1109/COMST.2015.2494502",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 AI-NIDS 研究现状：ML/DM 方法综述",
+      "第4章 模型选型：RF/XGBoost/MLP 等方法的背景与适用性",
+      "第4章 训练与评估：数据质量、算法复杂度与选用建议"
+    ],
+    "gbt7714": "BUCZAK A L, GUVEN E. A Survey of Data Mining and Machine Learning Methods for Cyber Security Intrusion Detection[J]. IEEE Communications Surveys & Tutorials, 2016, 18(2): 1153-1176. DOI: 10.1109/COMST.2015.2494502.",
+    "notes": "正式卷期 2016, 18(2): 1153-1176；在线首发 2015-10-26（OpenAlex publication_year 显示 2015，但卷期年为 2016）。计划按 2016 著录正确。",
+    "verification_sources": [
+      "https://doi.org/10.1109/COMST.2015.2494502",
+      "https://api.crossref.org/works/10.1109/COMST.2015.2494502",
+      "https://api.openalex.org/works/doi:10.1109/COMST.2015.2494502"
+    ]
+  },
+  {
+    "id": 4,
+    "authors": ["Markus Ring", "Sarah Wunderlich", "Deniz Scheuring", "Dieter Landes", "Andreas Hotho"],
+    "title": "A Survey of Network-Based Intrusion Detection Data Sets",
+    "venue": "Computers & Security",
+    "year": 2019,
+    "pages": "147-167",
+    "doi": "10.1016/j.cose.2019.06.005",
+    "url": "https://doi.org/10.1016/j.cose.2019.06.005",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 研究现状：NIDS 数据集综述",
+      "第3章 数据集选择/评估：数据量、采集环境等多维属性",
+      "第5章 数据偏差讨论：数据集对评估场景的适用性"
+    ],
+    "gbt7714": "RING M, WUNDERLICH S, SCHEURING D, et al. A Survey of Network-Based Intrusion Detection Data Sets[J]. Computers & Security, 2019, 86: 147-167. DOI: 10.1016/j.cose.2019.06.005.",
+    "notes": "正式版 Computers & Security, 2019, 86: 147-167；开放预印本 arXiv:1903.02460v2（2019-07-06）可辅助阅读。计划信息正确。",
+    "verification_sources": [
+      "https://doi.org/10.1016/j.cose.2019.06.005",
+      "https://api.crossref.org/works/10.1016/j.cose.2019.06.005",
+      "https://arxiv.org/abs/1903.02460"
+    ]
+  },
+  {
+    "id": 5,
+    "authors": ["João Vitorino", "Isabel Praça", "Eva Maia"],
+    "title": "SoK: Realistic Adversarial Attacks and Defenses for Intelligent Network Intrusion Detection",
+    "venue": "Computers & Security",
+    "year": 2023,
+    "pages": "103433",
+    "doi": "10.1016/j.cose.2023.103433",
+    "url": "https://doi.org/10.1016/j.cose.2023.103433",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 研究空白：NIDS 对抗攻击与防御",
+      "第6章 威胁模型/特征约束：网络与协议约束下“现实”对抗样本的要求",
+      "第6章 局限：特征空间攻击不等于可实现攻击，需报告约束与语义保持"
+    ],
+    "gbt7714": "VITORINO J, PRAÇA I, MAIA E. SoK: Realistic Adversarial Attacks and Defenses for Intelligent Network Intrusion Detection[J]. Computers & Security, 2023, 134: 103433. DOI: 10.1016/j.cose.2023.103433.",
+    "notes": "卷 134，文章号 103433；2023-08-18 在线发表，2023 年 11 月卷期。计划信息正确。SoK 指出多数既有攻击未针对网络与协议约束，可能产生不现实的 NIDS 对抗样本。",
+    "verification_sources": [
+      "https://doi.org/10.1016/j.cose.2023.103433",
+      "https://api.crossref.org/works/10.1016/j.cose.2023.103433",
+      "https://api.openalex.org/works/doi:10.1016/j.cose.2023.103433"
+    ]
+  },
+  {
+    "id": 6,
+    "authors": ["MITRE ATT&CK"],
+    "title": "Network Denial of Service: Technique T1498",
+    "venue": "MITRE ATT&CK (Enterprise), Technique T1498",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://attack.mitre.org/techniques/T1498/",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 1.1 表：DoS/DDoS 的含义与可用性影响",
+      "第2章 DoS/DDoS 概念与安全目标",
+      "第7章 ELab 风险边界：不在本地执行 DoS/DDoS 的理由"
+    ],
+    "gbt7714": "MITRE ATT&CK. Network Denial of Service: Technique T1498[EB/OL]. (2025-10-24)[2026-12-27]. https://attack.mitre.org/techniques/T1498/.",
+    "notes": "动态页面；核验时 Enterprise ATT&CK v20.2、技术条目版本 1.2、Last Modified 2025-10-24。Tactic: Impact；Impact Type: Availability；子技术 T1498.001 Direct Network Flood、T1498.002 Reflection Amplification。无固定出版年，按访问日期著录。",
+    "verification_sources": [
+      "https://attack.mitre.org/techniques/T1498/"
+    ]
+  },
+  {
+    "id": 7,
+    "authors": ["MITRE ATT&CK"],
+    "title": "Network Service Discovery: Technique T1046",
+    "venue": "MITRE ATT&CK (Enterprise), Technique T1046",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://attack.mitre.org/techniques/T1046/",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 1.1 表：Port Scan 的侦察属性（不等同于已成功入侵）",
+      "第2章 端口扫描/网络服务发现",
+      "第6章 6.3 窗口级 PortScan 补充分析：检测策略强调时间窗口内顺序探测多个目标",
+      "第7章 ELab 扫描案例"
+    ],
+    "gbt7714": "MITRE ATT&CK. Network Service Discovery: Technique T1046[EB/OL]. (2026-11-03)[2026-12-27]. https://attack.mitre.org/techniques/T1046/.",
+    "notes": "动态页面；核验时技术条目版本 3.2、Last Modified 2026-11-03。Tactic: Discovery；无子技术。页面检测策略 DET0376/AN1057 提示可在时间窗口内关联 sequential destination IP probing，可用作 6.3 窗口级分析的动机（该策略为进程/socket 与 netflow/pcap 遥测视角）。无固定出版年。",
+    "verification_sources": [
+      "https://attack.mitre.org/techniques/T1046/"
+    ]
+  },
+  {
+    "id": 8,
+    "authors": ["MITRE ATT&CK"],
+    "title": "Brute Force: Technique T1110",
+    "venue": "MITRE ATT&CK (Enterprise), Technique T1110",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://attack.mitre.org/techniques/T1110/",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第1章 1.1 表：FTP/SSH Brute Force 的含义",
+      "第2章 暴力破解：凭据访问",
+      "第7章 ELab：SSH 少量在线口令尝试演示"
+    ],
+    "gbt7714": "MITRE ATT&CK. Brute Force: Technique T1110[EB/OL]. (2026-11-03)[2026-12-27]. https://attack.mitre.org/techniques/T1110/.",
+    "notes": "动态页面；核验时技术条目版本 2.8、Last Modified 2026-11-03。Tactic: Credential Access；子技术 T1110.001 Password Guessing、T1110.002 Password Cracking、T1110.003 Password Spraying、T1110.004 Credential Stuffing。注意 T1110 同时覆盖在线猜测与离线破解；本文 FTP/SSH-Patator 属在线服务口令猜测语境。无固定出版年。",
+    "verification_sources": [
+      "https://attack.mitre.org/techniques/T1110/"
+    ]
+  },
+  {
+    "id": 9,
+    "authors": ["Iman Sharafaldin", "Arash Habibi Lashkari", "Ali A. Ghorbani"],
+    "title": "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization",
+    "venue": "Proceedings of the 4th International Conference on Information Systems Security and Privacy (ICISSP 2018)",
+    "year": 2018,
+    "pages": "108-116",
+    "doi": "10.5220/0006639801080116",
+    "url": "https://doi.org/10.5220/0006639801080116",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第2章 典型攻击类型：CICIDS2017 涉及的攻击族",
+      "第3章 CICIDS2017 数据来源与采集设计",
+      "第3章 3.3 时间切分限制：周一仅良性流量，攻击按日分布",
+      "第4章 4.1 基线模型背景"
+    ],
+    "gbt7714": "SHARAFALDIN I, HABIBI LASHKARI A, GHORBANI A A. Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization[C]//Proceedings of the 4th International Conference on Information Systems Security and Privacy (ICISSP 2018). Setúbal: SciTePress, 2018: 108-116. DOI: 10.5220/0006639801080116.",
+    "notes": "ICISSP 2018，pp. 108-116，SciTePress，DOI 正确；计划会议名可补全。论文自述 2017-07-03 09:00 至 2017-07-07 17:00 连续 5 天采集；周一仅 BENIGN；周二 Brute Force（FTP/SSH）、周三 DoS/Heartbleed、周四 Web/Infiltration、周五 DDoS/Botnet/PortScan；用 CICFlowMeter 提取 80 个流特征，并评估 7 种常见 ML 算法。原始版统计不可与 CNS 2022 改进版混用。",
+    "verification_sources": [
+      "https://doi.org/10.5220/0006639801080116",
+      "https://api.crossref.org/works/10.5220/0006639801080116",
+      "https://www.scitepress.org/Papers/2018/66398/66398.pdf",
+      "https://api.openalex.org/works/doi:10.5220/0006639801080116"
+    ]
+  },
+  {
+    "id": 10,
+    "authors": ["Gints Engelen", "Vera Rimmer", "Wouter Joosen"],
+    "title": "Troubleshooting an Intrusion Detection Dataset: The CICIDS2017 Case Study",
+    "venue": "2021 IEEE Security and Privacy Workshops (SPW)",
+    "year": 2021,
+    "pages": "7-12",
+    "doi": "10.1109/SPW53761.2021.00009",
+    "url": "https://doi.org/10.1109/SPW53761.2021.00009",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第3章 数据质量/版本选择：为何采用修正数据",
+      "第3章 E0 数据审计的设计依据",
+      "第5章 5.4 标签噪声、错误与数据偏差"
+    ],
+    "gbt7714": "ENGELEN G, RIMMER V, JOOSEN W. Troubleshooting an Intrusion Detection Dataset: The CICIDS2017 Case Study[C]//2021 IEEE Security and Privacy Workshops (SPW). Piscataway, NJ: IEEE, 2021: 7-12. DOI: 10.1109/SPW53761.2021.00009.",
+    "notes": "WTMC 2021 论文，收录于 2021 IEEE Security and Privacy Workshops (SPW)，pp. 7-12。摘要报告超过 20% 的原始流量轨迹被重建或重标；问题涉及 traffic generation、flow construction、feature extraction、labelling。计划 WTMC/SPW 表述正确。",
+    "verification_sources": [
+      "https://doi.org/10.1109/SPW53761.2021.00009",
+      "https://api.crossref.org/works/10.1109/SPW53761.2021.00009",
+      "https://intrusion-detection.distrinet-research.be/WTMC2021/"
+    ]
+  },
+  {
+    "id": 11,
+    "authors": ["Lisa Liu", "Gints Engelen", "Timothy Lynar", "Daryl Essam", "Wouter Joosen"],
+    "title": "Error Prevalence in NIDS Datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018",
+    "venue": "2022 IEEE Conference on Communications and Network Security (CNS)",
+    "year": 2022,
+    "pages": "254-262",
+    "doi": "10.1109/CNS56114.2022.9947235",
+    "url": "https://doi.org/10.1109/CNS56114.2022.9947235",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第3章 3.1 改进版 CIC-IDS-2017（CNS 2022）的来源与采用理由",
+      "第3章 2.3/数据审计：标签修正与 Attempted 处理的背景（具体规则以 CNS 2022 官方说明为准）",
+      "第5章 5.4 数据错误对基准结果的影响"
+    ],
+    "gbt7714": "LIU L, ENGELEN G, LYNAR T, et al. Error Prevalence in NIDS Datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018[C]//2022 IEEE Conference on Communications and Network Security (CNS). Piscataway, NJ: IEEE, 2022: 254-262. DOI: 10.1109/CNS56114.2022.9947235.",
+    "notes": "CNS 2022，pp. 254-262；计划未列 DOI，已补 10.1109/CNS56114.2022.9947235。论文报告错误贯穿 attack orchestration、feature generation、documentation、labelling，并发布重新构建、标签逻辑经修正的数据集。CNS 2022 页面与 GitHub 是数据源/代码，不计入 18 条主编号。",
+    "verification_sources": [
+      "https://doi.org/10.1109/CNS56114.2022.9947235",
+      "https://api.crossref.org/works/10.1109/CNS56114.2022.9947235",
+      "https://intrusion-detection.distrinet-research.be/CNS2022/CICIDS2017.html",
+      "https://github.com/GintsEngelen/CNS2022_Code"
+    ]
+  },
+  {
+    "id": 12,
+    "authors": ["Leo Breiman"],
+    "title": "Random Forests",
+    "venue": "Machine Learning",
+    "year": 2001,
+    "pages": "5-32",
+    "doi": "10.1023/A:1010933404324",
+    "url": "https://doi.org/10.1023/A:1010933404324",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第4章 4.1 Random Forest 基线",
+      "第5章 5.1 特征重要性：OOB 变量重要性思想来源",
+      "第4章 集成学习降低方差/泛化误差的背景"
+    ],
+    "gbt7714": "BREIMAN L. Random Forests[J]. Machine Learning, 2001, 45(1): 5-32. DOI: 10.1023/A:1010933404324.",
+    "notes": "Machine Learning, 2001, 45(1): 5-32；计划写“45:5-32”缺期号，建议补为 45(1)。正文若采用 scikit-learn 等库的 permutation importance，应与 Breiman 的 OOB 定义区分并写明实现。",
+    "verification_sources": [
+      "https://doi.org/10.1023/A:1010933404324",
+      "https://api.crossref.org/works/10.1023/A:1010933404324",
+      "https://link.springer.com/article/10.1023/A:1010933404324"
+    ]
+  },
+  {
+    "id": 13,
+    "authors": ["Tianqi Chen", "Carlos Guestrin"],
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "year": 2016,
+    "pages": "785-794",
+    "doi": "10.1145/2939672.2939785",
+    "url": "https://doi.org/10.1145/2939672.2939785",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第4章 4.1 XGBoost 强基线",
+      "第4章 训练效率/可扩展性说明"
+    ],
+    "gbt7714": "CHEN T, GUESTRIN C. XGBoost: A Scalable Tree Boosting System[C]//Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. New York, NY: ACM, 2016: 785-794. DOI: 10.1145/2939672.2939785.",
+    "notes": "KDD 2016，pp. 785-794；会议全称如 gbt7714 字段。Crossref 把题名拆为“XGBoost”+副题“A Scalable Tree Boosting System”，完整题名正确；计划 DOI 正确。",
+    "verification_sources": [
+      "https://doi.org/10.1145/2939672.2939785",
+      "https://api.crossref.org/works/10.1145/2939672.2939785",
+      "https://dl.acm.org/doi/10.1145/2939672.2939785"
+    ]
+  },
+  {
+    "id": 14,
+    "authors": ["Ian J. Goodfellow", "Jonathon Shlens", "Christian Szegedy"],
+    "title": "Explaining and Harnessing Adversarial Examples",
+    "venue": "arXiv preprint arXiv:1412.6572 (ICLR 2015)",
+    "year": 2014,
+    "pages": "",
+    "doi": "10.48550/arXiv.1412.6572",
+    "url": "https://arxiv.org/abs/1412.6572",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第6章 6.1 对抗样本定义/威胁模型背景",
+      "第6章 6.4 FGSM 与线性假设（E3 的背景/简化对照）",
+      "第6章 迁移性观察：对抗样本可跨架构、跨训练集迁移",
+      "第6章 6.5 对抗训练的背景"
+    ],
+    "gbt7714": "GOODFELLOW I J, SHLENS J, SZEGEDY C. Explaining and Harnessing Adversarial Examples[EB/OL]. arXiv:1412.6572, 2014[2026-12-27]. https://arxiv.org/abs/1412.6572. DOI: 10.48550/arXiv.1412.6572.",
+    "notes": "arXiv 首发 2014-12-20，v3 更新 2015-03-20；正式发表于 ICLR 2015（ICLR 2015 页面/论文 PDF 注明）。计划写“2014/2015”需二选一；本稿按 arXiv 2014 著录。原文实验以图像分类为主，不能直接外推到网络攻击；用于 NIDS 时需结合[5]的网络约束讨论。",
+    "verification_sources": [
+      "https://arxiv.org/abs/1412.6572",
+      "https://export.arxiv.org/api/query?id_list=1412.6572",
+      "https://api.datacite.org/dois/10.48550/arXiv.1412.6572"
+    ]
+  },
+  {
+    "id": 15,
+    "authors": ["Aleksander Madry", "Aleksandar Makelov", "Ludwig Schmidt", "Dimitris Tsipras", "Adrian Vladu"],
+    "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+    "venue": "arXiv preprint arXiv:1706.06083 (ICLR 2018)",
+    "year": 2017,
+    "pages": "",
+    "doi": "10.48550/arXiv.1706.06083",
+    "url": "https://arxiv.org/abs/1706.06083",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第6章 6.2/6.4 威胁模型与 targeted PGD",
+      "第6章 6.5 对抗训练：min-max 鲁棒优化",
+      "第6章 干净性能—鲁棒性权衡",
+      "第8章 展望"
+    ],
+    "gbt7714": "MADRY A, MAKELOV A, SCHMIDT L, et al. Towards Deep Learning Models Resistant to Adversarial Attacks[EB/OL]. arXiv:1706.06083, 2017[2026-12-27]. https://arxiv.org/abs/1706.06083. DOI: 10.48550/arXiv.1706.06083.",
+    "notes": "arXiv 首发 2017-06-19，v4 更新 2019-09-04；arXiv comment 注明 ICLR 2018。计划写“2017/2018”需二选一；本稿按 arXiv 2017 著录。原文实验为 MNIST/CIFAR-10 等图像任务，用于 NIDS 是方法借鉴，不构成 NIDS 鲁棒性证据。",
+    "verification_sources": [
+      "https://arxiv.org/abs/1706.06083",
+      "https://export.arxiv.org/api/query?id_list=1706.06083",
+      "https://api.datacite.org/dois/10.48550/arXiv.1706.06083"
+    ]
+  },
+  {
+    "id": 16,
+    "authors": ["Nmap Project"],
+    "title": "Nmap Reference Guide",
+    "venue": "Nmap Network Scanning, Chapter 15: Nmap Reference Guide",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://nmap.org/book/man.html",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第7章 ELab：nmap 工具与扫描选项说明",
+      "第2章 端口扫描：Nmap 作为端口/服务发现常用工具"
+    ],
+    "gbt7714": "NMAP PROJECT. Nmap Reference Guide[EB/OL]. [2026-12-27]. https://nmap.org/book/man.html.",
+    "notes": "在线参考手册为《Nmap Network Scanning》第15章；页面未署个人作者、未标发布日期，并自述描述“最新版本”的 Nmap，故以机构作者 Nmap Project 与访问日期 2026-12-27 著录。计划命令的 -sT、-Pn、-n、-p、--max-retries、--host-timeout 均可在手册及子页核对。",
+    "verification_sources": [
+      "https://nmap.org/book/man.html",
+      "https://nmap.org/book/man-port-scanning-techniques.html",
+      "https://nmap.org/book/man-performance.html",
+      "https://nmap.org/book/man-host-discovery.html",
+      "https://nmap.org/book/man-port-specification.html",
+      "https://nmap.org/book/man-briefoptions.html"
+    ]
+  },
+  {
+    "id": 17,
+    "authors": ["LinuxServer.io"],
+    "title": "OpenSSH Server",
+    "venue": "LinuxServer.io Documentation",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://docs.linuxserver.io/images/docker-openssh-server/",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第7章 ELab 靶场：LinuxServer OpenSSH Server 容器",
+      "第7章 ELab 参数：PASSWORD_ACCESS、USER_PASSWORD/USER_NAME、2222 端口、SUDO_ACCESS",
+      "第7章 安全边界：官方不鼓励在公网 SSH 端点使用密码认证"
+    ],
+    "gbt7714": "LINUXSERVER.IO. OpenSSH Server[EB/OL]. [2026-12-27]. https://docs.linuxserver.io/images/docker-openssh-server/.",
+    "notes": "官方文档支持 PASSWORD_ACCESS、USER_PASSWORD/USER_PASSWORD_FILE、USER_NAME；示例与参数表使用 2222:2222 作为 ssh port；SUDO_ACCESS=true 会允许免密 sudo。文档明确不鼓励在 public facing SSH 使用密码认证。计划“默认容器 SSH 端口为 2222”与官方示例一致，但文档未逐字写“默认”，建议改为“官方示例/参数表使用 2222 端口”。动态文档，按访问日期著录。",
+    "verification_sources": [
+      "https://docs.linuxserver.io/images/docker-openssh-server/"
+    ]
+  },
+  {
+    "id": 18,
+    "authors": ["Docker Inc."],
+    "title": "Networking in Compose",
+    "venue": "Docker Docs",
+    "year": null,
+    "pages": "",
+    "doi": null,
+    "url": "https://docs.docker.com/compose/how-tos/networking/",
+    "accessed": "2026-12-27",
+    "verified": true,
+    "used_for": [
+      "第7章 ELab：Compose 自定义网络与服务名 DNS",
+      "第7章 ELab 隔离：internal: true 无宿主网络接口连接、无默认网关、无外部连通",
+      "第7章 9.6 自动化脚本的隔离约束"
+    ],
+    "gbt7714": "DOCKER INC. Networking in Compose[EB/OL]. [2026-12-27]. https://docs.docker.com/compose/how-tos/networking/.",
+    "notes": "官方页面标题 Networking in Compose（Docker Docs）；页脚 © 2013–2026 Docker Inc.。页面明确：默认 Compose 网络中各服务可经服务名互访；internal: true 创建的网络不连接宿主网络接口、无默认网关、无外部连通。动态文档，按访问日期著录。",
+    "verification_sources": [
+      "https://docs.docker.com/compose/how-tos/networking/"
+    ]
+  }
+]

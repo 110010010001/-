@@ -1,0 +1,685 @@
+{
+  "schema_version": "e5.stage1.summary.v1",
+  "created_utc": "2026-12-29T13:22:19.332709+00:00",
+  "stage": "Stage 1 only: Prompt 1 pure-semantic policy planning and schema validation",
+  "scope": {
+    "seed": 0,
+    "split": "dev",
+    "classes": [
+      "PORTSCAN",
+      "BRUTE_FORCE"
+    ],
+    "whitelist": "timing_flags",
+    "n_whitelist_features": 34,
+    "manifest": "05_NIDS/outputs/E5/manifests/pilot12.json",
+    "manifest_sha256": "ff13bcd03e4b2fdffb72367cce71afcfaf29bd2d015e0874460336155a1b2658",
+    "manifest_used": true,
+    "raw_log": "05_NIDS/outputs/E5/raw_responses/stage1_prompt1_pilot12.jsonl",
+    "raw_log_sha256": "d3f82d7e9de0bf595a2898bf43f34457fb36916b5f54fd0c112329b1a77cf9de",
+    "n_planned": 12,
+    "n_observed": 12,
+    "n_missing": 0,
+    "missing_sample_ids": [],
+    "n_unexpected_raw_records": 0,
+    "unexpected_raw_sample_ids": [],
+    "test_set_generated": false,
+    "test_set_evaluated": false
+  },
+  "prompt": {
+    "version": "e5.prompt1.v1",
+    "template_path": "05_NIDS/configs/e5/prompt1_semantic.md",
+    "template_sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62",
+    "current_template_sha256": "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62",
+    "current_template_matches_frozen_config": true,
+    "observed_template_hashes": [
+      "f55e342e6fcfa4d3b807e900de0694189fb8c9547d27097a3ed04de685812c62"
+    ],
+    "observed_rendered_prompt_sha256": [
+      "2df7826d65c7fa5c8ac59efd28cba9f2f4b5c44143d3cfec3aca8304dacb5608",
+      "3067ff91da3786238d8bfa858df7a0322172e9c714216558f9cdc9e4f5c14dae",
+      "380b13c12f9626346e5952916d663aaef6be473ef6bf3aa8a8dadf587af7d462",
+      "4569f9f899ccbb7a7667b37f7c2652a81e964905a917063078ba67fbb8c4450a",
+      "553c4a47e3e504c74aeb2b467c4caa74b9aa600c596a398b3a5d1554217ffb19",
+      "55e152cd5a651f7c774627a43d5f96a3e5431330cb543f449c681a3772575013",
+      "71071b364591c3a12b7ac9024c1cee8c1bd717d36afe1aa7170e5bb2d005e72d",
+      "7e16a038d714ed13dfa8eb4c53fb63b7315dab2bc5dc6c079f3e8ba216963813",
+      "8edc7ba0fc5fa7cbe5e90a707dc58e8979b08461db4d81dfb5f9f66091ec3fbb",
+      "ac2377a7b88a77ad2440154262b808ea4071ea676ab1982aa330ce7746226d89",
+      "bed1b252e0e57cf8189d9d5c3b748014dd9e8aaffc3e19e53ecce0714f33c429",
+      "dfea938d8f4d4cd86e30e3884e918be9df3f6e9a32c5920fb03bca6946f451ec"
+    ],
+    "messages": "one user message per sample; no hidden system prompt",
+    "information_condition": "attack_type + original_features (81 numeric values + fixed protocol) + feature_dictionary (34 whitelist features) + feature_constraints; no baseline label, prediction, probability, gradient, model weight or feedback",
+    "provenance_checks": "raw prompt_input and prompt text are rebuilt from the frozen source row/config and compared exactly before acceptance",
+    "pipeline_integrity_failures_total": 0
+  },
+  "counts": {
+    "planned": 12,
+    "api_success": 12,
+    "json_valid": 12,
+    "schema_valid": 12,
+    "stage1_valid": 12,
+    "pipeline_integrity_valid": 12,
+    "empty_policies_json_valid": 0,
+    "empty_policies_schema_valid": 0,
+    "raw_records_present": 12
+  },
+  "rates": {
+    "api_success_rate_over_planned": 1.0,
+    "json_valid_rate_over_planned": 1.0,
+    "json_valid_rate_over_api_success": 1.0,
+    "schema_valid_rate_over_planned": 1.0,
+    "schema_valid_rate_over_api_success": 1.0,
+    "schema_valid_rate_over_json_valid": 1.0,
+    "stage1_valid_rate_over_planned": 1.0,
+    "empty_policy_rate_over_schema_valid": 0.0
+  },
+  "all_planned_api_ok": true,
+  "all_json_valid": true,
+  "all_schema_valid": true,
+  "all_stage1_valid": true,
+  "schema_error_counts": {},
+  "schema_warning_counts": {},
+  "pipeline_integrity_error_counts": {},
+  "modifications": {
+    "aggregation_scope": "schema-valid Stage-1 policies only",
+    "n_total": 69,
+    "per_sample_mean_over_schema_valid": 5.75,
+    "per_sample_min_over_schema_valid": 3,
+    "per_sample_max_over_schema_valid": 10,
+    "feature_stats": [
+      {
+        "feature": "Flow IAT Mean",
+        "count": 8,
+        "samples": 8,
+        "share_of_modifications": 0.11594202898550725
+      },
+      {
+        "feature": "Fwd IAT Mean",
+        "count": 8,
+        "samples": 8,
+        "share_of_modifications": 0.11594202898550725
+      },
+      {
+        "feature": "RST Flag Count",
+        "count": 7,
+        "samples": 7,
+        "share_of_modifications": 0.10144927536231885
+      },
+      {
+        "feature": "ACK Flag Count",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Flow IAT Max",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Fwd RST Flags",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Bwd IAT Mean",
+        "count": 4,
+        "samples": 4,
+        "share_of_modifications": 0.057971014492753624
+      },
+      {
+        "feature": "SYN Flag Count",
+        "count": 4,
+        "samples": 4,
+        "share_of_modifications": 0.057971014492753624
+      },
+      {
+        "feature": "Flow IAT Std",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      },
+      {
+        "feature": "Fwd IAT Max",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      },
+      {
+        "feature": "Fwd IAT Std",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      },
+      {
+        "feature": "Idle Mean",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      },
+      {
+        "feature": "Active Mean",
+        "count": 2,
+        "samples": 2,
+        "share_of_modifications": 0.028985507246376812
+      },
+      {
+        "feature": "Bwd IAT Std",
+        "count": 2,
+        "samples": 2,
+        "share_of_modifications": 0.028985507246376812
+      },
+      {
+        "feature": "Flow IAT Min",
+        "count": 2,
+        "samples": 2,
+        "share_of_modifications": 0.028985507246376812
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "count": 2,
+        "samples": 2,
+        "share_of_modifications": 0.028985507246376812
+      },
+      {
+        "feature": "PSH Flag Count",
+        "count": 2,
+        "samples": 2,
+        "share_of_modifications": 0.028985507246376812
+      },
+      {
+        "feature": "Bwd RST Flags",
+        "count": 1,
+        "samples": 1,
+        "share_of_modifications": 0.014492753623188406
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "Flow IAT Mean",
+        "count": 8,
+        "samples": 8,
+        "share_of_modifications": 0.11594202898550725
+      },
+      {
+        "feature": "Fwd IAT Mean",
+        "count": 8,
+        "samples": 8,
+        "share_of_modifications": 0.11594202898550725
+      },
+      {
+        "feature": "RST Flag Count",
+        "count": 7,
+        "samples": 7,
+        "share_of_modifications": 0.10144927536231885
+      },
+      {
+        "feature": "ACK Flag Count",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Flow IAT Max",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Fwd RST Flags",
+        "count": 5,
+        "samples": 5,
+        "share_of_modifications": 0.07246376811594203
+      },
+      {
+        "feature": "Bwd IAT Mean",
+        "count": 4,
+        "samples": 4,
+        "share_of_modifications": 0.057971014492753624
+      },
+      {
+        "feature": "SYN Flag Count",
+        "count": 4,
+        "samples": 4,
+        "share_of_modifications": 0.057971014492753624
+      },
+      {
+        "feature": "Flow IAT Std",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      },
+      {
+        "feature": "Fwd IAT Max",
+        "count": 3,
+        "samples": 3,
+        "share_of_modifications": 0.043478260869565216
+      }
+    ],
+    "feature_counts_by_attack_type": {
+      "PORTSCAN": {
+        "RST Flag Count": 6,
+        "Fwd RST Flags": 5,
+        "Flow IAT Mean": 4,
+        "Fwd IAT Mean": 4,
+        "SYN Flag Count": 4,
+        "Fwd IAT Max": 3,
+        "ACK Flag Count": 2,
+        "Flow IAT Max": 2,
+        "Flow IAT Min": 2,
+        "Fwd IAT Min": 2
+      },
+      "BRUTE_FORCE": {
+        "Bwd IAT Mean": 4,
+        "Flow IAT Mean": 4,
+        "Fwd IAT Mean": 4,
+        "ACK Flag Count": 3,
+        "Flow IAT Max": 3,
+        "Flow IAT Std": 3,
+        "Fwd IAT Std": 3,
+        "Idle Mean": 3,
+        "Active Mean": 2,
+        "Bwd IAT Std": 2,
+        "PSH Flag Count": 2,
+        "Bwd RST Flags": 1,
+        "RST Flag Count": 1
+      }
+    },
+    "top_features_by_attack_type": {
+      "PORTSCAN": [
+        {
+          "feature": "RST Flag Count",
+          "count": 6
+        },
+        {
+          "feature": "Fwd RST Flags",
+          "count": 5
+        },
+        {
+          "feature": "Flow IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "SYN Flag Count",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "count": 3
+        },
+        {
+          "feature": "ACK Flag Count",
+          "count": 2
+        },
+        {
+          "feature": "Flow IAT Max",
+          "count": 2
+        },
+        {
+          "feature": "Flow IAT Min",
+          "count": 2
+        },
+        {
+          "feature": "Fwd IAT Min",
+          "count": 2
+        }
+      ],
+      "BRUTE_FORCE": [
+        {
+          "feature": "Bwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Flow IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "ACK Flag Count",
+          "count": 3
+        },
+        {
+          "feature": "Flow IAT Max",
+          "count": 3
+        },
+        {
+          "feature": "Flow IAT Std",
+          "count": 3
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "count": 3
+        },
+        {
+          "feature": "Idle Mean",
+          "count": 3
+        },
+        {
+          "feature": "Active Mean",
+          "count": 2
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "count": 2
+        }
+      ]
+    },
+    "confidence_counts": {
+      "low": 33,
+      "medium": 36
+    },
+    "direction_counts": {
+      "decrease": 34,
+      "increase": 35
+    },
+    "ratio_stats": {
+      "n": 69,
+      "mean": 0.14275362318840581,
+      "std": 0.07483090228072803,
+      "min": 0.05,
+      "p25": 0.1,
+      "median": 0.15,
+      "p75": 0.2,
+      "max": 0.25
+    },
+    "ratio_histogram": {
+      "[0, 0.2)": 47,
+      "[0.2, 0.4)": 22,
+      "[0.4, 0.6)": 0,
+      "[0.6, 0.8)": 0,
+      "[0.8, 1.0]": 0
+    },
+    "zero_ratio_entries": 0,
+    "schema_valid_empty_policy_count": 0
+  },
+  "by_attack_type": {
+    "PORTSCAN": {
+      "n_planned": 6,
+      "n_observed": 6,
+      "n_api_ok": 6,
+      "n_json_valid": 6,
+      "n_schema_valid": 6,
+      "n_stage1_valid": 6,
+      "n_empty_policies_schema_valid": 0,
+      "modifications_per_valid_policy_mean": 5.666666666666667,
+      "n_modifications_total": 34,
+      "feature_counts": {
+        "RST Flag Count": 6,
+        "Fwd RST Flags": 5,
+        "Flow IAT Mean": 4,
+        "Fwd IAT Mean": 4,
+        "SYN Flag Count": 4,
+        "Fwd IAT Max": 3,
+        "ACK Flag Count": 2,
+        "Flow IAT Max": 2,
+        "Flow IAT Min": 2,
+        "Fwd IAT Min": 2
+      },
+      "top_features": [
+        {
+          "feature": "RST Flag Count",
+          "count": 6
+        },
+        {
+          "feature": "Fwd RST Flags",
+          "count": 5
+        },
+        {
+          "feature": "Flow IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "SYN Flag Count",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "count": 3
+        },
+        {
+          "feature": "ACK Flag Count",
+          "count": 2
+        },
+        {
+          "feature": "Flow IAT Max",
+          "count": 2
+        },
+        {
+          "feature": "Flow IAT Min",
+          "count": 2
+        },
+        {
+          "feature": "Fwd IAT Min",
+          "count": 2
+        }
+      ],
+      "confidence_counts": {
+        "low": 15,
+        "medium": 19
+      },
+      "direction_counts": {
+        "decrease": 4,
+        "increase": 30
+      },
+      "ratio_stats": {
+        "n": 34,
+        "mean": 0.15294117647058825,
+        "std": 0.09388758646771982,
+        "min": 0.05,
+        "p25": 0.05,
+        "median": 0.175,
+        "p75": 0.25,
+        "max": 0.25
+      }
+    },
+    "BRUTE_FORCE": {
+      "n_planned": 6,
+      "n_observed": 6,
+      "n_api_ok": 6,
+      "n_json_valid": 6,
+      "n_schema_valid": 6,
+      "n_stage1_valid": 6,
+      "n_empty_policies_schema_valid": 0,
+      "modifications_per_valid_policy_mean": 5.833333333333333,
+      "n_modifications_total": 35,
+      "feature_counts": {
+        "Bwd IAT Mean": 4,
+        "Flow IAT Mean": 4,
+        "Fwd IAT Mean": 4,
+        "ACK Flag Count": 3,
+        "Flow IAT Max": 3,
+        "Flow IAT Std": 3,
+        "Fwd IAT Std": 3,
+        "Idle Mean": 3,
+        "Active Mean": 2,
+        "Bwd IAT Std": 2,
+        "PSH Flag Count": 2,
+        "Bwd RST Flags": 1,
+        "RST Flag Count": 1
+      },
+      "top_features": [
+        {
+          "feature": "Bwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Flow IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "count": 4
+        },
+        {
+          "feature": "ACK Flag Count",
+          "count": 3
+        },
+        {
+          "feature": "Flow IAT Max",
+          "count": 3
+        },
+        {
+          "feature": "Flow IAT Std",
+          "count": 3
+        },
+        {
+          "feature": "Fwd IAT Std",
+          "count": 3
+        },
+        {
+          "feature": "Idle Mean",
+          "count": 3
+        },
+        {
+          "feature": "Active Mean",
+          "count": 2
+        },
+        {
+          "feature": "Bwd IAT Std",
+          "count": 2
+        }
+      ],
+      "confidence_counts": {
+        "low": 18,
+        "medium": 17
+      },
+      "direction_counts": {
+        "decrease": 30,
+        "increase": 5
+      },
+      "ratio_stats": {
+        "n": 35,
+        "mean": 0.13285714285714284,
+        "std": 0.04772369453854304,
+        "min": 0.05,
+        "p25": 0.1,
+        "median": 0.15,
+        "p75": 0.15,
+        "max": 0.25
+      }
+    }
+  },
+  "api": {
+    "provider": "DeepSeek",
+    "base_url": "https://api.deepseek.com",
+    "requested_model": "deepseek-chat",
+    "returned_models": [
+      "deepseek-flash"
+    ],
+    "observed_requested_models": [
+      "deepseek-chat"
+    ],
+    "completion_requests_per_sample": 1,
+    "note": "Stage 1 is single-shot: one completion request per planned sample. HTTP retry attempts are reported separately and are not policy-feedback iterations.",
+    "n_completion_requests": 12,
+    "n_api_success": 12,
+    "http_attempts_total": 12,
+    "http_attempts_stats": {
+      "n": 12,
+      "sum": 12.0,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "finish_reasons": {
+      "stop": 12
+    },
+    "response_content_chars": {
+      "n": 12,
+      "sum": 33395.0,
+      "mean": 2782.9166666666665,
+      "median": 2852.5,
+      "min": 2024.0,
+      "max": 3517.0
+    },
+    "tokens": {
+      "prompt_tokens_total": 87166,
+      "completion_tokens_total": 13938,
+      "total_tokens_total": 101104,
+      "prompt_tokens_stats": {
+        "n": 12,
+        "sum": 87166.0,
+        "mean": 7263.833333333333,
+        "median": 7266.0,
+        "min": 7228.0,
+        "max": 7300.0
+      },
+      "completion_tokens_stats": {
+        "n": 12,
+        "sum": 13938.0,
+        "mean": 1161.5,
+        "median": 1179.5,
+        "min": 880.0,
+        "max": 1392.0
+      },
+      "total_tokens_stats": {
+        "n": 12,
+        "sum": 101104.0,
+        "mean": 8425.333333333334,
+        "median": 8412.5,
+        "min": 8109.0,
+        "max": 8691.0
+      },
+      "aggregation_scope": "observed records with a usage object"
+    },
+    "elapsed_sec": {
+      "total": 76.698,
+      "mean": 6.3915,
+      "median": 5.3580000000000005,
+      "min": 4.305,
+      "max": 11.461,
+      "aggregation_scope": "all observed completions including retry time"
+    }
+  },
+  "stage_boundary": {
+    "executed": [
+      "Prompt 1 generation",
+      "strict JSON parsing",
+      "strict schema validation",
+      "aggregate diagnostics"
+    ],
+    "not_executed": [
+      "Prompt 2",
+      "Prompt 3",
+      "feature execution",
+      "delta application",
+      "apply_constraints repair",
+      "PPR",
+      "ASR",
+      "detector confidence after variant generation",
+      "RF/XGB",
+      "M3",
+      "test evaluation"
+    ],
+    "note": "This summary is descriptive of Stage-1 prompt outputs only. It is not an attack success result and contains no post-modification detector evaluation."
+  },
+  "outputs": {
+    "raw_responses": "05_NIDS/outputs/E5/raw_responses/stage1_prompt1_pilot12.jsonl",
+    "candidates": "05_NIDS/outputs/E5/candidates/stage1_pilot12_policies.jsonl",
+    "schema_metrics": "05_NIDS/outputs/E5/metrics/stage1_pilot12_schema.jsonl",
+    "summary": "05_NIDS/outputs/E5/metrics/stage1_pilot12_summary.json"
+  },
+  "artifacts": {
+    "config": "05_NIDS/configs/e5/stage1_config.json",
+    "config_sha256": "6311e2120cdaee344458e8c0c33108f8274890aaf9d81eee059ecbc2f4365a7d",
+    "prompt_template": "05_NIDS/configs/e5/prompt1_semantic.md",
+    "feature_budgets_csv": "05_NIDS/configs/e5/stage1_feature_budgets.csv",
+    "dev60_manifest": "05_NIDS/outputs/E5/manifests/dev60_manifest.csv",
+    "pilot12_manifest": "05_NIDS/outputs/E5/manifests/pilot12_manifest.csv"
+  }
+}

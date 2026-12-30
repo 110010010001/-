@@ -1,0 +1,126 @@
+{
+  "seed": 3,
+  "split": "dev",
+  "final": false,
+  "whitelist": "timing_flags",
+  "whitelist_features": [
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "dependent_features": [],
+  "eps": 2.0,
+  "steps": 20,
+  "alpha": 0.5,
+  "train_n": 1412677,
+  "malicious_total": 64647,
+  "originally_correct_attack": 63372,
+  "selected": 800,
+  "asr": 0.71125,
+  "asr_by_class": {
+    "BRUTE_FORCE": {
+      "n": 200,
+      "asr": 1.0,
+      "accepted": 200
+    },
+    "DOS": {
+      "n": 200,
+      "asr": 0.905,
+      "accepted": 200
+    },
+    "DDOS": {
+      "n": 200,
+      "asr": 0.19,
+      "accepted": 139
+    },
+    "PORTSCAN": {
+      "n": 200,
+      "asr": 0.75,
+      "accepted": 200
+    }
+  },
+  "accepted": 739,
+  "rejected": 61,
+  "acceptance_rate": 0.92375,
+  "asr_accepted": 0.7699594046008119,
+  "clean_metrics": {
+    "accuracy": 0.9940676819062647,
+    "macro_f1": 0.9780005258280063,
+    "weighted_f1": 0.994041991031017,
+    "benign_fpr": 0.0021907919587023125,
+    "per_class_recall": {
+      "BENIGN": 0.9978092080412977,
+      "BRUTE_FORCE": 0.9942307692307693,
+      "DOS": 0.9515634103709458,
+      "DDOS": 0.999789798206278,
+      "PORTSCAN": 0.999194573972022
+    },
+    "per_class_f1": {
+      "BENIGN": 0.9962579774640569,
+      "BRUTE_FORCE": 0.9269385925593904,
+      "DOS": 0.9704868676464763,
+      "DDOS": 0.9989848426506108,
+      "PORTSCAN": 0.9973343488194973
+    }
+  },
+  "adversarial_metrics": {
+    "accuracy": 0.9921034474790124,
+    "macro_f1": 0.9547009504866655,
+    "weighted_f1": 0.9920343337474943,
+    "benign_fpr": 0.0021907919587023125,
+    "per_class_recall": {
+      "BENIGN": 0.9978092080412977,
+      "BRUTE_FORCE": 0.801923076923077,
+      "DOS": 0.9445329190134006,
+      "DDOS": 0.9953054932735426,
+      "PORTSCAN": 0.992835947435354
+    },
+    "per_class_f1": {
+      "BENIGN": 0.9950716855254044,
+      "BRUTE_FORCE": 0.8212703101920237,
+      "DOS": 0.9662832051816972,
+      "DDOS": 0.9967371855594148,
+      "PORTSCAN": 0.9941423659747867
+    }
+  },
+  "displacement": {
+    "mean_linf": 0.6020199656486511,
+    "max_linf": 2.0000009536743164,
+    "p95_linf": 2.0,
+    "budget_eps": 2.0
+  },
+  "attack_time_sec": 0.6,
+  "device": "cuda",
+  "constraint_note": "All perturbed samples were projected back to nonnegativity, training upper bounds, integer flag counts, and basic IAT/length min<=mean<=max constraints; this is a feature-space simulation, not a packet-level attack."
+}

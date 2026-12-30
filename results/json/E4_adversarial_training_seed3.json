@@ -1,0 +1,361 @@
+{
+  "seed": 3,
+  "lambda": 0.25,
+  "eps": 2.0,
+  "steps": 20,
+  "alpha": 0.5,
+  "whitelist": "timing_flags",
+  "whitelist_features": [
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "train_n": 600755,
+  "dev_n": 302917,
+  "test_n": 303005,
+  "class_weights": [
+    0.40050333738327026,
+    24.758087158203125,
+    1.0000582933425903,
+    1.8040690422058105,
+    1.1007071733474731
+  ],
+  "models": {
+    "M0": {
+      "clean": {
+        "accuracy": 0.9939043910166498,
+        "macro_f1": 0.9737317489823824,
+        "weighted_f1": 0.9938861268987329,
+        "benign_fpr": 0.0020858777264352478,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9944624753237193,
+            "recall": 0.9979141222735648,
+            "f1": 0.9961853089355106
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.8336025848142165,
+            "recall": 0.9923076923076923,
+            "f1": 0.9060579455662863
+          },
+          "DOS": {
+            "precision": 0.9914401622718053,
+            "recall": 0.9492717032433482,
+            "f1": 0.969897807322155
+          },
+          "DDOS": {
+            "precision": 0.9981106990413547,
+            "recall": 0.999439461883408,
+            "f1": 0.9987746385183629
+          },
+          "PORTSCAN": {
+            "precision": 0.9966708807416772,
+            "recall": 0.9988175176316567,
+            "f1": 0.9977430445695965
+          }
+        }
+      },
+      "adversarial": {
+        "accuracy": 0.8544116433722215,
+        "macro_f1": 0.4883775841075179,
+        "weighted_f1": 0.816940250802249,
+        "benign_fpr": 0.0020858777264352478,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.8491614525299277,
+            "recall": 0.9979141222735648,
+            "f1": 0.9175479521568582
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DOS": {
+            "precision": 0.6311822892133773,
+            "recall": 0.104097883084094,
+            "f1": 0.17872028275149213
+          },
+          "DDOS": {
+            "precision": 0.9971910112359551,
+            "recall": 0.6715947309417041,
+            "f1": 0.8026293753140178
+          },
+          "PORTSCAN": {
+            "precision": 0.9911563864323296,
+            "recall": 0.37391781747540015,
+            "f1": 0.5429903103152214
+          }
+        }
+      },
+      "asr_all_originally_correct": 0.6454422112138327,
+      "asr_accepted": 0.6961137956850201,
+      "accepted": 58772,
+      "rejected": 4614,
+      "acceptance_rate": 0.9272079007982835,
+      "asr_by_class": {
+        "BRUTE_FORCE": {
+          "n": 1032,
+          "asr": 1.0,
+          "accepted": 1032
+        },
+        "DOS": {
+          "n": 24439,
+          "asr": 0.8903392119153811,
+          "accepted": 24434
+        },
+        "DDOS": {
+          "n": 14264,
+          "asr": 0.23303421200224342,
+          "accepted": 9655
+        },
+        "PORTSCAN": {
+          "n": 23651,
+          "asr": 0.6256395078432202,
+          "accepted": 23651
+        }
+      },
+      "selected_originally_correct_attack": 63386,
+      "notes": "frozen E1 MLP seed0 baseline"
+    },
+    "M1": {
+      "clean": {
+        "accuracy": 0.9917262091384631,
+        "macro_f1": 0.9607613109722368,
+        "weighted_f1": 0.9917673332677014,
+        "benign_fpr": 0.0049397949376545,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9945593127199661,
+            "recall": 0.9950602050623455,
+            "f1": 0.9948096958406237
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.7483683828861494,
+            "recall": 0.9923076923076923,
+            "f1": 0.8532451426209178
+          },
+          "DOS": {
+            "precision": 0.9830011252210256,
+            "recall": 0.9501262381044863,
+            "f1": 0.966284145450236
+          },
+          "DDOS": {
+            "precision": 0.998110434600042,
+            "recall": 0.9992993273542601,
+            "f1": 0.9987045271524106
+          },
+          "PORTSCAN": {
+            "precision": 0.9828374335106383,
+            "recall": 0.9988175176316567,
+            "f1": 0.9907630437969964
+          }
+        }
+      },
+      "adversarial": {
+        "accuracy": 0.9710598835002723,
+        "macro_f1": 0.9075756045574783,
+        "weighted_f1": 0.9694256917840656,
+        "benign_fpr": 0.0049397949376545,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9691029262091714,
+            "recall": 0.9950602050623455,
+            "f1": 0.9819100472127889
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.7021459227467811,
+            "recall": 0.7865384615384615,
+            "f1": 0.7419501133786848
+          },
+          "DOS": {
+            "precision": 0.9777497238440903,
+            "recall": 0.7220042726743057,
+            "f1": 0.8306372329966932
+          },
+          "DDOS": {
+            "precision": 0.9980878186968839,
+            "recall": 0.9874579596412556,
+            "f1": 0.9927444350521274
+          },
+          "PORTSCAN": {
+            "precision": 0.9828331532130684,
+            "recall": 0.998564128552726,
+            "f1": 0.9906361941470977
+          }
+        }
+      },
+      "asr_all_originally_correct": 0.09876036968110273,
+      "asr_accepted": 0.10953297183837678,
+      "accepted": 57170,
+      "rejected": 6236,
+      "acceptance_rate": 0.9016496861495757,
+      "asr_by_class": {
+        "BRUTE_FORCE": {
+          "n": 1032,
+          "asr": 0.20736434108527133,
+          "accepted": 786
+        },
+        "DOS": {
+          "n": 24461,
+          "asr": 0.2400964801111974,
+          "accepted": 24218
+        },
+        "DDOS": {
+          "n": 14262,
+          "asr": 0.0118496704529519,
+          "accepted": 8515
+        },
+        "PORTSCAN": {
+          "n": 23651,
+          "asr": 0.00025368906177328655,
+          "accepted": 23651
+        }
+      },
+      "selected_originally_correct_attack": 63406,
+      "training": {
+        "mode": "random",
+        "lambda": 0.25,
+        "best_epoch": 13,
+        "best_dev_macro_f1": 0.9662457112154821,
+        "train_time_sec": 208.4,
+        "aug_acceptance": 0.9565974519681025
+      }
+    },
+    "M2": {
+      "clean": {
+        "accuracy": 0.991039751819277,
+        "macro_f1": 0.9489275516054553,
+        "weighted_f1": 0.9911711914959145,
+        "benign_fpr": 0.0057372129819657615,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9944631245775981,
+            "recall": 0.9942627870180343,
+            "f1": 0.9943629457071502
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.6626042334830019,
+            "recall": 0.9932692307692308,
+            "f1": 0.794921123509042
+          },
+          "DOS": {
+            "precision": 0.9812085926520779,
+            "recall": 0.949194018255972,
+            "f1": 0.9649358341559724
+          },
+          "DDOS": {
+            "precision": 0.998041273172438,
+            "recall": 0.99964966367713,
+            "f1": 0.9988448209472468
+          },
+          "PORTSCAN": {
+            "precision": 0.9844328824141519,
+            "recall": 0.9988175176316567,
+            "f1": 0.9915730337078652
+          }
+        }
+      },
+      "adversarial": {
+        "accuracy": 0.9908978399696374,
+        "macro_f1": 0.9484642830813759,
+        "weighted_f1": 0.9910266091144713,
+        "benign_fpr": 0.0057372129819657615,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9942836517476412,
+            "recall": 0.9942627870180343,
+            "f1": 0.9942732192733766
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.6619537275064268,
+            "recall": 0.9903846153846154,
+            "f1": 0.7935285053929122
+          },
+          "DOS": {
+            "precision": 0.9811806337461798,
+            "recall": 0.9477568459895125,
+            "f1": 0.964179163456029
+          },
+          "DDOS": {
+            "precision": 0.9980411361410382,
+            "recall": 0.999579596412556,
+            "f1": 0.9988097738570328
+          },
+          "PORTSCAN": {
+            "precision": 0.9844315863963702,
+            "recall": 0.9987330546053466,
+            "f1": 0.9915307534275293
+          }
+        }
+      },
+      "asr_all_originally_correct": 0.0006783618350476431,
+      "asr_accepted": 0.0007416222555664787,
+      "accepted": 57981,
+      "rejected": 5407,
+      "acceptance_rate": 0.9146999432069162,
+      "asr_by_class": {
+        "BRUTE_FORCE": {
+          "n": 1033,
+          "asr": 0.002904162633107454,
+          "accepted": 846
+        },
+        "DOS": {
+          "n": 24437,
+          "asr": 0.0015140974751401562,
+          "accepted": 24135
+        },
+        "DDOS": {
+          "n": 14267,
+          "asr": 7.009182028457279e-05,
+          "accepted": 9349
+        },
+        "PORTSCAN": {
+          "n": 23651,
+          "asr": 8.456302059109552e-05,
+          "accepted": 23651
+        }
+      },
+      "selected_originally_correct_attack": 63388,
+      "training": {
+        "mode": "adv",
+        "lambda": 0.25,
+        "best_epoch": 14,
+        "best_dev_macro_f1": 0.951366810999956,
+        "train_time_sec": 700.6,
+        "aug_acceptance": 0.9099488509473381
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+nids-elab-victim | Up About a minute | 2222/tcp
+nids-elab-attacker | Up About a minute | 

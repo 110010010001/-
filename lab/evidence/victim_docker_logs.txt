@@ -1,0 +1,39 @@
+2026-12-28T08:48:47.799577774Z [migrations] started
+2026-12-28T08:48:47.799610357Z [migrations] no migrations found
+2026-12-28T08:48:47.858633804Z ───────────────────────────────────────
+2026-12-28T08:48:47.858650825Z 
+2026-12-28T08:48:47.858652199Z       ██╗     ███████╗██╗ ██████╗
+2026-12-28T08:48:47.858653301Z       ██║     ██╔════╝██║██╔═══██╗
+2026-12-28T08:48:47.858654241Z       ██║     ███████╗██║██║   ██║
+2026-12-28T08:48:47.858655223Z       ██║     ╚════██║██║██║   ██║
+2026-12-28T08:48:47.858656419Z       ███████╗███████║██║╚██████╔╝
+2026-12-28T08:48:47.858657368Z       ╚══════╝╚══════╝╚═╝ ╚═════╝
+2026-12-28T08:48:47.858658293Z 
+2026-12-28T08:48:47.858659088Z    Brought to you by linuxserver.io
+2026-12-28T08:48:47.858660047Z ───────────────────────────────────────
+2026-12-28T08:48:47.858763755Z 
+2026-12-28T08:48:47.858766137Z To support LSIO projects visit:
+2026-12-28T08:48:47.858767139Z https://www.linuxserver.io/donate/
+2026-12-28T08:48:47.858768058Z 
+2026-12-28T08:48:47.858768896Z ───────────────────────────────────────
+2026-12-28T08:48:47.858770109Z GID/UID
+2026-12-28T08:48:47.858771028Z ───────────────────────────────────────
+2026-12-28T08:48:47.861484879Z 
+2026-12-28T08:48:47.861497580Z User UID:    1000
+2026-12-28T08:48:47.861499064Z User GID:    1000
+2026-12-28T08:48:47.861500070Z ───────────────────────────────────────
+2026-12-28T08:48:47.862529961Z Linuxserver.io version: 10.3_p1-r2-ls249
+2026-12-28T08:48:47.862669187Z Build-date: 2026-12-27T22:41:04+00:00
+2026-12-28T08:48:47.862671898Z ───────────────────────────────────────
+2026-12-28T08:48:47.862673012Z     
+2026-12-28T08:48:47.883601403Z User name is set to labuser
+2026-12-28T08:48:47.884642664Z sudo is disabled.
+2026-12-28T08:48:48.031391324Z ssh-keygen: generating new host keys: RSA ECDSA ED25519 
+2026-12-28T08:48:48.033377708Z SSH host public key(s):
+2026-12-28T08:48:48.034452394Z ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBx0IA1X6ZjaRmIQ8kVgMm4Q1Z1sZ9O6tDrakVJLXBkXZqpCKKAG2szIt7qibIHQJiaMfRqcnODwxdrJ9xtlVug= root@victim
+2026-12-28T08:48:48.034471040Z ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICY3xtpTMjaZE9MWrXmDuwUi0ynrYsogSbjA2bWzz1h/ root@victim
+2026-12-28T08:48:48.034485015Z ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC7blSA8h0V5GqziKSmdmyu38Uv8EOAFJxf73A0URTpiRdtJUr2N7Z0sz5QCVeLEslACdfG2WfHCdosQv9Bc9S5HU878OKVaQr8DtWsK0vXwKdRbs7U7gV70CzEK10+tQnZ0LU2BFM5f0nM7GwfC6/+oIBpUOzCPG4NBYyuXvYNA7vwTkMQ8pZ78MALQO7zDqmWUV7VWw3wqRkgIZluGaf76wnm2Bc0nZZmvzNs5gkBlFEtM37D0xoyOGZw91fgBJ5sBS2fvrJvGTNReDOgNy0rBP0gVe5NFzZA77X5DZAe/Y8svmr/Ssix1CULZ2Wiz0X0fx8aLhdx9rclqJo1AKxLmVMLp9dhdVbNUZ2axphe62oeGyDsgai/p0EWVrg9wnskTAcrwZEqGKVi13YyEAXZeXVvhkla6W7rnuOAoGpJqgCdDNIt29yuP42A6M8XeX77SrvyrMi3JiYFtmvPKHyLREy7tpHkT5z50PCC5eUMbmKGCxbH+sADWau0wVRixgs= root@victim
+2026-12-28T08:48:48.037106566Z sshd is listening on port 2222
+2026-12-28T08:48:48.039827020Z User/password ssh access is enabled.
+2026-12-28T08:48:48.065188698Z [custom-init] No custom files found, skipping...
+2026-12-28T08:48:48.094160966Z [ls.io-init] done.

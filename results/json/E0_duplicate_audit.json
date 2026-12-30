@@ -1,0 +1,9 @@
+{
+  "n_rows": 2021253,
+  "n_unique_feature_vectors": 1705118,
+  "duplicate_rows": 316135,
+  "n_hashes_with_multiple": 60095,
+  "max_group_size": 6648,
+  "n_hashes_with_label_conflict": 14,
+  "note": "64-bit hash over 81 flow features + Protocol; duplicate rows are kept; group_hash is for group-aware splitting"
+}

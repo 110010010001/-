@@ -1,0 +1,160 @@
+{
+  "seed": 0,
+  "lambda": 0.75,
+  "eps": 2.0,
+  "steps": 20,
+  "alpha": 0.5,
+  "whitelist": "timing_flags",
+  "whitelist_features": [
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "train_n": 599166,
+  "dev_n": 304249,
+  "test_n": 303262,
+  "class_weights": [
+    0.39944401383399963,
+    24.692602157592773,
+    0.9974130988121033,
+    1.7992973327636719,
+    1.114012360572815
+  ],
+  "models": {
+    "M2": {
+      "clean": {
+        "accuracy": 0.8172537277997244,
+        "macro_f1": 0.7917814703903046,
+        "weighted_f1": 0.8510567604150127,
+        "benign_fpr": 0.23232145180447308,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9998360153926885,
+            "recall": 0.7676785481955269,
+            "f1": 0.868510705984858
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.44468359879466207,
+            "recall": 0.9932692307692308,
+            "f1": 0.6143324412726732
+          },
+          "DOS": {
+            "precision": 0.32459450930893025,
+            "recall": 0.9988735676830452,
+            "f1": 0.48996856244641324
+          },
+          "DDOS": {
+            "precision": 0.9948410485220301,
+            "recall": 0.999859865470852,
+            "f1": 0.9973441431367067
+          },
+          "PORTSCAN": {
+            "precision": 0.9788340293130271,
+            "recall": 0.9988719919786097,
+            "f1": 0.9887514991108721
+          }
+        }
+      },
+      "adversarial": {
+        "accuracy": 0.8172339429272378,
+        "macro_f1": 0.791761732691411,
+        "weighted_f1": 0.8510397126067383,
+        "benign_fpr": 0.23232145180447308,
+        "per_class": {
+          "BENIGN": {
+            "precision": 0.9998032249248429,
+            "recall": 0.7676785481955269,
+            "f1": 0.8684983345955429
+          },
+          "BRUTE_FORCE": {
+            "precision": 0.44468359879466207,
+            "recall": 0.9932692307692308,
+            "f1": 0.6143324412726732
+          },
+          "DOS": {
+            "precision": 0.3245433544982895,
+            "recall": 0.9986405127209167,
+            "f1": 0.48988224534125985
+          },
+          "DDOS": {
+            "precision": 0.9948410485220301,
+            "recall": 0.999859865470852,
+            "f1": 0.9973441431367067
+          },
+          "PORTSCAN": {
+            "precision": 0.9788340293130271,
+            "recall": 0.9988719919786097,
+            "f1": 0.9887514991108721
+          }
+        }
+      },
+      "asr_all_originally_correct": 9.241005421389847e-05,
+      "asr_accepted": 0.00010304143983238593,
+      "accepted": 58229,
+      "rejected": 6699,
+      "acceptance_rate": 0.8968241744701824,
+      "asr_by_class": {
+        "BRUTE_FORCE": {
+          "n": 1033,
+          "asr": 0.0,
+          "accepted": 795
+        },
+        "DOS": {
+          "n": 25716,
+          "asr": 0.0002333177788147457,
+          "accepted": 25129
+        },
+        "DDOS": {
+          "n": 14270,
+          "asr": 0.0,
+          "accepted": 8399
+        },
+        "PORTSCAN": {
+          "n": 23909,
+          "asr": 0.0,
+          "accepted": 23906
+        }
+      },
+      "selected_originally_correct_attack": 64928,
+      "training": {
+        "mode": "adv",
+        "lambda": 0.75,
+        "best_epoch": 13,
+        "best_dev_macro_f1": 0.7894406763521837,
+        "train_time_sec": 624.4,
+        "aug_acceptance": 0.8954994885782476
+      }
+    }
+  }
+}

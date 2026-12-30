@@ -1,0 +1,49 @@
+{
+  "seed": 0,
+  "split": "dev",
+  "final": false,
+  "whitelist": "length",
+  "whitelist_features": [
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Packet Length Std"
+  ],
+  "eps": 0.1,
+  "steps": 20,
+  "alpha": 0.025,
+  "train_n": 1411088,
+  "malicious_total": 65979,
+  "originally_correct_attack": 64662,
+  "selected": 800,
+  "asr": 0.0,
+  "asr_by_class": {
+    "BRUTE_FORCE": {
+      "n": 200,
+      "asr": 0.0
+    },
+    "DOS": {
+      "n": 200,
+      "asr": 0.0
+    },
+    "DDOS": {
+      "n": 200,
+      "asr": 0.0
+    },
+    "PORTSCAN": {
+      "n": 200,
+      "asr": 0.0
+    }
+  },
+  "attack_time_sec": 0.1,
+  "device": "cuda",
+  "constraint_note": "All perturbed samples were projected back to nonnegativity, training upper bounds, integer flag counts, and basic IAT/length min<=mean<=max constraints; this is a feature-space simulation, not a packet-level attack."
+}
